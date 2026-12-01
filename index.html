@@ -1,636 +1,524 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="RISE Group - Resilient and Intelligent Systems for Smart Environments">
-    <meta name="keywords" content="AI, IoT, 5G, Resilience, Smart Cities, Research Group">
-    <title>RISE Group - Sistemas Inteligentes e Resilientes para Ambientes Inteligentes</title>
-    <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="RISE Group - Resilient and Intelligent Systems for Smart Environments" name="description"/>
+<meta content="AI, IoT, 5G, Resilience, Smart Cities, Research Group" name="keywords"/>
+<title>RISE Group - Sistemas Inteligentes e Resilientes para Ambientes Inteligentes</title>
+<link href="assets/css/style.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<style data-lattes-rise-styles="true">
+#team .lattes-completed-table-wrap { width: 100%; max-height: 34rem; overflow: auto; overscroll-behavior: contain; margin: 1rem 0 1.5rem; border: 1px solid #d9e0e8; border-radius: 10px; background: #fff; }
+#team .lattes-completed-table { width: 100%; min-width: 920px; border-collapse: collapse; text-align: left; }
+#team .lattes-completed-table caption { padding: 0.9rem 1rem; text-align: left; font-weight: 700; }
+#team .lattes-completed-table th, #team .lattes-completed-table td { padding: 0.75rem 0.9rem; vertical-align: top; border-bottom: 1px solid #e4e9ef; }
+#team .lattes-completed-table th { background: #f3f6f9; font-weight: 700; }
+#team .lattes-completed-table thead th { position: sticky; top: 0; z-index: 2; }
+#team .lattes-completed-table tbody tr:nth-child(even) { background: #fafbfd; }
+#projects .lattes-project-meta-line { margin: 0.45rem 0; font-size: 0.92em; line-height: 1.45; }
+#projects .lattes-project-meta-label { font-weight: 700; }
+</style></head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <img src="assets/images/logo-rise.png" alt="RISE Group Logo" class="logo-img">
-                <span class="logo-text">RISE Group</span>
-            </div>
-            <div class="nav-toggle" id="navToggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-            <ul class="nav-menu" id="navMenu">
-                <li><a href="#about" class="nav-link" data-i18n="nav.about">Sobre</a></li>
-                <li><a href="#approach" class="nav-link" data-i18n="nav.approach">Abordagem</a></li>
-                <li><a href="#competencies" class="nav-link" data-i18n="nav.competencies">Competências</a></li>
-                <li><a href="#team" class="nav-link" data-i18n="nav.team">Equipe</a></li>
-                <li><a href="#projects" class="nav-link" data-i18n="nav.projects">Projetos</a></li>
-                <li><a href="portfolio.html" class="nav-link" data-i18n="nav.portfolio">Portfólio</a></li>
-                <li><a href="publications.html" class="nav-link" data-i18n="nav.publications">Publicações</a></li>
-                <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contato</a></li>
-                <li class="lang-toggle">
-                    <button id="langBtn" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.9rem; border: none; cursor: pointer;">EN/PT</button>
-                </li>
-            </ul>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-content">
-            <div class="hero-logo-container">
-                <img src="assets/images/logo-rise.png" alt="RISE Group" class="hero-logo">
-            </div>
-            <div class="hero-text-container">
-                <h1 class="hero-title" data-i18n="hero.title">Sistemas Inteligentes e Resilientes para Ambientes Inteligentes</h1>
-                <p class="hero-subtitle" data-i18n="hero.subtitle">Pesquisa de Excelência em IA, Comunicação, Cibersegurança e Sistemas Adaptativos</p>
-                <div class="hero-buttons">
-                    <a href="#about" class="btn btn-primary" data-i18n="btn.learn">Saiba Mais</a>
-                    <a href="#projects" class="btn btn-primary" data-i18n="btn.projects">Projetos</a>
-                </div>
-            </div>
-        </div>
-        <div class="hero-background"></div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title" data-i18n="about.title">Sobre o RISE Group</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <h3 data-i18n="about.origin">Origem do Grupo</h3>
-                    <p data-i18n="about.origin_text">O RISE Group nasceu da ambição de seus líderes em conectar melhor a pesquisa de ponta com as necessidades e demandas das indústrias locais e nacionais. A ideia de criar um grupo de pesquisa com essa missão tornou-se realidade através do projeto <strong>SiR.AI</strong> (Sistemas Resilientes para Ambientes Inteligentes), aceito no <strong>Programa Conhecimento Brasil – Atração e Fixação de Talentos</strong> (CNPq/MCTI/FNDCT nº 21/2024). Este programa forneceu o suporte necessário para estruturar uma equipe multidisciplinar e interinstitucional dedicada a pesquisa de fronteira em sistemas inteligentes e resilientes.</p>
-                    
-                    <h3 data-i18n="about.mission">Missão</h3>
-                    <p data-i18n="about.mission_text">Projetar sistemas inteligentes que compreendem seu contexto, adaptam seu comportamento e permanecem resilientes em ambientes dinâmicos, promovendo a transformação digital em setores estratégicos.</p>
-                    
-                    <h3 data-i18n="about.vision">Visão</h3>
-                    <p data-i18n="about.vision_text">Ser referência em pesquisa e inovação em sistemas ciberfísicos inteligentes, contribuindo para soluções que aumentem a segurança, eficiência e sustentabilidade de infraestruturas críticas.</p>
-                </div>
-                <div class="about-stats">
-                    <div class="stat-card">
-                        <div class="stat-number">25+</div>
-                        <div class="stat-label" data-i18n="about.members">Membros</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-number">5</div>
-                        <div class="stat-label" data-i18n="about.projects">Projetos Financiados</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-number">R$ 6M+</div>
-                        <div class="stat-label" data-i18n="about.funding">Financiamento</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-number">7</div>
-                        <div class="stat-label" data-i18n="about.institutions">Instituições</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-number">45</div>
-                        <div class="stat-label" data-i18n="about.publications">Artigos Científicos</div>
-                    </div>
-                </div>
-                
-                <div class="about-publications" style="margin-top: 25px; padding: 20px; background: rgba(0, 61, 122, 0.05); border-radius: 8px; border-left: 4px solid var(--primary-blue);">
-                    <h4 style="color: var(--primary-blue); margin-bottom: 10px;" data-i18n="about.publications_title">Produção Científica</h4>
-                    <p style="margin: 8px 0; font-size: 0.95rem;" data-i18n="about.publications_detail"><strong>39 conferências internacionais</strong> e <strong>6 periódicos científicos</strong>, totalizando <strong>45 artigos científicos</strong> que demonstram o impacto e visibilidade da pesquisa do grupo na comunidade científica global.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Approach Section -->
-    <section id="approach" class="approach">
-        <div class="container">
-            <h2 class="section-title" data-i18n="approach.title">Nossa Abordagem</h2>
-            <p class="section-subtitle" data-i18n="approach.subtitle">Como desenvolvemos soluções para os desafios da sociedade e da indústria</p>
-            
-            <div class="approach-intro">
-                <p data-i18n="approach.intro">O nome <strong>RISE</strong> reflete três conceitos fundamentais: <strong>Inteligência</strong>, <strong>Resiliência</strong> e <strong>Ambientes Inteligentes</strong>. Nossa abordagem organiza-se em quatro eixos que refletem como sistemas inteligentes realmente funcionam:</p>
-            </div>
-
-            <div class="approach-flow">
-                <div class="flow-item">
-                    <div class="flow-icon">
-                        <i class="fas fa-eye"></i>
-                    </div>
-                    <h3 data-i18n="approach.perception">Percepção e Contexto</h3>
-                    <p data-i18n="approach.perception_desc">Compreender o ambiente através de sensores, dados e análise contextual</p>
-                </div>
-                <div class="flow-arrow">→</div>
-                <div class="flow-item">
-                    <div class="flow-icon">
-                        <i class="fas fa-brain"></i>
-                    </div>
-                    <h3 data-i18n="approach.decision">Decisão e Inteligência</h3>
-                    <p data-i18n="approach.decision_desc">Tomar decisões autônomas através de IA e aprendizado de máquina</p>
-                </div>
-                <div class="flow-arrow">→</div>
-                <div class="flow-item">
-                    <div class="flow-icon">
-                        <i class="fas fa-network-wired"></i>
-                    </div>
-                    <h3 data-i18n="approach.connectivity">Conectividade e Resiliência</h3>
-                    <p data-i18n="approach.connectivity_desc">Comunicar e operar de forma resiliente em redes distribuídas</p>
-                </div>
-                <div class="flow-arrow">→</div>
-                <div class="flow-item">
-                    <div class="flow-icon">
-                        <i class="fas fa-rocket"></i>
-                    </div>
-                    <h3 data-i18n="approach.applications">Aplicações e Transformação Digital</h3>
-                    <p data-i18n="approach.applications_desc">Gerar impacto em aplicações reais e transformação digital</p>
-                </div>
-            </div>
-
-            <div class="approach-note">
-                <p data-i18n="approach.note">Esta organização acomoda naturalmente mobilidade, ciência de contexto, IA, segurança, comunicações e aplicações, sem tratar nenhuma tecnologia específica como um fim em si mesma. As tecnologias se transformam ou são substituídas, mas nossa missão continua.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Competencies Section -->
-    <section id="competencies" class="competencies">
-        <div class="container">
-            <h2 class="section-title" data-i18n="competencies.title">Competências, Tecnologias e Domínios</h2>
-            <p class="section-subtitle" data-i18n="competencies.subtitle">Uma abordagem híbrida para classificação e colaboração</p>
-
-            <div class="competencies-grid">
-                <!-- Scientific Competencies -->
-                <div class="competency-card">
-                    <div class="card-header competencies-header">
-                        <i class="fas fa-flask"></i>
-                        <h3 data-i18n="competencies.scientific">Competências Científicas</h3>
-                    </div>
-                    <ul class="competency-list">
-                        <li data-i18n="competencies.ai">Inteligência Artificial e Sistemas Adaptativos</li>
-                        <li data-i18n="competencies.communications">Comunicações e Sistemas Distribuídos</li>
-                        <li data-i18n="competencies.cybersecurity">Cibersegurança e Sistemas Resilientes</li>
-                        <li data-i18n="competencies.context">Ciência de Contexto e Computação Pervasiva</li>
-                    </ul>
-                </div>
-
-                <!-- Enabling Technologies -->
-                <div class="competency-card">
-                    <div class="card-header technologies-header">
-                        <i class="fas fa-microchip"></i>
-                        <h3 data-i18n="competencies.technologies">Tecnologias Habilitadoras</h3>
-                    </div>
-                    <ul class="competency-list">
-                        <li data-i18n="competencies.llm">LLMs e IA Generativa</li>
-                        <li data-i18n="competencies.ml">Aprendizado de Máquina e Aprendizado por Reforço</li>
-                        <li data-i18n="competencies.iot">IoT e Sistemas Ciberfísicos</li>
-                        <li data-i18n="competencies.edge">Edge/Cloud Computing</li>
-                        <li data-i18n="competencies.5g">5G/6G e Redes Inteligentes</li>
-                        <li data-i18n="competencies.digital_twins">Gêmeos Digitais</li>
-                        <li data-i18n="competencies.vision">Visão Computacional</li>
-                        <li data-i18n="competencies.agents">Agentes Inteligentes</li>
-                    </ul>
-                </div>
-
-                <!-- Application Domains -->
-                <div class="competency-card">
-                    <div class="card-header domains-header">
-                        <i class="fas fa-globe"></i>
-                        <h3 data-i18n="competencies.domains">Domínios de Aplicação</h3>
-                    </div>
-                    <ul class="competency-list">
-                        <li data-i18n="competencies.agriculture">Agronegócio</li>
-                        <li data-i18n="competencies.industry">Indústria 4.0</li>
-                        <li data-i18n="competencies.mobility">Mobilidade Inteligente</li>
-                        <li data-i18n="competencies.smart_cities">Cidades Inteligentes</li>
-                        <li data-i18n="competencies.health">Saúde Digital</li>
-                        <li data-i18n="competencies.energy">Energia e Infraestruturas Críticas</li>
-                        <li data-i18n="competencies.logistics">Logística</li>
-                        <li data-i18n="competencies.defense">Defesa</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="competencies-example">
-                <h3 data-i18n="competencies.example_title">Exemplo de Classificação</h3>
-                <p data-i18n="competencies.example_project">Projeto: LLMs para automação e manutenção preditiva em fábricas inteligentes</p>
-                <div class="example-tags">
-                    <div class="tag competencies-tag">
-                        <strong data-i18n="competencies.competencies_label">Competências:</strong>
-                        <span data-i18n="competencies.example_comp">IA e Sistemas Adaptativos; Ciência de Contexto</span>
-                    </div>
-                    <div class="tag technologies-tag">
-                        <strong data-i18n="competencies.technologies_label">Tecnologias:</strong>
-                        <span data-i18n="competencies.example_tech">LLMs, Edge Computing, Visão Computacional</span>
-                    </div>
-                    <div class="tag domains-tag">
-                        <strong data-i18n="competencies.domains_label">Domínio:</strong>
-                        <span data-i18n="competencies.example_domain">Indústria 4.0</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Team Section -->
-    <section id="team" class="team">
-        <div class="container">
-            <h2 class="section-title" data-i18n="team.title">Equipe</h2>
-            <p class="section-subtitle" data-i18n="team.subtitle">Pesquisadores e colaboradores</p>
-
-            <div class="team-grid">
-                <!-- Leaders and Researchers -->
-                <div class="team-category">
-                    <h3 class="team-category-title" data-i18n="team.leaders">Liderança e Pesquisadores</h3>
-                    
-                    <h4 style="margin-top: 0; margin-bottom: 15px; color: var(--secondary-blue);">Liderança</h4>
-                    <div class="team-members">
-                        <div class="team-member">
-                            <div class="member-info">
-                                <h4>Prof. Dr. Paulo Rettore</h4>
-                                <p class="member-institution">UFLA - Líder Principal</p>
-                                <p class="member-expertise">Sistemas Distribuídos, Redes Inteligentes, Resiliência, Cibersegurança, Cidades Inteligentes</p>
-                                <a href="http://lattes.cnpq.br/9765485978306232" target="_blank" class="member-link">Lattes</a>
-                            </div>
-                        </div>
-                        <div class="team-member">
-                            <div class="member-info">
-                                <h4>Prof. Dr. Bruno P. Santos</h4>
-                                <p class="member-institution">UFBA - Vice-Líder</p>
-                                <p class="member-expertise">Redes, IoT, Sistemas Distribuídos</p>
-                                <a href="http://lattes.cnpq.br/0092226104911153" target="_blank" class="member-link">Lattes</a>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <h4 style="margin-top: 25px; margin-bottom: 15px; color: var(--secondary-blue);">Pesquisadores</h4>
-                    <div class="team-members">
-                        <div class="team-member">
-                            <div class="member-info">
-                                <h4>Prof. Dr. Luiz Henrique Andrade Correia</h4>
-                                <p class="member-institution">UFLA</p>
-                                <p class="member-expertise">Redes de Sensores Sem Fio, Redes Móveis, Inteligência Artificial.</p>
-                                <a href="http://lattes.cnpq.br/0453754730316303" target="_blank" class="member-link">Lattes</a>
-                            </div>
-                        </div>
-                        <div class="team-member">
-                            <div class="member-info">
-                                <h4>Prof. Dr. Clayson Celes</h4>
-                                <p class="member-institution">ITA</p>
-                                <p class="member-expertise">Mobilidade Urbana, Sistemas Ciberfísicos, IA</p>
-                                <a href="http://lattes.cnpq.br/7264126014293049" target="_blank" class="member-link">Lattes</a>
-                            </div>
-                        </div>
-                        <div class="team-member">
-                            <div class="member-info">
-                                <h4>Prof. Dr. Jose Marcos</h4>
-                                <p class="member-institution">UFMG</p>
-                                <p class="member-expertise">Redes 5G, Orquestração, Programabilidade</p>
-                                <a href="http://lattes.cnpq.br/7955837132687218" target="_blank" class="member-link">Lattes</a>
-                            </div>
-                        </div>
-                        <div class="team-member">
-                            <div class="member-info">
-                                <h4>Mr. Philipp Zissner</h4>
-                                <p class="member-institution">Fraunhofer FKIE (Alemanha)</p>
-                                <p class="member-expertise">Redes Inteligentes, Sistemas Distribuídos, Segurança</p>
-                            </div>
-                        </div>
-                        <div class="team-member">
-                            <div class="member-info">
-                                <h4>Mr. Sean Kloth</h4>
-                                <p class="member-institution">Fraunhofer FKIE (Alemanha)</p>
-                                <p class="member-expertise">Redes, IA e Cibersegurança</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Students -->
-                <div class="team-category">
-                    <h3 class="team-category-title" data-i18n="team.students">Estudantes</h3>
-                    <p class="team-students-count">20 membros (2 Doutorandos, 7 Mestrandos, 11 Graduandos)</p>
-                    <p class="team-students-desc" data-i18n="team.students_desc">Nosso grupo conta com uma equipe diversa de pesquisadores em diferentes estágios de formação, com forte bolsificação (43% com bolsas CNPq/CAPES/Fraunhofer) e colaborações internacionais.</p>
-                    
-                    <h4 style="margin-top: 25px; margin-bottom: 15px; color: var(--primary-blue);">Doutorandos (2) - Em Andamento</h4>
-                    <div class="team-members">
-                        <div class="team-member">
-                            <div class="member-info">
-                                <h4>Edgar S. Oliveira</h4>
-                                <p class="member-institution">USP-ICMC (desde 09/2025)</p>
-                                <p class="member-expertise" style="font-size: 0.85rem;">Mobilidade Urbana Tática (CAPES)</p>
-                                <a href="https://lattes.cnpq.br/5297519277075226" target="_blank" class="member-link">Lattes</a>
-                            </div>
-                        </div>
-                        <div class="team-member">
-                            <div class="member-info">
-                                <h4>Luis Henrique Cantelli Reis</h4>
-                                <p class="member-institution">UFMG (desde 08/2025)</p>
-                                <p class="member-expertise" style="font-size: 0.85rem;">Otimização de Redes 5G URLLC</p>
-                                <a href="http://lattes.cnpq.br/8346475629006446" target="_blank" class="member-link">Lattes</a>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <h4 style="margin-top: 25px; margin-bottom: 15px; color: var(--primary-blue);">Mestrandos (7) - Em Andamento</h4>
-                    <div class="team-members">
-                        <div class="team-member">
-                            <div class="member-info">
-                                <h4>Leon Luca Lausberg</h4>
-                                <p class="member-institution">Uni-Bonn (Alemanha)</p>
-                                <p class="member-expertise" style="font-size: 0.85rem;">Mobilidade IoT (Bolsa Fraunhofer)</p>
-                            </div>
-                        </div>
-                        <div class="team-member">
-                            <div class="member-info">
-                                <h4>Sebastian Burfeid</h4>
-                                <p class="member-institution">Uni-Bonn (Alemanha)</p>
-                                <p class="member-expertise" style="font-size: 0.85rem;">Sistemas Multi-Agentes para Redes</p>
-                            </div>
-                        </div>
-                        <div class="team-member">
-                            <div class="member-info">
-                                <h4>Ali Rezaee</h4>
-                                <p class="member-institution">Uni-Bonn (Alemanha)</p>
-                                <p class="member-expertise" style="font-size: 0.85rem;">ML para Classificação de Tráfego</p>
-                            </div>
-                        </div>
-                        <div class="team-member">
-                            <div class="member-info">
-                                <h4>Rabie Alawad</h4>
-                                <p class="member-institution">Uni-Bonn (Alemanha)</p>
-                                <p class="member-expertise" style="font-size: 0.85rem;">IA Generativa para Diagnóstico de Redes</p>
-                            </div>
-                        </div>
-                        <div class="team-member">
-                            <div class="member-info">
-                                <h4>Vijay Anantharaman</h4>
-                                <p class="member-institution">Uni-Bonn (Alemanha)</p>
-                                <p class="member-expertise" style="font-size: 0.85rem;">IA Generativa para Segurança em Redes</p>
-                            </div>
-                        </div>
-                        <div class="team-member">
-                            <div class="member-info">
-                                <h4>Gabriel Silva Caldas</h4>
-                                <p class="member-institution">UFBA</p>
-                                <p class="member-expertise" style="font-size: 0.85rem;">Mestrado em Redes e IoT</p>
-                                <a href="https://lattes.cnpq.br/3959252016634481" target="_blank" class="member-link">Lattes</a>
-                            </div>
-                        </div>
-                        <div class="team-member">
-                            <div class="member-info">
-                                <h4>Antonio de Sousa Cruz Neto</h4>
-                                <p class="member-institution">UFBA</p>
-                                <p class="member-expertise" style="font-size: 0.85rem;">Mestrado em Redes (Bolsa CNPq)</p>
-                                <a href="https://lattes.cnpq.br/2647398717925068" target="_blank" class="member-link">Lattes</a>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <h4 style="margin-top: 25px; margin-bottom: 15px; color: var(--primary-blue);">Graduandos - Iniciação Científica (11) - Em Andamento</h4>
-                    <p style="font-size: 0.9rem; margin-bottom: 15px; color: var(--text-light);">Gabriel Luiz Siqueira (UFMG, CNPq) • Henrique Nietzsch Melo (UFMG, CNPq) • Hudson Ferreira Luiz (IFMG, CNPq) • João Victor Santana Coelho (UFBA, CNPq) • Matheus Pedreira dos Santos França (UFBA, CNPq) • Matheus Machado Souza Paraíso (UFBA, CNPq) • Roger Cerqueira da Silva (UFBA) • Amanda dos Santos Rodrigues (ITA/IFCE, CNPq) • João Pedro Lopes Machado (ITA/IFCE, CNPq) • Nicoly Maria de Oliveira Lima (ITA/IFCE, CNPq) • Pedro Dylan Freires Fernandes (ITA/IFCE, CNPq)</p>
-                </div>
-
-                <!-- Institutions -->
-                <div class="team-category">
-                    <h3 class="team-category-title" data-i18n="team.institutions">Instituições Parceiras</h3>
-                    <div class="institutions-grid">
-                        <div class="institution">
-                            <p>UFLA</p>
-                            <small data-i18n="team.ufla">Universidade Federal de Lavras</small>
-                        </div>
-                        <div class="institution">
-                            <p>UFMG</p>
-                            <small data-i18n="team.ufmg">Universidade Federal de Minas Gerais</small>
-                        </div>
-                        <div class="institution">
-                            <p>UFBA</p>
-                            <small data-i18n="team.ufba">Universidade Federal da Bahia</small>
-                        </div>
-                        <div class="institution">
-                            <p>ITA</p>
-                            <small data-i18n="team.ita">Instituto Tecnológico de Aeronáutica</small>
-                        </div>
-                        <div class="institution">
-                            <p>USP</p>
-                            <small data-i18n="team.usp">Universidade de São Paulo</small>
-                        </div>
-                        <div class="institution">
-                            <p>Uni-Bonn</p>
-                            <small data-i18n="team.unibonn">Universidade de Bonn, Alemanha</small>
-                        </div>
-                        <div class="institution">
-                            <p>Fraunhofer</p>
-                            <small data-i18n="team.fraunhofer">Sociedade Fraunhofer, Alemanha</small>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2 class="section-title" data-i18n="projects.title">Projetos Financiados</h2>
-            <p class="section-subtitle" data-i18n="projects.subtitle">Pesquisa em execução com financiamento de agências nacionais e internacionais</p>
-
-            <div class="projects-grid">
-                <!-- SiR.AI -->
-                <div class="project-card">
-                    <div class="project-header sirai">
-                        <h3>SiR.AI</h3>
-                    </div>
-                    <div class="project-body">
-                        <p class="project-title" data-i18n="projects.sirai_title">Sistemas Resilientes para Ambientes Inteligentes</p>
-                        <p class="project-agency">CNPq - Programa Conhecimento Brasil</p>
-                        <p class="project-desc" data-i18n="projects.sirai_desc">Abordando a Qualidade dos Dados e a Consciência de Contexto para ambientes inteligentes (cidades, transportes, indústria 5.0, agricultura).</p>
-                        <a href="https://www.rettore.com.br/sirai-project/" target="_blank" class="project-link" data-i18n="projects.learn_more">Saiba Mais →</a>
-                    </div>
-                </div>
-
-                <!-- PORVIR-5G -->
-                <div class="project-card">
-                    <div class="project-header porvir">
-                        <h3>PORVIR-5G</h3>
-                    </div>
-                    <div class="project-body">
-                        <p class="project-title" data-i18n="projects.porvir_title">Programmability, Orchestration, and Virtualization on 5G Networks</p>
-                        <p class="project-agency">FAPESP - Projeto Temático</p>
-                        <p class="project-desc" data-i18n="projects.porvir_desc">Desenvolvimento de tecnologias para programabilidade, orquestração e virtualização em redes 5G, com vigência até janeiro de 2027.</p>
-                        <a href="https://porvir-5g-project.github.io/" target="_blank" class="project-link" data-i18n="btn.learn">Saiba Mais</a>
-                    </div>
-                </div>
-
-                <!-- RICA -->
-                <div class="project-card">
-                    <div class="project-header rica">
-                        <h3>RICA</h3>
-                    </div>
-                    <div class="project-body">
-                        <p class="project-title" data-i18n="projects.rica_title">Redes Inteligentes Confiáveis e Adaptáveis</p>
-                        <p class="project-agency">CNPq - Edital Universal</p>
-                        <p class="project-desc" data-i18n="projects.rica_desc">Pesquisa em confiabilidade e segurança em redes, incluindo redes TSN como mecanismo para prover confiabilidade.</p>
-                        <a href="https://www.rettore.com.br/rica-project/" target="_blank" class="project-link" data-i18n="projects.learn_more">Saiba Mais →</a>
-                    </div>
-                </div>
-
-                <!-- Mobilidade Urbana -->
-                <div class="project-card">
-                    <div class="project-header mobility">
-                        <h3 data-i18n="projects.mobility_short">Mobilidade</h3>
-                    </div>
-                    <div class="project-body">
-                        <p class="project-title" data-i18n="projects.mobility_title">Caracterização, Modelagem e Predição da Mobilidade Urbana</p>
-                        <p class="project-agency">CNPq - Edital Universal</p>
-                        <p class="project-desc" data-i18n="projects.mobility_desc">Utilizando dados espaço-temporais e semânticos para entender e prever movimentos humanos em contexto urbano.</p>
-                        <a href="#" target="_blank" class="project-link" data-i18n="projects.learn_more">Saiba Mais →</a>
-                    </div>
-                </div>
-
-                <!-- SFI2 -->
-                <div class="project-card">
-                    <div class="project-header sfi2">
-                        <h3>SFI2</h3>
-                    </div>
-                    <div class="project-body">
-                        <p class="project-title" data-i18n="projects.sfi2_title">Fatiamento de Infraestruturas de Internet do Futuro</p>
-                        <p class="project-agency">FAPESP</p>
-                        <p class="project-desc" data-i18n="projects.sfi2_desc">Integração de tecnologias emergentes (SDN, NFV, Cloud, IoT, 5G) com a Internet legada.</p>
-                        <a href="https://sites.google.com/view/sfi2/home" target="_blank" class="project-link" data-i18n="btn.learn">Saiba Mais</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="projects-stats">
-                <div class="stat">
-                    <div class="stat-value">5</div>
-                    <div class="stat-name" data-i18n="projects.total_projects">Projetos em Execução</div>
-                </div>
-                <div class="stat">
-                    <div class="stat-value">R$ 6M+</div>
-                    <div class="stat-name" data-i18n="projects.total_funding">Financiamento Total</div>
-                </div>
-                <div class="stat">
-                    <div class="stat-value">2</div>
-                    <div class="stat-name" data-i18n="projects.funding_agencies">Agências de Fomento</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <!-- Partners and Sponsors Section -->
-    <section id="partners" class="partners" style="padding: 60px 0; background-color: white;">
-        <div class="container">
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px;">
-                
-                <!-- Collaborating Institutions -->
-                <div class="institutions">
-                    <h3 style="text-align: center; color: var(--primary-blue); margin-bottom: 30px; font-size: 1.5rem;" data-i18n="partners.institutions">Instituições Colaboradoras</h3>
-                    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; align-items: center;">
-                        <img src="assets/images/ufla-logo.png" alt="UFLA" style="height: 70px; object-fit: contain; filter: grayscale(100%) opacity(70%); transition: all 0.3s ease;" onmouseover="this.style.filter='none'" onmouseout="this.style.filter='grayscale(100%) opacity(70%)'">
-                        <img src="assets/images/ufba-logo.png" alt="UFBA" style="height: 70px; object-fit: contain; filter: grayscale(100%) opacity(70%); transition: all 0.3s ease;" onmouseover="this.style.filter='none'" onmouseout="this.style.filter='grayscale(100%) opacity(70%)'">
-                        <img src="assets/images/ufmg-logo.png" alt="UFMG" style="height: 70px; object-fit: contain; filter: grayscale(100%) opacity(70%); transition: all 0.3s ease;" onmouseover="this.style.filter='none'" onmouseout="this.style.filter='grayscale(100%) opacity(70%)'">
-                        <img src="assets/images/ita-logo.png" alt="ITA" style="height: 70px; object-fit: contain; filter: grayscale(100%) opacity(70%); transition: all 0.3s ease;" onmouseover="this.style.filter='none'" onmouseout="this.style.filter='grayscale(100%) opacity(70%)'">
-                        <img src="assets/images/fraunhoferfkie-logo.png" alt="Fraunhofer FKIE" style="height: 70px; object-fit: contain; filter: grayscale(100%) opacity(70%); transition: all 0.3s ease;" onmouseover="this.style.filter='none'" onmouseout="this.style.filter='grayscale(100%) opacity(70%)'">
-                        <img src="assets/images/unibonn-logo.png" alt="Uni-Bonn" style="height: 70px; object-fit: contain; filter: grayscale(100%) opacity(70%); transition: all 0.3s ease;" onmouseover="this.style.filter='none'" onmouseout="this.style.filter='grayscale(100%) opacity(70%)'">
-                    </div>
-                </div>
-
-                <!-- Funding Agencies -->
-                <div class="sponsors">
-                    <h3 style="text-align: center; color: var(--primary-blue); margin-bottom: 30px; font-size: 1.5rem;" data-i18n="partners.sponsors">Agências de Fomento</h3>
-                    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; align-items: center;">
-                        <img src="assets/images/cnpq-logo.png" alt="CNPq" style="height: 60px; object-fit: contain; filter: grayscale(100%) opacity(70%); transition: all 0.3s ease;" onmouseover="this.style.filter='none'" onmouseout="this.style.filter='grayscale(100%) opacity(70%)'">
-                        <img src="assets/images/fapesp-logo.png" alt="FAPESP" style="height: 60px; object-fit: contain; filter: grayscale(100%) opacity(70%); transition: all 0.3s ease;" onmouseover="this.style.filter='none'" onmouseout="this.style.filter='grayscale(100%) opacity(70%)'">
-                    </div>
-                </div>
-                
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title" data-i18n="contact.title">Entre em Contato</h2>
-            <p class="section-subtitle" data-i18n="contact.subtitle">Tem um desafio tecnológico? Traga seu problema. Juntos, podemos transformá-lo em um projeto de pesquisa e inovação.</p>
-
-            <div class="contact-content">
-                <div class="contact-info" style="grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px;">
-                    <!-- Líder Principal -->
-                    <div class="contact-item" style="background: rgba(0, 61, 122, 0.05); padding: 20px; border-radius: 8px; border-left: 4px solid var(--primary-blue);">
-                        <h4 style="color: var(--primary-blue); margin-bottom: 15px;">Prof. Dr. Paulo Rettore</h4>
-                        <p style="font-size: 0.9rem; margin-bottom: 10px; color: var(--text-light);"><strong>Líder Principal</strong></p>
-                        <div style="margin-bottom: 10px;">
-                            <i class="fas fa-envelope" style="color: var(--primary-blue); margin-right: 8px;"></i>
-                            <a href="mailto:paulo.rettore@ufla.br" style="color: var(--primary-blue); text-decoration: none;">paulo.rettore@ufla.br</a>
-                        </div>
-                        <div style="margin-bottom: 10px;">
-                            <i class="fas fa-map-marker-alt" style="color: var(--primary-blue); margin-right: 8px;"></i>
-                            <span style="font-size: 0.9rem;">Departamento de Ciência da Computação<br>Universidade Federal de Lavras (UFLA)<br>Lavras, MG, Brasil</span>
-                        </div>
-                        <div>
-                            <i class="fas fa-globe" style="color: var(--primary-blue); margin-right: 8px;"></i>
-                            <a href="https://www.rettore.com.br" target="_blank" style="color: var(--primary-blue); text-decoration: none;">www.rettore.com.br</a>
-                        </div>
-                    </div>
-                    
-                    <!-- Vice-Líder -->
-                    <div class="contact-item" style="background: rgba(0, 168, 150, 0.05); padding: 20px; border-radius: 8px; border-left: 4px solid var(--secondary-teal);">
-                        <h4 style="color: var(--secondary-teal); margin-bottom: 15px;">Prof. Dr. Bruno Pereira dos Santos</h4>
-                        <p style="font-size: 0.9rem; margin-bottom: 10px; color: var(--text-light);"><strong>Vice-Líder</strong></p>
-                        <div style="margin-bottom: 10px;">
-                            <i class="fas fa-envelope" style="color: var(--secondary-teal); margin-right: 8px;"></i>
-                            <a href="mailto:bruno.ps@ufba.br" style="color: var(--secondary-teal); text-decoration: none;">bruno.ps@ufba.br</a>
-                        </div>
-                        <div style="margin-bottom: 10px;">
-                            <i class="fas fa-map-marker-alt" style="color: var(--secondary-teal); margin-right: 8px;"></i>
-                            <span style="font-size: 0.9rem;">Sala 209 - PAF2 - DCC<br>Instituto de Computação - UFBA<br>Salvador, BA, Brasil</span>
-                        </div>
-                        <div>
-                            <i class="fas fa-globe" style="color: var(--secondary-teal); margin-right: 8px;"></i>
-                            <a href="https://bps90.github.io" target="_blank" style="color: var(--secondary-teal); text-decoration: none;">bps90.github.io</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>RISE Group</h4>
-                    <p data-i18n="footer.desc">Sistemas Inteligentes e Resilientes para Ambientes Inteligentes</p>
-                </div>
-                <div class="footer-section">
-                    <h4 data-i18n="footer.quick_links">Links Rápidos</h4>
-                    <ul>
-                        <li><a href="#about" data-i18n="footer.about">Sobre</a></li>
-                        <li><a href="#competencies" data-i18n="footer.competencies">Competências</a></li>
-                        <li><a href="#team" data-i18n="footer.team">Equipe</a></li>
-                        <li><a href="#projects" data-i18n="footer.projects">Projetos</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4 data-i18n="footer.follow">Siga-nos</h4>
-                    <div class="social-links">
-                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p data-i18n="footer.copyright">&copy; 2024 RISE Group. Todos os direitos reservados.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="assets/js/script.js"></script>
-</body>
+<!-- Navigation -->
+<nav class="navbar">
+<div class="nav-container">
+<div class="nav-logo">
+<img alt="RISE Group Logo" class="logo-img" src="assets/images/logo-rise.png"/>
+<span class="logo-text">RISE Group</span>
+</div>
+<div class="nav-toggle" id="navToggle">
+<span></span>
+<span></span>
+<span></span>
+</div>
+<ul class="nav-menu" id="navMenu">
+<li><a class="nav-link" data-i18n="nav.about" href="#about">Sobre</a></li>
+<li><a class="nav-link" data-i18n="nav.approach" href="#approach">Abordagem</a></li>
+<li><a class="nav-link" data-i18n="nav.competencies" href="#competencies">Competências</a></li>
+<li><a class="nav-link" data-i18n="nav.team" href="#team">Equipe</a></li>
+<li><a class="nav-link" data-i18n="nav.projects" href="#projects">Projetos</a></li>
+<li><a class="nav-link" data-i18n="nav.portfolio" href="portfolio.html">Portfólio</a></li>
+<li><a class="nav-link" data-i18n="nav.publications" href="publications.html">Publicações</a></li>
+<li><a class="nav-link" data-i18n="nav.contact" href="#contact">Contato</a></li>
+<li class="lang-toggle">
+<button class="btn btn-primary" id="langBtn" style="padding: 8px 16px; font-size: 0.9rem; border: none; cursor: pointer;">EN/PT</button>
+</li>
+</ul>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="hero">
+<div class="hero-content">
+<div class="hero-logo-container">
+<img alt="RISE Group" class="hero-logo" src="assets/images/logo-rise.png"/>
+</div>
+<div class="hero-text-container">
+<h1 class="hero-title" data-i18n="hero.title">Sistemas Inteligentes e Resilientes para Ambientes Inteligentes</h1>
+<p class="hero-subtitle" data-i18n="hero.subtitle">Pesquisa de Excelência em IA, Comunicação, Cibersegurança e Sistemas Adaptativos</p>
+<div class="hero-buttons">
+<a class="btn btn-primary" data-i18n="btn.learn" href="#about">Saiba Mais</a>
+<a class="btn btn-primary" data-i18n="btn.projects" href="#projects">Projetos</a>
+</div>
+</div>
+</div>
+<div class="hero-background"></div>
+</section>
+<!-- About Section -->
+<section class="about" id="about">
+<div class="container">
+<h2 class="section-title" data-i18n="about.title">Sobre o RISE Group</h2>
+<div class="about-content">
+<div class="about-text">
+<h3 data-i18n="about.origin">Origem do Grupo</h3>
+<p data-i18n="about.origin_text">O RISE Group nasceu da ambição de seus líderes em conectar melhor a pesquisa de ponta com as necessidades e demandas das indústrias locais e nacionais. A ideia de criar um grupo de pesquisa com essa missão tornou-se realidade através do projeto <strong>SiR.AI</strong> (Sistemas Resilientes para Ambientes Inteligentes), aceito no <strong>Programa Conhecimento Brasil – Atração e Fixação de Talentos</strong> (CNPq/MCTI/FNDCT nº 21/2024). Este programa forneceu o suporte necessário para estruturar uma equipe multidisciplinar e interinstitucional dedicada a pesquisa de fronteira em sistemas inteligentes e resilientes.</p>
+<h3 data-i18n="about.mission">Missão</h3>
+<p data-i18n="about.mission_text">Projetar sistemas inteligentes que compreendem seu contexto, adaptam seu comportamento e permanecem resilientes em ambientes dinâmicos, promovendo a transformação digital em setores estratégicos.</p>
+<h3 data-i18n="about.vision">Visão</h3>
+<p data-i18n="about.vision_text">Ser referência em pesquisa e inovação em sistemas ciberfísicos inteligentes, contribuindo para soluções que aumentem a segurança, eficiência e sustentabilidade de infraestruturas críticas.</p>
+</div>
+<div class="about-stats">
+<div class="stat-card">
+<div class="stat-number">25+</div>
+<div class="stat-label" data-i18n="about.members">Membros</div>
+</div>
+<div class="stat-card">
+<div class="stat-number">6</div>
+<div class="stat-label" data-i18n="about.projects">Projetos Financiados</div>
+</div>
+<div class="stat-card">
+<div class="stat-number">R$ 6M+</div>
+<div class="stat-label" data-i18n="about.funding">Financiamento</div>
+</div>
+<div class="stat-card">
+<div class="stat-number">7</div>
+<div class="stat-label" data-i18n="about.institutions">Instituições</div>
+</div>
+<div class="stat-card">
+<div class="stat-number">45</div>
+<div class="stat-label" data-i18n="about.publications">Artigos Científicos</div>
+</div>
+</div>
+<div class="about-publications" style="margin-top: 25px; padding: 20px; background: rgba(0, 61, 122, 0.05); border-radius: 8px; border-left: 4px solid var(--primary-blue);">
+<h4 data-i18n="about.publications_title" style="color: var(--primary-blue); margin-bottom: 10px;">Produção Científica</h4>
+<p data-i18n="about.publications_detail" style="margin: 8px 0; font-size: 0.95rem;"><strong>39 conferências internacionais</strong> e <strong>6 periódicos científicos</strong>, totalizando <strong>45 artigos científicos</strong> que demonstram o impacto e visibilidade da pesquisa do grupo na comunidade científica global.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Approach Section -->
+<section class="approach" id="approach">
+<div class="container">
+<h2 class="section-title" data-i18n="approach.title">Nossa Abordagem</h2>
+<p class="section-subtitle" data-i18n="approach.subtitle">Como desenvolvemos soluções para os desafios da sociedade e da indústria</p>
+<div class="approach-intro">
+<p data-i18n="approach.intro">O nome <strong>RISE</strong> reflete três conceitos fundamentais: <strong>Inteligência</strong>, <strong>Resiliência</strong> e <strong>Ambientes Inteligentes</strong>. Nossa abordagem organiza-se em quatro eixos que refletem como sistemas inteligentes realmente funcionam:</p>
+</div>
+<div class="approach-flow">
+<div class="flow-item">
+<div class="flow-icon">
+<i class="fas fa-eye"></i>
+</div>
+<h3 data-i18n="approach.perception">Percepção e Contexto</h3>
+<p data-i18n="approach.perception_desc">Compreender o ambiente através de sensores, dados e análise contextual</p>
+</div>
+<div class="flow-arrow">→</div>
+<div class="flow-item">
+<div class="flow-icon">
+<i class="fas fa-brain"></i>
+</div>
+<h3 data-i18n="approach.decision">Decisão e Inteligência</h3>
+<p data-i18n="approach.decision_desc">Tomar decisões autônomas através de IA e aprendizado de máquina</p>
+</div>
+<div class="flow-arrow">→</div>
+<div class="flow-item">
+<div class="flow-icon">
+<i class="fas fa-network-wired"></i>
+</div>
+<h3 data-i18n="approach.connectivity">Conectividade e Resiliência</h3>
+<p data-i18n="approach.connectivity_desc">Comunicar e operar de forma resiliente em redes distribuídas</p>
+</div>
+<div class="flow-arrow">→</div>
+<div class="flow-item">
+<div class="flow-icon">
+<i class="fas fa-rocket"></i>
+</div>
+<h3 data-i18n="approach.applications">Aplicações e Transformação Digital</h3>
+<p data-i18n="approach.applications_desc">Gerar impacto em aplicações reais e transformação digital</p>
+</div>
+</div>
+<div class="approach-note">
+<p data-i18n="approach.note">Esta organização acomoda naturalmente mobilidade, ciência de contexto, IA, segurança, comunicações e aplicações, sem tratar nenhuma tecnologia específica como um fim em si mesma. As tecnologias se transformam ou são substituídas, mas nossa missão continua.</p>
+</div>
+</div>
+</section>
+<!-- Competencies Section -->
+<section class="competencies" id="competencies">
+<div class="container">
+<h2 class="section-title" data-i18n="competencies.title">Competências, Tecnologias e Domínios</h2>
+<p class="section-subtitle" data-i18n="competencies.subtitle">Uma abordagem híbrida para classificação e colaboração</p>
+<div class="competencies-grid">
+<!-- Scientific Competencies -->
+<div class="competency-card">
+<div class="card-header competencies-header">
+<i class="fas fa-flask"></i>
+<h3 data-i18n="competencies.scientific">Competências Científicas</h3>
+</div>
+<ul class="competency-list">
+<li data-i18n="competencies.ai">Inteligência Artificial e Sistemas Adaptativos</li>
+<li data-i18n="competencies.communications">Comunicações e Sistemas Distribuídos</li>
+<li data-i18n="competencies.cybersecurity">Cibersegurança e Sistemas Resilientes</li>
+<li data-i18n="competencies.context">Ciência de Contexto e Computação Pervasiva</li>
+</ul>
+</div>
+<!-- Enabling Technologies -->
+<div class="competency-card">
+<div class="card-header technologies-header">
+<i class="fas fa-microchip"></i>
+<h3 data-i18n="competencies.technologies">Tecnologias Habilitadoras</h3>
+</div>
+<ul class="competency-list">
+<li data-i18n="competencies.llm">LLMs e IA Generativa</li>
+<li data-i18n="competencies.ml">Aprendizado de Máquina e Aprendizado por Reforço</li>
+<li data-i18n="competencies.iot">IoT e Sistemas Ciberfísicos</li>
+<li data-i18n="competencies.edge">Edge/Cloud Computing</li>
+<li data-i18n="competencies.5g">5G/6G e Redes Inteligentes</li>
+<li data-i18n="competencies.digital_twins">Gêmeos Digitais</li>
+<li data-i18n="competencies.vision">Visão Computacional</li>
+<li data-i18n="competencies.agents">Agentes Inteligentes</li>
+</ul>
+</div>
+<!-- Application Domains -->
+<div class="competency-card">
+<div class="card-header domains-header">
+<i class="fas fa-globe"></i>
+<h3 data-i18n="competencies.domains">Domínios de Aplicação</h3>
+</div>
+<ul class="competency-list">
+<li data-i18n="competencies.agriculture">Agronegócio</li>
+<li data-i18n="competencies.industry">Indústria 4.0</li>
+<li data-i18n="competencies.mobility">Mobilidade Inteligente</li>
+<li data-i18n="competencies.smart_cities">Cidades Inteligentes</li>
+<li data-i18n="competencies.health">Saúde Digital</li>
+<li data-i18n="competencies.energy">Energia e Infraestruturas Críticas</li>
+<li data-i18n="competencies.logistics">Logística</li>
+<li data-i18n="competencies.defense">Defesa</li>
+</ul>
+</div>
+</div>
+<div class="competencies-example">
+<h3 data-i18n="competencies.example_title">Exemplo de Classificação</h3>
+<p data-i18n="competencies.example_project">Projeto: LLMs para automação e manutenção preditiva em fábricas inteligentes</p>
+<div class="example-tags">
+<div class="tag competencies-tag">
+<strong data-i18n="competencies.competencies_label">Competências:</strong>
+<span data-i18n="competencies.example_comp">IA e Sistemas Adaptativos; Ciência de Contexto</span>
+</div>
+<div class="tag technologies-tag">
+<strong data-i18n="competencies.technologies_label">Tecnologias:</strong>
+<span data-i18n="competencies.example_tech">LLMs, Edge Computing, Visão Computacional</span>
+</div>
+<div class="tag domains-tag">
+<strong data-i18n="competencies.domains_label">Domínio:</strong>
+<span data-i18n="competencies.example_domain">Indústria 4.0</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Team Section -->
+<section class="team" id="team">
+<div class="container">
+<h2 class="section-title" data-i18n="team.title">Equipe</h2>
+<p class="section-subtitle" data-i18n="team.subtitle">Pesquisadores e colaboradores</p>
+<div class="team-grid">
+<!-- Leaders and Researchers -->
+<div class="team-category">
+<h3 class="team-category-title" data-i18n="team.leaders">Liderança e Pesquisadores</h3>
+<h4 style="margin-top: 0; margin-bottom: 15px; color: var(--secondary-blue);">Liderança</h4>
+<div class="team-members">
+<div class="team-member">
+<div class="member-info">
+<h4>Prof. Dr. Paulo Rettore</h4>
+<p class="member-institution">UFLA - Líder Principal</p>
+<p class="member-expertise">Sistemas Distribuídos, Redes Inteligentes, Resiliência, Cibersegurança, Cidades Inteligentes</p>
+<a class="member-link" href="http://lattes.cnpq.br/9765485978306232" target="_blank">Lattes</a>
+</div>
+</div>
+<div class="team-member">
+<div class="member-info">
+<h4>Prof. Dr. Bruno P. Santos</h4>
+<p class="member-institution">UFBA - Vice-Líder</p>
+<p class="member-expertise">Redes, IoT, Sistemas Distribuídos</p>
+<a class="member-link" href="http://lattes.cnpq.br/0092226104911153" target="_blank">Lattes</a>
+</div>
+</div>
+</div>
+<h4 style="margin-top: 25px; margin-bottom: 15px; color: var(--secondary-blue);">Pesquisadores</h4>
+<div class="team-members">
+<div class="team-member">
+<div class="member-info">
+<h4>Prof. Dr. Luiz Henrique Andrade Correia</h4>
+<p class="member-institution">UFLA</p>
+<p class="member-expertise">Redes de Sensores Sem Fio, Redes Móveis, Inteligência Artificial.</p>
+<a class="member-link" href="http://lattes.cnpq.br/0453754730316303" target="_blank">Lattes</a>
+</div>
+</div>
+<div class="team-member">
+<div class="member-info">
+<h4>Prof. Dr. Clayson Celes</h4>
+<p class="member-institution">ITA</p>
+<p class="member-expertise">Mobilidade Urbana, Sistemas Ciberfísicos, IA</p>
+<a class="member-link" href="http://lattes.cnpq.br/7264126014293049" target="_blank">Lattes</a>
+</div>
+</div>
+<div class="team-member">
+<div class="member-info">
+<h4>Prof. Dr. Jose Marcos</h4>
+<p class="member-institution">UFMG</p>
+<p class="member-expertise">Redes 5G, Orquestração, Programabilidade</p>
+<a class="member-link" href="http://lattes.cnpq.br/7955837132687218" target="_blank">Lattes</a>
+</div>
+</div>
+<div class="team-member">
+<div class="member-info">
+<h4>Mr. Philipp Zissner</h4>
+<p class="member-institution">Fraunhofer FKIE (Alemanha)</p>
+<p class="member-expertise">Redes Inteligentes, Sistemas Distribuídos, Segurança</p>
+</div>
+</div>
+<div class="team-member">
+<div class="member-info">
+<h4>Mr. Sean Kloth</h4>
+<p class="member-institution">Fraunhofer FKIE (Alemanha)</p>
+<p class="member-expertise">Redes, IA e Cibersegurança</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Students -->
+<div class="team-category"><h3 class="team-category-title" data-lattes-students-section="true"><span class="lattes-locale" data-lattes-en="Students and Researchers" data-lattes-pt="Estudantes e Pesquisadores">Estudantes e Pesquisadores</span></h3><div class="lattes-advising-block" data-lattes-generated="true"><p class="lattes-advising-count"><span class="lattes-locale" data-lattes-en="33 ongoing orientations · 42 concluded since 2024; all 42 completed orientations are listed below." data-lattes-pt="33 orientações em andamento · 42 concluídas desde 2024; todas as 42 orientações concluídas estão listadas abaixo.">33 orientações em andamento · 42 concluídas desde 2024; todas as 42 orientações concluídas estão listadas abaixo.</span></p><div class="lattes-advising-status ongoing"><h4 class="lattes-advising-title"><span class="lattes-locale" data-lattes-en="Ongoing Advising" data-lattes-pt="Orientações em andamento">Orientações em andamento</span></h4><div class="lattes-supervisor-group"><h5 class="lattes-supervisor-heading"><span class="lattes-locale" data-lattes-en="Supervisor: Paulo Henrique Lopes Rettore" data-lattes-pt="Orientador(a): Paulo Henrique Lopes Rettore">Orientador(a): Paulo Henrique Lopes Rettore</span></h5><h6 class="lattes-degree-heading"><span class="lattes-locale" data-lattes-en="PhD students (1)" data-lattes-pt="Estudantes de doutorado (1)">Estudantes de doutorado (1)</span></h6><div class="team-members lattes-advising-members"><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="luis henrique cantelli reis|estudo e analise sobre protocolos de roteamentos em redes de vants|2026|phd" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Luis Henrique Cantelli Reis" data-lattes-pt="Luis Henrique Cantelli Reis">Luis Henrique Cantelli Reis</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Universidade Federal de Minas Gerais · Year: 2026" data-lattes-pt="Universidade Federal de Minas Gerais · Ano: 2026">Universidade Federal de Minas Gerais · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Estudo e análise sobre protocolos de roteamentos em redes de VANTs" data-lattes-pt="Estudo e análise sobre protocolos de roteamentos em redes de VANTs">Estudo e análise sobre protocolos de roteamentos em redes de VANTs</span></p></div></div></div><h6 class="lattes-degree-heading"><span class="lattes-locale" data-lattes-en="Master's students (7)" data-lattes-pt="Estudantes de mestrado (7)">Estudantes de mestrado (7)</span></h6><div class="team-members lattes-advising-members"><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="zeyad emara|training multi agent drone positioning and routing in a real time network emulation|2026|masters" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Zeyad Emara" data-lattes-pt="Zeyad Emara">Zeyad Emara</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="University of Bonn · Year: 2026" data-lattes-pt="University of Bonn · Ano: 2026">University of Bonn · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Training Multi-agent Drone Positioning and Routing in a Real-time Network Emulation" data-lattes-pt="Training Multi-agent Drone Positioning and Routing in a Real-time Network Emulation">Training Multi-agent Drone Positioning and Routing in a Real-time Network Emulation</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="vijay anantharaman|exploring generative ai tools to support the network security diagnosis|2026|masters" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Vijay Anantharaman" data-lattes-pt="Vijay Anantharaman">Vijay Anantharaman</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="University of Bonn, Institut für Informatik · Year: 2026" data-lattes-pt="University of Bonn, Institut für Informatik · Ano: 2026">University of Bonn, Institut für Informatik · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Exploring generative AI tools to support the network security diagnosis" data-lattes-pt="Exploring generative AI tools to support the network security diagnosis">Exploring generative AI tools to support the network security diagnosis</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="suleiman odeh|simulating cyber attacks in realistic iot environment|2026|masters" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Suleiman Odeh" data-lattes-pt="Suleiman Odeh">Suleiman Odeh</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="University of Bonn, Institut für Informatik · Year: 2026" data-lattes-pt="University of Bonn, Institut für Informatik · Ano: 2026">University of Bonn, Institut für Informatik · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Simulating Cyber Attacks in Realistic IoT environment" data-lattes-pt="Simulating Cyber Attacks in Realistic IoT environment">Simulating Cyber Attacks in Realistic IoT environment</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="johannes kretz|emulating cyber operations research gym cyborg|2026|masters" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Johannes Kretz" data-lattes-pt="Johannes Kretz">Johannes Kretz</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="University of Bonn, Institut für Informatik · Year: 2026" data-lattes-pt="University of Bonn, Institut für Informatik · Ano: 2026">University of Bonn, Institut für Informatik · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Emulating Cyber Operations Research Gym (CybORG)" data-lattes-pt="Emulating Cyber Operations Research Gym (CybORG)">Emulating Cyber Operations Research Gym (CybORG)</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="sebastian burfeid|netgen generative network environments|2025|masters" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Sebastian Burfeid" data-lattes-pt="Sebastian Burfeid">Sebastian Burfeid</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="University of Bonn, Institut für Informatik · Year: 2025" data-lattes-pt="University of Bonn, Institut für Informatik · Ano: 2025">University of Bonn, Institut für Informatik · Ano: 2025</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="NetGen: Generative Network Environments" data-lattes-pt="NetGen: Generative Network Environments">NetGen: Generative Network Environments</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="antonio de sousa cruz neto|avaliacao experimental do uso de modelos de linguagem de grande escala na geracao de codigos para automacao residencial e emulacao de redes sem fio|2025|masters" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Antonio de Sousa Cruz Neto" data-lattes-pt="Antonio de Sousa Cruz Neto">Antonio de Sousa Cruz Neto</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Universidade Federal da Bahia · Year: 2025" data-lattes-pt="Universidade Federal da Bahia · Ano: 2025">Universidade Federal da Bahia · Ano: 2025</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Avaliação experimental do uso de modelos de linguagem de grande escala na geração de códigos para automação residencial e emulação de redes sem fio" data-lattes-pt="Avaliação experimental do uso de modelos de linguagem de grande escala na geração de códigos para automação residencial e emulação de redes sem fio">Avaliação experimental do uso de modelos de linguagem de grande escala na geração de códigos para automação residencial e emulação de redes sem fio</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="leon luca lausberg|designing iot mobility model based on abstract relationships characterization and aplication|2024|masters" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Leon Luca Lausberg" data-lattes-pt="Leon Luca Lausberg">Leon Luca Lausberg</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="University of Bonn, Institut für Informatik · Year: 2024" data-lattes-pt="University of Bonn, Institut für Informatik · Ano: 2024">University of Bonn, Institut für Informatik · Ano: 2024</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Designing IoT Mobility Model Based on Abstract Relationships: Characterization and Aplication" data-lattes-pt="Designing IoT Mobility Model Based on Abstract Relationships: Characterization and Aplication">Designing IoT Mobility Model Based on Abstract Relationships: Characterization and Aplication</span></p></div></div></div><h6 class="lattes-degree-heading"><span class="lattes-locale" data-lattes-en="Undergraduate — IC (8)" data-lattes-pt="Graduação — IC (Iniciação Científica) (8)">Graduação — IC (Iniciação Científica) (8)</span></h6><div class="team-members lattes-advising-members"><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="murilo santos lopes carvalho|fine tuning de modelos de linguagem para resolucao de problemas especificos em sistemas inteligentes|2026|bachelor" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Murilo Santos Lopes Carvalho" data-lattes-pt="Murilo Santos Lopes Carvalho">Murilo Santos Lopes Carvalho</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Universidade Federal de Lavras · Year: 2026" data-lattes-pt="Universidade Federal de Lavras · Ano: 2026">Universidade Federal de Lavras · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Fine-tuning de Modelos de Linguagem para Resolução de Problemas Específicos em Sistemas Inteligentes" data-lattes-pt="Fine-tuning de Modelos de Linguagem para Resolução de Problemas Específicos em Sistemas Inteligentes">Fine-tuning de Modelos de Linguagem para Resolução de Problemas Específicos em Sistemas Inteligentes</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="murilo bergo|deteccao de rotinas contexto e anomalias para automacao resiliente em casas inteligentes|2026|bachelor" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Murilo Bergo" data-lattes-pt="Murilo Bergo">Murilo Bergo</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Universidade Federal de Lavras · Year: 2026" data-lattes-pt="Universidade Federal de Lavras · Ano: 2026">Universidade Federal de Lavras · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Detecção de Rotinas, Contexto e Anomalias para Automação Resiliente em Casas Inteligentes" data-lattes-pt="Detecção de Rotinas, Contexto e Anomalias para Automação Resiliente em Casas Inteligentes">Detecção de Rotinas, Contexto e Anomalias para Automação Resiliente em Casas Inteligentes</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="matheus nogueira de souza|modelagem e simulacao de cenarios iot para casas inteligentes resilientes|2026|bachelor" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Matheus Nogueira de Souza" data-lattes-pt="Matheus Nogueira de Souza">Matheus Nogueira de Souza</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Universidade Federal de Lavras · Year: 2026" data-lattes-pt="Universidade Federal de Lavras · Ano: 2026">Universidade Federal de Lavras · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Modelagem e Simulação de Cenários IoT para Casas Inteligentes Resilientes" data-lattes-pt="Modelagem e Simulação de Cenários IoT para Casas Inteligentes Resilientes">Modelagem e Simulação de Cenários IoT para Casas Inteligentes Resilientes</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="maria eduarda da silva pereira|em direcao a um ambiente de aprendizado em ciberseguranca para treinamento de agentes autonomos|2026|bachelor" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Maria Eduarda da Silva Pereira" data-lattes-pt="Maria Eduarda da Silva Pereira">Maria Eduarda da Silva Pereira</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Universidade Federal de Lavras · Year: 2026" data-lattes-pt="Universidade Federal de Lavras · Ano: 2026">Universidade Federal de Lavras · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Em Direção a um Ambiente de Aprendizado em Cibersegurança para Treinamento de Agentes Autônomos" data-lattes-pt="Em Direção a um Ambiente de Aprendizado em Cibersegurança para Treinamento de Agentes Autônomos">Em Direção a um Ambiente de Aprendizado em Cibersegurança para Treinamento de Agentes Autônomos</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="lucas henrique barros duarte|identificacao de dispositivos iot e analise de seguranca por padroes de trafego de rede|2026|bachelor" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Lucas Henrique Barros Duarte" data-lattes-pt="Lucas Henrique Barros Duarte">Lucas Henrique Barros Duarte</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Universidade Federal de Lavras · Year: 2026" data-lattes-pt="Universidade Federal de Lavras · Ano: 2026">Universidade Federal de Lavras · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Identificação de Dispositivos IoT e Análise de Segurança por Padrões de Tráfego de Rede" data-lattes-pt="Identificação de Dispositivos IoT e Análise de Segurança por Padrões de Tráfego de Rede">Identificação de Dispositivos IoT e Análise de Segurança por Padrões de Tráfego de Rede</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="kaiky nassar santos silva|integracao de dispositivos nuvem e coleta de dados em um testbed de casa inteligente|2026|bachelor" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Kaiky Nassar Santos Silva" data-lattes-pt="Kaiky Nassar Santos Silva">Kaiky Nassar Santos Silva</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Universidade Federal de Lavras · Year: 2026" data-lattes-pt="Universidade Federal de Lavras · Ano: 2026">Universidade Federal de Lavras · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Integração de Dispositivos, Nuvem e Coleta de Dados em um Testbed de Casa Inteligente" data-lattes-pt="Integração de Dispositivos, Nuvem e Coleta de Dados em um Testbed de Casa Inteligente">Integração de Dispositivos, Nuvem e Coleta de Dados em um Testbed de Casa Inteligente</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="carolina carvalho mauricio silva|sistemas ciberfisicos em seguranca publica deteccao e treinamento de padroes em videos usando ai|2026|bachelor" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Carolina Carvalho Maurício Silva" data-lattes-pt="Carolina Carvalho Maurício Silva">Carolina Carvalho Maurício Silva</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Universidade Federal de Lavras · Year: 2026" data-lattes-pt="Universidade Federal de Lavras · Ano: 2026">Universidade Federal de Lavras · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Sistemas ciberfísicos em segurança pública - detecção e treinamento de padrões em vídeos usando AI" data-lattes-pt="Sistemas ciberfísicos em segurança pública - detecção e treinamento de padrões em vídeos usando AI">Sistemas ciberfísicos em segurança pública - detecção e treinamento de padrões em vídeos usando AI</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="augusto cremasco franco dias|seguranca e soberania em sistemas de inteligencia artificial vulnerabilidades e contramedidas em modelos de linguagem|2026|bachelor" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Augusto Cremasco Franco Dias" data-lattes-pt="Augusto Cremasco Franco Dias">Augusto Cremasco Franco Dias</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Universidade Federal de Lavras · Year: 2026" data-lattes-pt="Universidade Federal de Lavras · Ano: 2026">Universidade Federal de Lavras · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Segurança e Soberania em Sistemas de Inteligência Artificial: Vulnerabilidades e Contramedidas em Modelos de Linguagem" data-lattes-pt="Segurança e Soberania em Sistemas de Inteligência Artificial: Vulnerabilidades e Contramedidas em Modelos de Linguagem">Segurança e Soberania em Sistemas de Inteligência Artificial: Vulnerabilidades e Contramedidas em Modelos de Linguagem</span></p></div></div></div></div><div class="lattes-supervisor-group"><h5 class="lattes-supervisor-heading"><span class="lattes-locale" data-lattes-en="Supervisor: Luiz Henrique Andrade Correia" data-lattes-pt="Orientador(a): Luiz Henrique Andrade Correia">Orientador(a): Luiz Henrique Andrade Correia</span></h5><h6 class="lattes-degree-heading"><span class="lattes-locale" data-lattes-en="PhD students (3)" data-lattes-pt="Estudantes de doutorado (3)">Estudantes de doutorado (3)</span></h6><div class="team-members lattes-advising-members"><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="julio cesar sousa de lima|desenvolvimento de redes 5g em arquiteturas open ran para aplicacoes de realidade aumentada|2026|phd" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Júlio Cesar Sousa de Lima" data-lattes-pt="Júlio Cesar Sousa de Lima">Júlio Cesar Sousa de Lima</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Universidade Federal de Lavras · Year: 2026" data-lattes-pt="Universidade Federal de Lavras · Ano: 2026">Universidade Federal de Lavras · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Desenvolvimento de Redes 5G em Arquiteturas Open RAN para Aplicações de Realidade Aumentada" data-lattes-pt="Desenvolvimento de Redes 5G em Arquiteturas Open RAN para Aplicações de Realidade Aumentada">Desenvolvimento de Redes 5G em Arquiteturas Open RAN para Aplicações de Realidade Aumentada</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="fabricio daniel freitas|conectividade 5g para a gestao integrada de recursos em cidades inteligentes e agricultura de precisao|2026|phd" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Fabrício Daniel Freitas" data-lattes-pt="Fabrício Daniel Freitas">Fabrício Daniel Freitas</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Universidade Federal de Lavras · Year: 2026" data-lattes-pt="Universidade Federal de Lavras · Ano: 2026">Universidade Federal de Lavras · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Conectividade 5G para a Gestão Integrada de Recursos em Cidades Inteligentes e Agricultura de Precisão" data-lattes-pt="Conectividade 5G para a Gestão Integrada de Recursos em Cidades Inteligentes e Agricultura de Precisão">Conectividade 5G para a Gestão Integrada de Recursos em Cidades Inteligentes e Agricultura de Precisão</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="adalberto mendes|randomizacao de endereco mac rcm como mecanismo de privacidade por design|2026|phd" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Adalberto Mendes" data-lattes-pt="Adalberto Mendes">Adalberto Mendes</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Universidade Federal de Lavras · Year: 2026" data-lattes-pt="Universidade Federal de Lavras · Ano: 2026">Universidade Federal de Lavras · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Randomização de Endereço MAC (RCM) como Mecanismo de Privacidade por Design" data-lattes-pt="Randomização de Endereço MAC (RCM) como Mecanismo de Privacidade por Design">Randomização de Endereço MAC (RCM) como Mecanismo de Privacidade por Design</span></p></div></div></div><h6 class="lattes-degree-heading"><span class="lattes-locale" data-lattes-en="Master's students (3)" data-lattes-pt="Estudantes de mestrado (3)">Estudantes de mestrado (3)</span></h6><div class="team-members lattes-advising-members"><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="rafael de caravalho|ferramentas contra perda e vazemento de dados no contexto juriidico|2026|masters" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Rafael de Caravalho" data-lattes-pt="Rafael de Caravalho">Rafael de Caravalho</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Universidade Federal de Lavras · Year: 2026" data-lattes-pt="Universidade Federal de Lavras · Ano: 2026">Universidade Federal de Lavras · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Ferramentas contra perda e vazemento de dados no contexto juríidico" data-lattes-pt="Ferramentas contra perda e vazemento de dados no contexto juríidico">Ferramentas contra perda e vazemento de dados no contexto juríidico</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="evaldo galvao mendonca|orquestracao transparente de computacao hibrida em dispositivos arm reaproveitados|2026|masters" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Evaldo Galvão Mendonça" data-lattes-pt="Evaldo Galvão Mendonça">Evaldo Galvão Mendonça</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Universidade Federal de Lavras · Year: 2026" data-lattes-pt="Universidade Federal de Lavras · Ano: 2026">Universidade Federal de Lavras · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Orquestração Transparente de Computação Híbrida em Dispositivos ARM Reaproveitados" data-lattes-pt="Orquestração Transparente de Computação Híbrida em Dispositivos ARM Reaproveitados">Orquestração Transparente de Computação Híbrida em Dispositivos ARM Reaproveitados</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="jairo antonio resende paviani|deteccao de ataques ddos usando machine learning um estudo com validacao cruzada e aplicacao em ambiente real|2025|masters" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Jairo Antonio Resende Paviani" data-lattes-pt="Jairo Antonio Resende Paviani">Jairo Antonio Resende Paviani</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Universidade Federal de Lavras · Year: 2025" data-lattes-pt="Universidade Federal de Lavras · Ano: 2025">Universidade Federal de Lavras · Ano: 2025</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Detecção de Ataques DDoS usando Machine Learning: Um Estudo com Validação Cruzada e Aplicação em Ambiente Real" data-lattes-pt="Detecção de Ataques DDoS usando Machine Learning: Um Estudo com Validação Cruzada e Aplicação em Ambiente Real">Detecção de Ataques DDoS usando Machine Learning: Um Estudo com Validação Cruzada e Aplicação em Ambiente Real</span></p></div></div></div></div><div class="lattes-supervisor-group"><h5 class="lattes-supervisor-heading"><span class="lattes-locale" data-lattes-en="Supervisor: Clayson Sandro Francisco de Sousa Celes" data-lattes-pt="Orientador(a): Clayson Sandro Francisco de Sousa Celes">Orientador(a): Clayson Sandro Francisco de Sousa Celes</span></h5><h6 class="lattes-degree-heading"><span class="lattes-locale" data-lattes-en="Undergraduate — IC (6)" data-lattes-pt="Graduação — IC (Iniciação Científica) (6)">Graduação — IC (Iniciação Científica) (6)</span></h6><div class="team-members lattes-advising-members"><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="pedro dylan freires fernandes|aprendizagem de representacoes geoespaciais para caracterizacao de padroes e predicao da mobilidade urbana|2026|bachelor" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Pedro Dylan Freires Fernandes" data-lattes-pt="Pedro Dylan Freires Fernandes">Pedro Dylan Freires Fernandes</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Instituto Federal do Ceará · Year: 2026" data-lattes-pt="Instituto Federal do Ceará · Ano: 2026">Instituto Federal do Ceará · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Aprendizagem de Representações Geoespaciais para Caracterização de Padrões e Predição da Mobilidade Urbana" data-lattes-pt="Aprendizagem de Representações Geoespaciais para Caracterização de Padrões e Predição da Mobilidade Urbana">Aprendizagem de Representações Geoespaciais para Caracterização de Padrões e Predição da Mobilidade Urbana</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="nicoly maria de oliveira lima|plataforma de visualizacao analitica e monitoramento espaco temporal para mobilidade urbana|2026|bachelor" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Nicoly Maria de Oliveira Lima" data-lattes-pt="Nicoly Maria de Oliveira Lima">Nicoly Maria de Oliveira Lima</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Instituto Federal do Ceará · Year: 2026" data-lattes-pt="Instituto Federal do Ceará · Ano: 2026">Instituto Federal do Ceará · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Plataforma de Visualização Analítica e Monitoramento Espaço-Temporal para Mobilidade Urbana." data-lattes-pt="Plataforma de Visualização Analítica e Monitoramento Espaço-Temporal para Mobilidade Urbana.">Plataforma de Visualização Analítica e Monitoramento Espaço-Temporal para Mobilidade Urbana.</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="matheus da silva mota santos|agentes baseados em llm para automacao de mlops em sistemas distribuidos|2026|bachelor" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Matheus da Silva Mota Santos" data-lattes-pt="Matheus da Silva Mota Santos">Matheus da Silva Mota Santos</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Instituto Tecnológico de Aeronáutica · Year: 2026" data-lattes-pt="Instituto Tecnológico de Aeronáutica · Ano: 2026">Instituto Tecnológico de Aeronáutica · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Agentes Baseados em LLM para Automação de MLOps em Sistemas Distribuídos" data-lattes-pt="Agentes Baseados em LLM para Automação de MLOps em Sistemas Distribuídos">Agentes Baseados em LLM para Automação de MLOps em Sistemas Distribuídos</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="marcela lima fernandes|modelos de mobilidade tatica para avaliacao de redes de comunicacoes em cenarios orientados a missao|2026|bachelor" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Marcela Lima Fernandes" data-lattes-pt="Marcela Lima Fernandes">Marcela Lima Fernandes</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Instituto Tecnológico de Aeronáutica · Year: 2026" data-lattes-pt="Instituto Tecnológico de Aeronáutica · Ano: 2026">Instituto Tecnológico de Aeronáutica · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Modelos de Mobilidade Tática para Avaliação de Redes de Comunicações em Cenários Orientados à Missão" data-lattes-pt="Modelos de Mobilidade Tática para Avaliação de Redes de Comunicações em Cenários Orientados à Missão">Modelos de Mobilidade Tática para Avaliação de Redes de Comunicações em Cenários Orientados à Missão</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="joao pedro lopes machado|arcabouco computacional para tratamento qualidade e descoberta de padroes espaco temporais e semanticos em dados de mobilidade urbana|2026|bachelor" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="João Pedro Lopes Machado" data-lattes-pt="João Pedro Lopes Machado">João Pedro Lopes Machado</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Instituto Federal do Ceará · Year: 2026" data-lattes-pt="Instituto Federal do Ceará · Ano: 2026">Instituto Federal do Ceará · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Arcabouço Computacional para Tratamento, Qualidade e Descoberta de Padrões Espaço-Temporais e Semânticos em Dados de Mobilidade Urbana" data-lattes-pt="Arcabouço Computacional para Tratamento, Qualidade e Descoberta de Padrões Espaço-Temporais e Semânticos em Dados de Mobilidade Urbana">Arcabouço Computacional para Tratamento, Qualidade e Descoberta de Padrões Espaço-Temporais e Semânticos em Dados de Mobilidade Urbana</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="amanda dos santos rodrigues|arquitetura para interoperabilidade de dados de mobilidade e disponibilizacao de servicos via api|2026|bachelor" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Amanda dos Santos Rodrigues" data-lattes-pt="Amanda dos Santos Rodrigues">Amanda dos Santos Rodrigues</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Instituto Federal do Ceará · Year: 2026" data-lattes-pt="Instituto Federal do Ceará · Ano: 2026">Instituto Federal do Ceará · Ano: 2026</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Arquitetura para Interoperabilidade de Dados de Mobilidade e Disponibilização de Serviços via API" data-lattes-pt="Arquitetura para Interoperabilidade de Dados de Mobilidade e Disponibilização de Serviços via API">Arquitetura para Interoperabilidade de Dados de Mobilidade e Disponibilização de Serviços via API</span></p></div></div></div></div><div class="lattes-supervisor-group"><h5 class="lattes-supervisor-heading"><span class="lattes-locale" data-lattes-en="Supervisor: Bruno Pereira dos Santos" data-lattes-pt="Orientador(a): Bruno Pereira dos Santos">Orientador(a): Bruno Pereira dos Santos</span></h5><h6 class="lattes-degree-heading"><span class="lattes-locale" data-lattes-en="PhD students (1)" data-lattes-pt="Estudantes de doutorado (1)">Estudantes de doutorado (1)</span></h6><div class="team-members lattes-advising-members"><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="victor soares cardel|interoperabilidade pragmatica em redes de computadores|2025|phd" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="Victor Soares Cardel" data-lattes-pt="Victor Soares Cardel">Victor Soares Cardel</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Universidade Federal da Bahia · Year: 2025" data-lattes-pt="Universidade Federal da Bahia · Ano: 2025">Universidade Federal da Bahia · Ano: 2025</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="Interoperabilidade Pragmática em Redes de Computadores" data-lattes-pt="Interoperabilidade Pragmática em Redes de Computadores">Interoperabilidade Pragmática em Redes de Computadores</span></p></div></div></div><h6 class="lattes-degree-heading"><span class="lattes-locale" data-lattes-en="Master's students (4)" data-lattes-pt="Estudantes de mestrado (4)">Estudantes de mestrado (4)</span></h6><div class="team-members lattes-advising-members"><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="patrick cesar santos silva|a definir|2025|masters" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="PATRICK CÉSAR SANTOS SILVA" data-lattes-pt="PATRICK CÉSAR SANTOS SILVA">PATRICK CÉSAR SANTOS SILVA</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Universidade Federal da Bahia · Year: 2025" data-lattes-pt="Universidade Federal da Bahia · Ano: 2025">Universidade Federal da Bahia · Ano: 2025</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="A definir" data-lattes-pt="A definir">A definir</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="italo gabriel da cunha santos|a definir|2025|masters" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="ITALO GABRIEL DA CUNHA SANTOS" data-lattes-pt="ITALO GABRIEL DA CUNHA SANTOS">ITALO GABRIEL DA CUNHA SANTOS</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Universidade Federal da Bahia · Year: 2025" data-lattes-pt="Universidade Federal da Bahia · Ano: 2025">Universidade Federal da Bahia · Ano: 2025</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="A definir" data-lattes-pt="A definir">A definir</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="gabriel silva caldas|a definir|2025|masters" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="GABRIEL SILVA CALDAS" data-lattes-pt="GABRIEL SILVA CALDAS">GABRIEL SILVA CALDAS</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Universidade Federal da Bahia · Year: 2025" data-lattes-pt="Universidade Federal da Bahia · Ano: 2025">Universidade Federal da Bahia · Ano: 2025</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="A definir" data-lattes-pt="A definir">A definir</span></p></div></div><div class="team-member lattes-advising-card" data-lattes-generated="true" data-lattes-key="antonio de sousa cruz neto|a definir|2025|masters" data-lattes-status="ongoing"><div class="member-info"><h4><span class="lattes-locale" data-lattes-en="ANTONIO DE SOUSA CRUZ NETO" data-lattes-pt="ANTONIO DE SOUSA CRUZ NETO">ANTONIO DE SOUSA CRUZ NETO</span></h4><p class="member-institution"><span class="lattes-locale" data-lattes-en="Universidade Federal da Bahia · Year: 2025" data-lattes-pt="Universidade Federal da Bahia · Ano: 2025">Universidade Federal da Bahia · Ano: 2025</span></p><p class="member-expertise"><span class="lattes-locale" data-lattes-en="A definir" data-lattes-pt="A definir">A definir</span></p></div></div></div></div></div><div class="lattes-advising-status completed"><h4 class="lattes-advising-title"><span class="lattes-locale" data-lattes-en="Completed work" data-lattes-pt="Trabalhos concluídos">Trabalhos concluídos</span></h4><div aria-label="Completed works / Trabalhos concluídos" class="lattes-completed-table-wrap" role="region" tabindex="0"><table class="lattes-completed-table" data-lattes-completed-table="true"><caption><span class="lattes-locale" data-lattes-en="Completed works" data-lattes-pt="Trabalhos concluídos">Trabalhos concluídos</span></caption><thead><tr><th scope="col"><span class="lattes-locale" data-lattes-en="Student" data-lattes-pt="Aluno">Aluno</span></th><th scope="col"><span class="lattes-locale" data-lattes-en="University" data-lattes-pt="Universidade">Universidade</span></th><th scope="col"><span class="lattes-locale" data-lattes-en="Year" data-lattes-pt="Ano">Ano</span></th><th scope="col"><span class="lattes-locale" data-lattes-en="Type" data-lattes-pt="Tipo">Tipo</span></th><th scope="col"><span class="lattes-locale" data-lattes-en="Work title" data-lattes-pt="Título do trabalho">Título do trabalho</span></th><th scope="col"><span class="lattes-locale" data-lattes-en="Supervisors" data-lattes-pt="Orientadores">Orientadores</span></th></tr></thead><tbody><tr data-lattes-degree="bachelor" data-lattes-key="wesley henrique santos abreu|predicao de sinal 4g e 5g aplicada a viabilidade de fwa rural|2026|bachelor" data-lattes-type="bachelor:tcc"><td><span class="lattes-locale" data-lattes-en="WESLEY HENRIQUE SANTOS ABREU" data-lattes-pt="WESLEY HENRIQUE SANTOS ABREU">WESLEY HENRIQUE SANTOS ABREU</span></td><td><span class="lattes-locale" data-lattes-en="Universidade Federal de Lavras" data-lattes-pt="Universidade Federal de Lavras">Universidade Federal de Lavras</span></td><td><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></td><td><span class="lattes-locale" data-lattes-en="Undergraduate thesis (TCC)" data-lattes-pt="TCC (Trabalho de Conclusão de Curso)">TCC (Trabalho de Conclusão de Curso)</span></td><td><span class="lattes-locale" data-lattes-en="PREDIÇÃO DE SINAL 4G E 5G APLICADA À VIABILIDADE DE FWA RURAL" data-lattes-pt="PREDIÇÃO DE SINAL 4G E 5G APLICADA À VIABILIDADE DE FWA RURAL">PREDIÇÃO DE SINAL 4G E 5G APLICADA À VIABILIDADE DE FWA RURAL</span></td><td><span class="lattes-locale" data-lattes-en="Luiz Henrique Andrade Correia" data-lattes-pt="Luiz Henrique Andrade Correia">Luiz Henrique Andrade Correia</span></td></tr><tr data-lattes-degree="other" data-lattes-key="vijay anantharaman|using generative ai tools to support the network security diagnosis|2026|other" data-lattes-type="other"><td><span class="lattes-locale" data-lattes-en="Vijay Anantharaman" data-lattes-pt="Vijay Anantharaman">Vijay Anantharaman</span></td><td><span class="lattes-locale" data-lattes-en="University of Bonn, Institut für Informatik" data-lattes-pt="University of Bonn, Institut für Informatik">University of Bonn, Institut für Informatik</span></td><td><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></td><td><span class="lattes-locale" data-lattes-en="Other advising" data-lattes-pt="Orientação de outra natureza">Orientação de outra natureza</span></td><td><span class="lattes-locale" data-lattes-en="Using generative AI tools to support the network security diagnosis" data-lattes-pt="Using generative AI tools to support the network security diagnosis">Using generative AI tools to support the network security diagnosis</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore" data-lattes-pt="Paulo Henrique Lopes Rettore">Paulo Henrique Lopes Rettore</span></td></tr><tr data-lattes-degree="other" data-lattes-key="suleiman odeh|simulating cyber attacks and countermeasures using cyber operations research gym cyborg|2026|other" data-lattes-type="other"><td><span class="lattes-locale" data-lattes-en="Suleiman Odeh" data-lattes-pt="Suleiman Odeh">Suleiman Odeh</span></td><td><span class="lattes-locale" data-lattes-en="University of Bonn, Institut für Informatik" data-lattes-pt="University of Bonn, Institut für Informatik">University of Bonn, Institut für Informatik</span></td><td><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></td><td><span class="lattes-locale" data-lattes-en="Other advising" data-lattes-pt="Orientação de outra natureza">Orientação de outra natureza</span></td><td><span class="lattes-locale" data-lattes-en="Simulating cyber attacks and countermeasures using Cyber Operations Research Gym (CybORG)" data-lattes-pt="Simulating cyber attacks and countermeasures using Cyber Operations Research Gym (CybORG)">Simulating cyber attacks and countermeasures using Cyber Operations Research Gym (CybORG)</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore" data-lattes-pt="Paulo Henrique Lopes Rettore">Paulo Henrique Lopes Rettore</span></td></tr><tr data-lattes-degree="masters" data-lattes-key="shruthi devaraj|conflict resolution in train timetabling using alternative graphs and deep q networks|2026|masters" data-lattes-type="masters"><td><span class="lattes-locale" data-lattes-en="Shruthi Devaraj" data-lattes-pt="Shruthi Devaraj">Shruthi Devaraj</span></td><td><span class="lattes-locale" data-lattes-en="University of Bonn, Institut für Informatik; Fraunhofer FKIE" data-lattes-pt="University of Bonn, Institut für Informatik; Fraunhofer FKIE">University of Bonn, Institut für Informatik; Fraunhofer FKIE</span></td><td><span class="lattes-locale" data-lattes-en="2025 / 2026" data-lattes-pt="2025 / 2026">2025 / 2026</span></td><td><span class="lattes-locale" data-lattes-en="Master's" data-lattes-pt="Mestrado">Mestrado</span></td><td><span class="lattes-locale" data-lattes-en="Conflict Resolution in Train Timetabling Using Alternative Graphs and Deep Q-Networks" data-lattes-pt="Conflict Resolution in Train Timetabling Using Alternative Graphs and Deep Q-Networks">Conflict Resolution in Train Timetabling Using Alternative Graphs and Deep Q-Networks</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore; Bruno Pereira dos Santos" data-lattes-pt="Paulo Henrique Lopes Rettore; Bruno Pereira dos Santos">Paulo Henrique Lopes Rettore; Bruno Pereira dos Santos</span></td></tr><tr data-lattes-degree="other" data-lattes-key="rabie alawad|using generative ai tools to support network diagnosis|2026|other" data-lattes-type="other"><td><span class="lattes-locale" data-lattes-en="Rabie Alawad" data-lattes-pt="Rabie Alawad">Rabie Alawad</span></td><td><span class="lattes-locale" data-lattes-en="University of Bonn, Institut für Informatik" data-lattes-pt="University of Bonn, Institut für Informatik">University of Bonn, Institut für Informatik</span></td><td><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></td><td><span class="lattes-locale" data-lattes-en="Other advising" data-lattes-pt="Orientação de outra natureza">Orientação de outra natureza</span></td><td><span class="lattes-locale" data-lattes-en="Using generative AI tools to support network diagnosis" data-lattes-pt="Using generative AI tools to support network diagnosis">Using generative AI tools to support network diagnosis</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore" data-lattes-pt="Paulo Henrique Lopes Rettore">Paulo Henrique Lopes Rettore</span></td></tr><tr data-lattes-degree="other" data-lattes-key="polina piskareva|using ml to support network traffic classification|2026|other" data-lattes-type="other"><td><span class="lattes-locale" data-lattes-en="Polina Piskareva" data-lattes-pt="Polina Piskareva">Polina Piskareva</span></td><td><span class="lattes-locale" data-lattes-en="University of Bonn, Institut für Informatik" data-lattes-pt="University of Bonn, Institut für Informatik">University of Bonn, Institut für Informatik</span></td><td><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></td><td><span class="lattes-locale" data-lattes-en="Other advising" data-lattes-pt="Orientação de outra natureza">Orientação de outra natureza</span></td><td><span class="lattes-locale" data-lattes-en="Using ML to support network traffic classification" data-lattes-pt="Using ML to support network traffic classification">Using ML to support network traffic classification</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore" data-lattes-pt="Paulo Henrique Lopes Rettore">Paulo Henrique Lopes Rettore</span></td></tr><tr data-lattes-degree="other" data-lattes-key="pascal weidenhammer|using generative ai tools to support the network security diagnosis|2026|other" data-lattes-type="other"><td><span class="lattes-locale" data-lattes-en="Pascal Weidenhammer" data-lattes-pt="Pascal Weidenhammer">Pascal Weidenhammer</span></td><td><span class="lattes-locale" data-lattes-en="University of Bonn, Institut für Informatik" data-lattes-pt="University of Bonn, Institut für Informatik">University of Bonn, Institut für Informatik</span></td><td><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></td><td><span class="lattes-locale" data-lattes-en="Other advising" data-lattes-pt="Orientação de outra natureza">Orientação de outra natureza</span></td><td><span class="lattes-locale" data-lattes-en="Using generative AI tools to support the network security diagnosis" data-lattes-pt="Using generative AI tools to support the network security diagnosis">Using generative AI tools to support the network security diagnosis</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore" data-lattes-pt="Paulo Henrique Lopes Rettore">Paulo Henrique Lopes Rettore</span></td></tr><tr data-lattes-degree="masters" data-lattes-key="olid mohd sayed|resilient controller against cyber threats in software defined iot networks|2026|masters" data-lattes-type="masters"><td><span class="lattes-locale" data-lattes-en="Olid Mohd Sayed" data-lattes-pt="Olid Mohd Sayed">Olid Mohd Sayed</span></td><td><span class="lattes-locale" data-lattes-en="Fraunhofer FKIE" data-lattes-pt="Fraunhofer FKIE">Fraunhofer FKIE</span></td><td><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></td><td><span class="lattes-locale" data-lattes-en="Master's" data-lattes-pt="Mestrado">Mestrado</span></td><td><span class="lattes-locale" data-lattes-en="Resilient controller against cyber threats in software-defined IoT networks" data-lattes-pt="Resilient controller against cyber threats in software-defined IoT networks">Resilient controller against cyber threats in software-defined IoT networks</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore" data-lattes-pt="Paulo Henrique Lopes Rettore">Paulo Henrique Lopes Rettore</span></td></tr><tr data-lattes-degree="bachelor" data-lattes-key="moises santos conceicao|mobility matters how user movement and node density shape edge computing performance|2026|bachelor" data-lattes-type="bachelor:tcc"><td><span class="lattes-locale" data-lattes-en="MOISES SANTOS CONCEICAO," data-lattes-pt="MOISES SANTOS CONCEICAO,">MOISES SANTOS CONCEICAO,</span></td><td><span class="lattes-locale" data-lattes-en="Universidade Federal da Bahia" data-lattes-pt="Universidade Federal da Bahia">Universidade Federal da Bahia</span></td><td><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></td><td><span class="lattes-locale" data-lattes-en="Undergraduate thesis (TCC)" data-lattes-pt="TCC (Trabalho de Conclusão de Curso)">TCC (Trabalho de Conclusão de Curso)</span></td><td><span class="lattes-locale" data-lattes-en="MOBILITY MATTERS: HOW USER MOVEMENT AND NODE DENSITY SHAPE EDGE COMPUTING PERFORMANCE" data-lattes-pt="MOBILITY MATTERS: HOW USER MOVEMENT AND NODE DENSITY SHAPE EDGE COMPUTING PERFORMANCE">MOBILITY MATTERS: HOW USER MOVEMENT AND NODE DENSITY SHAPE EDGE COMPUTING PERFORMANCE</span></td><td><span class="lattes-locale" data-lattes-en="Bruno Pereira dos Santos" data-lattes-pt="Bruno Pereira dos Santos">Bruno Pereira dos Santos</span></td></tr><tr data-lattes-degree="other" data-lattes-key="michelle joustine stivala morales|federated learning improving security in tactical networks|2026|other" data-lattes-type="other"><td><span class="lattes-locale" data-lattes-en="Michelle Joustine Stivala Morales" data-lattes-pt="Michelle Joustine Stivala Morales">Michelle Joustine Stivala Morales</span></td><td><span class="lattes-locale" data-lattes-en="University of Bonn, Institut für Informatik" data-lattes-pt="University of Bonn, Institut für Informatik">University of Bonn, Institut für Informatik</span></td><td><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></td><td><span class="lattes-locale" data-lattes-en="Other advising" data-lattes-pt="Orientação de outra natureza">Orientação de outra natureza</span></td><td><span class="lattes-locale" data-lattes-en="Federated Learning improving security in tactical networks" data-lattes-pt="Federated Learning improving security in tactical networks">Federated Learning improving security in tactical networks</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore" data-lattes-pt="Paulo Henrique Lopes Rettore">Paulo Henrique Lopes Rettore</span></td></tr><tr data-lattes-degree="bachelor" data-lattes-key="matheus pedreira dos santos franca|desenvolvimento de modos de simulacao de algoritmos de rede sincronos e assincronos|2026|bachelor" data-lattes-type="bachelor:ic"><td><span class="lattes-locale" data-lattes-en="Matheus Pedreira dos Santos Franca" data-lattes-pt="Matheus Pedreira dos Santos Franca">Matheus Pedreira dos Santos Franca</span></td><td><span class="lattes-locale" data-lattes-en="Universidade Federal da Bahia" data-lattes-pt="Universidade Federal da Bahia">Universidade Federal da Bahia</span></td><td><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></td><td><span class="lattes-locale" data-lattes-en="Undergraduate research (IC)" data-lattes-pt="IC (Iniciação Científica)">IC (Iniciação Científica)</span></td><td><span class="lattes-locale" data-lattes-en="Desenvolvimento de modos de simulação de algoritmos de rede síncronos e assíncronos" data-lattes-pt="Desenvolvimento de modos de simulação de algoritmos de rede síncronos e assíncronos">Desenvolvimento de modos de simulação de algoritmos de rede síncronos e assíncronos</span></td><td><span class="lattes-locale" data-lattes-en="Bruno Pereira dos Santos" data-lattes-pt="Bruno Pereira dos Santos">Bruno Pereira dos Santos</span></td></tr><tr data-lattes-degree="bachelor" data-lattes-key="matheus machado souza paraiso|sistemas resilientes para ambientes inteligentes|2026|bachelor" data-lattes-type="bachelor:ic"><td><span class="lattes-locale" data-lattes-en="Matheus Machado Souza Paraíso" data-lattes-pt="Matheus Machado Souza Paraíso">Matheus Machado Souza Paraíso</span></td><td><span class="lattes-locale" data-lattes-en="Universidade Federal da Bahia" data-lattes-pt="Universidade Federal da Bahia">Universidade Federal da Bahia</span></td><td><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></td><td><span class="lattes-locale" data-lattes-en="Undergraduate research (IC)" data-lattes-pt="IC (Iniciação Científica)">IC (Iniciação Científica)</span></td><td><span class="lattes-locale" data-lattes-en="Sistemas Resilientes para Ambientes Inteligentes" data-lattes-pt="Sistemas Resilientes para Ambientes Inteligentes">Sistemas Resilientes para Ambientes Inteligentes</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore" data-lattes-pt="Paulo Henrique Lopes Rettore">Paulo Henrique Lopes Rettore</span></td></tr><tr data-lattes-degree="other" data-lattes-key="lennart kaulen|using generative ai tools to support network diagnosis|2026|other" data-lattes-type="other"><td><span class="lattes-locale" data-lattes-en="Lennart Kaulen" data-lattes-pt="Lennart Kaulen">Lennart Kaulen</span></td><td><span class="lattes-locale" data-lattes-en="University of Bonn, Institut für Informatik" data-lattes-pt="University of Bonn, Institut für Informatik">University of Bonn, Institut für Informatik</span></td><td><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></td><td><span class="lattes-locale" data-lattes-en="Other advising" data-lattes-pt="Orientação de outra natureza">Orientação de outra natureza</span></td><td><span class="lattes-locale" data-lattes-en="Using generative AI tools to support network diagnosis" data-lattes-pt="Using generative AI tools to support network diagnosis">Using generative AI tools to support network diagnosis</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore" data-lattes-pt="Paulo Henrique Lopes Rettore">Paulo Henrique Lopes Rettore</span></td></tr><tr data-lattes-degree="other" data-lattes-key="johannes kretz|training autonomous cyber defense agents acda from theory to practice|2026|other" data-lattes-type="other"><td><span class="lattes-locale" data-lattes-en="Johannes Kretz" data-lattes-pt="Johannes Kretz">Johannes Kretz</span></td><td><span class="lattes-locale" data-lattes-en="University of Bonn, Institut für Informatik" data-lattes-pt="University of Bonn, Institut für Informatik">University of Bonn, Institut für Informatik</span></td><td><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></td><td><span class="lattes-locale" data-lattes-en="Other advising" data-lattes-pt="Orientação de outra natureza">Orientação de outra natureza</span></td><td><span class="lattes-locale" data-lattes-en="Training Autonomous Cyber Defense Agents (ACDA): From Theory to Practice" data-lattes-pt="Training Autonomous Cyber Defense Agents (ACDA): From Theory to Practice">Training Autonomous Cyber Defense Agents (ACDA): From Theory to Practice</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore" data-lattes-pt="Paulo Henrique Lopes Rettore">Paulo Henrique Lopes Rettore</span></td></tr><tr data-lattes-degree="other" data-lattes-key="johannes kretz|simulating cyber attacks and countermeasures using cyber operations research gym cyborg|2026|other" data-lattes-type="other"><td><span class="lattes-locale" data-lattes-en="Johannes Kretz" data-lattes-pt="Johannes Kretz">Johannes Kretz</span></td><td><span class="lattes-locale" data-lattes-en="University of Bonn, Institut für Informatik" data-lattes-pt="University of Bonn, Institut für Informatik">University of Bonn, Institut für Informatik</span></td><td><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></td><td><span class="lattes-locale" data-lattes-en="Other advising" data-lattes-pt="Orientação de outra natureza">Orientação de outra natureza</span></td><td><span class="lattes-locale" data-lattes-en="Simulating cyber attacks and countermeasures using Cyber Operations Research Gym (CybORG)" data-lattes-pt="Simulating cyber attacks and countermeasures using Cyber Operations Research Gym (CybORG)">Simulating cyber attacks and countermeasures using Cyber Operations Research Gym (CybORG)</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore" data-lattes-pt="Paulo Henrique Lopes Rettore">Paulo Henrique Lopes Rettore</span></td></tr><tr data-lattes-degree="bachelor" data-lattes-key="joao victor santana coelho|analise dos impactos da mobilidade na comunicacao e no desempenho da infraestrutura de comunicacao da internet das coisas idc|2026|bachelor" data-lattes-type="bachelor:ic"><td><span class="lattes-locale" data-lattes-en="Joao Victor Santana Coelho" data-lattes-pt="Joao Victor Santana Coelho">Joao Victor Santana Coelho</span></td><td><span class="lattes-locale" data-lattes-en="Universidade Federal da Bahia" data-lattes-pt="Universidade Federal da Bahia">Universidade Federal da Bahia</span></td><td><span class="lattes-locale" data-lattes-en="2025 / 2026" data-lattes-pt="2025 / 2026">2025 / 2026</span></td><td><span class="lattes-locale" data-lattes-en="Undergraduate research (IC)" data-lattes-pt="IC (Iniciação Científica)">IC (Iniciação Científica)</span></td><td><span class="lattes-locale" data-lattes-en="Análise dos Impactos da Mobilidade na Comunicação e no Desempenho da Infraestrutura de comunicação da Internet das Coisas (IdC)" data-lattes-pt="Análise dos Impactos da Mobilidade na Comunicação e no Desempenho da Infraestrutura de comunicação da Internet das Coisas (IdC)">Análise dos Impactos da Mobilidade na Comunicação e no Desempenho da Infraestrutura de comunicação da Internet das Coisas (IdC)</span></td><td><span class="lattes-locale" data-lattes-en="Bruno Pereira dos Santos" data-lattes-pt="Bruno Pereira dos Santos">Bruno Pereira dos Santos</span></td></tr><tr data-lattes-degree="other" data-lattes-key="jakob hafke|a systematic comparison of synthetic and realistic tactical mobility models|2026|other" data-lattes-type="other"><td><span class="lattes-locale" data-lattes-en="Jakob Hafke" data-lattes-pt="Jakob Hafke">Jakob Hafke</span></td><td><span class="lattes-locale" data-lattes-en="University of Bonn, Institut für Informatik" data-lattes-pt="University of Bonn, Institut für Informatik">University of Bonn, Institut für Informatik</span></td><td><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></td><td><span class="lattes-locale" data-lattes-en="Other advising" data-lattes-pt="Orientação de outra natureza">Orientação de outra natureza</span></td><td><span class="lattes-locale" data-lattes-en="A Systematic Comparison of Synthetic and Realistic Tactical Mobility Models" data-lattes-pt="A Systematic Comparison of Synthetic and Realistic Tactical Mobility Models">A Systematic Comparison of Synthetic and Realistic Tactical Mobility Models</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore" data-lattes-pt="Paulo Henrique Lopes Rettore">Paulo Henrique Lopes Rettore</span></td></tr><tr data-lattes-degree="bachelor" data-lattes-key="hugo prado lima|desenvolvimento de dispositivos iot para coleta de dados em lavouras cafeeiras do brasil|2026|bachelor" data-lattes-type="bachelor:ic"><td><span class="lattes-locale" data-lattes-en="Hugo Prado Lima" data-lattes-pt="Hugo Prado Lima">Hugo Prado Lima</span></td><td><span class="lattes-locale" data-lattes-en="Universidade Federal de Lavras" data-lattes-pt="Universidade Federal de Lavras">Universidade Federal de Lavras</span></td><td><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></td><td><span class="lattes-locale" data-lattes-en="Undergraduate research (IC)" data-lattes-pt="IC (Iniciação Científica)">IC (Iniciação Científica)</span></td><td><span class="lattes-locale" data-lattes-en="Desenvolvimento de dispositivos IoT para coleta de dados em lavouras cafeeiras do Brasil" data-lattes-pt="Desenvolvimento de dispositivos IoT para coleta de dados em lavouras cafeeiras do Brasil">Desenvolvimento de dispositivos IoT para coleta de dados em lavouras cafeeiras do Brasil</span></td><td><span class="lattes-locale" data-lattes-en="Luiz Henrique Andrade Correia" data-lattes-pt="Luiz Henrique Andrade Correia">Luiz Henrique Andrade Correia</span></td></tr><tr data-lattes-degree="bachelor" data-lattes-key="hudson ferreira luiz|em direcao a um sistema de irrigacao adaptativo baseado em aprendizado por reforco|2026|bachelor" data-lattes-type="bachelor:tcc"><td><span class="lattes-locale" data-lattes-en="Hudson Ferreira Luiz" data-lattes-pt="Hudson Ferreira Luiz">Hudson Ferreira Luiz</span></td><td><span class="lattes-locale" data-lattes-en="Instituto Federal Minas Gerais" data-lattes-pt="Instituto Federal Minas Gerais">Instituto Federal Minas Gerais</span></td><td><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></td><td><span class="lattes-locale" data-lattes-en="Undergraduate thesis (TCC)" data-lattes-pt="TCC (Trabalho de Conclusão de Curso)">TCC (Trabalho de Conclusão de Curso)</span></td><td><span class="lattes-locale" data-lattes-en="Em Direção a um Sistema de Irrigação Adaptativo Baseado em Aprendizado por Reforço" data-lattes-pt="Em Direção a um Sistema de Irrigação Adaptativo Baseado em Aprendizado por Reforço">Em Direção a um Sistema de Irrigação Adaptativo Baseado em Aprendizado por Reforço</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore" data-lattes-pt="Paulo Henrique Lopes Rettore">Paulo Henrique Lopes Rettore</span></td></tr><tr data-lattes-degree="bachelor" data-lattes-key="henrique nietzsch melo|em direcao a um sistema de protecao da identidade de dispositivos iot baseado em classificacao de trafego e geracao de ruido|2026|bachelor" data-lattes-type="bachelor:ic"><td><span class="lattes-locale" data-lattes-en="Henrique Nietzsch Melo" data-lattes-pt="Henrique Nietzsch Melo">Henrique Nietzsch Melo</span></td><td><span class="lattes-locale" data-lattes-en="Universidade Federal de Minas Gerais" data-lattes-pt="Universidade Federal de Minas Gerais">Universidade Federal de Minas Gerais</span></td><td><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></td><td><span class="lattes-locale" data-lattes-en="Undergraduate research (IC)" data-lattes-pt="IC (Iniciação Científica)">IC (Iniciação Científica)</span></td><td><span class="lattes-locale" data-lattes-en="Em direção a um Sistema de Proteção da Identidade de Dispositivos IoT Baseado em Classificação de Tráfego e Geração de Ruído" data-lattes-pt="Em direção a um Sistema de Proteção da Identidade de Dispositivos IoT Baseado em Classificação de Tráfego e Geração de Ruído">Em direção a um Sistema de Proteção da Identidade de Dispositivos IoT Baseado em Classificação de Tráfego e Geração de Ruído</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore" data-lattes-pt="Paulo Henrique Lopes Rettore">Paulo Henrique Lopes Rettore</span></td></tr><tr data-lattes-degree="bachelor" data-lattes-key="gabriel luiz siqueira|em direcao a uma interface de visualizacao e aprendizado para o cyborg um ambiente para agentes ciberneticos autonomos|2026|bachelor" data-lattes-type="bachelor:ic"><td><span class="lattes-locale" data-lattes-en="Gabriel Luiz Siqueira" data-lattes-pt="Gabriel Luiz Siqueira">Gabriel Luiz Siqueira</span></td><td><span class="lattes-locale" data-lattes-en="Universidade Federal de Minas Gerais" data-lattes-pt="Universidade Federal de Minas Gerais">Universidade Federal de Minas Gerais</span></td><td><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></td><td><span class="lattes-locale" data-lattes-en="Undergraduate research (IC)" data-lattes-pt="IC (Iniciação Científica)">IC (Iniciação Científica)</span></td><td><span class="lattes-locale" data-lattes-en="Em Direção a uma Interface de Visualização e Aprendizado para o CybORG: um Ambiente para Agentes Cibernéticos Autônomos" data-lattes-pt="Em Direção a uma Interface de Visualização e Aprendizado para o CybORG: um Ambiente para Agentes Cibernéticos Autônomos">Em Direção a uma Interface de Visualização e Aprendizado para o CybORG: um Ambiente para Agentes Cibernéticos Autônomos</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore" data-lattes-pt="Paulo Henrique Lopes Rettore">Paulo Henrique Lopes Rettore</span></td></tr><tr data-lattes-degree="masters" data-lattes-key="danilo fernandes da silva|modelo de processos em mlops para integracao de ia na cafeicultura mineira um caminho para a agricultura 5 0|2026|masters" data-lattes-type="masters"><td><span class="lattes-locale" data-lattes-en="Danilo Fernandes da Silva" data-lattes-pt="Danilo Fernandes da Silva">Danilo Fernandes da Silva</span></td><td><span class="lattes-locale" data-lattes-en="Universidade Federal de Lavras" data-lattes-pt="Universidade Federal de Lavras">Universidade Federal de Lavras</span></td><td><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></td><td><span class="lattes-locale" data-lattes-en="Master's" data-lattes-pt="Mestrado">Mestrado</span></td><td><span class="lattes-locale" data-lattes-en="Modelo de Processos em MLOps para Integração de IA na Cafeicultura Mineira: Um Caminho para a Agricultura 5.0" data-lattes-pt="Modelo de Processos em MLOps para Integração de IA na Cafeicultura Mineira: Um Caminho para a Agricultura 5.0">Modelo de Processos em MLOps para Integração de IA na Cafeicultura Mineira: Um Caminho para a Agricultura 5.0</span></td><td><span class="lattes-locale" data-lattes-en="Luiz Henrique Andrade Correia" data-lattes-pt="Luiz Henrique Andrade Correia">Luiz Henrique Andrade Correia</span></td></tr><tr data-lattes-degree="masters" data-lattes-key="ashik rezwan|the impact of mobility in sdn based protocols evaluation and solutions|2026|masters" data-lattes-type="masters"><td><span class="lattes-locale" data-lattes-en="Ashik Rezwan" data-lattes-pt="Ashik Rezwan">Ashik Rezwan</span></td><td><span class="lattes-locale" data-lattes-en="Fraunhofer FKIE" data-lattes-pt="Fraunhofer FKIE">Fraunhofer FKIE</span></td><td><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></td><td><span class="lattes-locale" data-lattes-en="Master's" data-lattes-pt="Mestrado">Mestrado</span></td><td><span class="lattes-locale" data-lattes-en="The Impact of mobility in SDN-based protocols: evaluation and solutions" data-lattes-pt="The Impact of mobility in SDN-based protocols: evaluation and solutions">The Impact of mobility in SDN-based protocols: evaluation and solutions</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore" data-lattes-pt="Paulo Henrique Lopes Rettore">Paulo Henrique Lopes Rettore</span></td></tr><tr data-lattes-degree="other" data-lattes-key="ali rezaee|using ml to support network traffic classification|2026|other" data-lattes-type="other"><td><span class="lattes-locale" data-lattes-en="Ali Rezaee" data-lattes-pt="Ali Rezaee">Ali Rezaee</span></td><td><span class="lattes-locale" data-lattes-en="University of Bonn, Institut für Informatik" data-lattes-pt="University of Bonn, Institut für Informatik">University of Bonn, Institut für Informatik</span></td><td><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></td><td><span class="lattes-locale" data-lattes-en="Other advising" data-lattes-pt="Orientação de outra natureza">Orientação de outra natureza</span></td><td><span class="lattes-locale" data-lattes-en="Using ML to support network traffic classification" data-lattes-pt="Using ML to support network traffic classification">Using ML to support network traffic classification</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore" data-lattes-pt="Paulo Henrique Lopes Rettore">Paulo Henrique Lopes Rettore</span></td></tr><tr data-lattes-degree="masters" data-lattes-key="vinicius habib andrade|assistente inteligente integrado ao whatsapp para suporte a gestao agricola e monitoramento de lavouras de cafe com inteligencia artificial|2025|masters" data-lattes-type="masters"><td><span class="lattes-locale" data-lattes-en="Vinícius Habib Andrade" data-lattes-pt="Vinícius Habib Andrade">Vinícius Habib Andrade</span></td><td><span class="lattes-locale" data-lattes-en="Universidade Federal de Lavras" data-lattes-pt="Universidade Federal de Lavras">Universidade Federal de Lavras</span></td><td><span class="lattes-locale" data-lattes-en="2025" data-lattes-pt="2025">2025</span></td><td><span class="lattes-locale" data-lattes-en="Master's" data-lattes-pt="Mestrado">Mestrado</span></td><td><span class="lattes-locale" data-lattes-en="Assistente inteligente integrado ao Whatsapp para suporte à gestão agrícola e monitoramento de lavouras de café com inteligência artificial" data-lattes-pt="Assistente inteligente integrado ao Whatsapp para suporte à gestão agrícola e monitoramento de lavouras de café com inteligência artificial">Assistente inteligente integrado ao Whatsapp para suporte à gestão agrícola e monitoramento de lavouras de café com inteligência artificial</span></td><td><span class="lattes-locale" data-lattes-en="Luiz Henrique Andrade Correia" data-lattes-pt="Luiz Henrique Andrade Correia">Luiz Henrique Andrade Correia</span></td></tr><tr data-lattes-degree="bachelor" data-lattes-key="marcio pinto de carvalho filho|quantificando a mobilidade na internet das coisas|2025|bachelor" data-lattes-type="bachelor:ic"><td><span class="lattes-locale" data-lattes-en="Márcio Pinto de Carvalho Filho" data-lattes-pt="Márcio Pinto de Carvalho Filho">Márcio Pinto de Carvalho Filho</span></td><td><span class="lattes-locale" data-lattes-en="Universidade Federal da Bahia" data-lattes-pt="Universidade Federal da Bahia">Universidade Federal da Bahia</span></td><td><span class="lattes-locale" data-lattes-en="2024 / 2025" data-lattes-pt="2024 / 2025">2024 / 2025</span></td><td><span class="lattes-locale" data-lattes-en="Undergraduate research (IC)" data-lattes-pt="IC (Iniciação Científica)">IC (Iniciação Científica)</span></td><td><span class="lattes-locale" data-lattes-en="Quantificando a mobilidade na Internet das Coisas" data-lattes-pt="Quantificando a mobilidade na Internet das Coisas">Quantificando a mobilidade na Internet das Coisas</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore; Bruno Pereira dos Santos" data-lattes-pt="Paulo Henrique Lopes Rettore; Bruno Pereira dos Santos">Paulo Henrique Lopes Rettore; Bruno Pereira dos Santos</span></td></tr><tr data-lattes-degree="bachelor" data-lattes-key="luiz henrique reis de carvalho|desenvolvimento e implementacao de sistema para o setor de controle interno e ouvidoria a administracao publica municipal de nepomuceno|2025|bachelor" data-lattes-type="bachelor:tcc"><td><span class="lattes-locale" data-lattes-en="Luiz Henrique Reis de Carvalho" data-lattes-pt="Luiz Henrique Reis de Carvalho">Luiz Henrique Reis de Carvalho</span></td><td><span class="lattes-locale" data-lattes-en="Universidade Federal de Lavras" data-lattes-pt="Universidade Federal de Lavras">Universidade Federal de Lavras</span></td><td><span class="lattes-locale" data-lattes-en="2025" data-lattes-pt="2025">2025</span></td><td><span class="lattes-locale" data-lattes-en="Undergraduate thesis (TCC)" data-lattes-pt="TCC (Trabalho de Conclusão de Curso)">TCC (Trabalho de Conclusão de Curso)</span></td><td><span class="lattes-locale" data-lattes-en="Desenvolvimento e implementação de sistema para o setor de controle interno e ouvidoria a administração pública municipal de Nepomuceno" data-lattes-pt="Desenvolvimento e implementação de sistema para o setor de controle interno e ouvidoria a administração pública municipal de Nepomuceno">Desenvolvimento e implementação de sistema para o setor de controle interno e ouvidoria a administração pública municipal de Nepomuceno</span></td><td><span class="lattes-locale" data-lattes-en="Luiz Henrique Andrade Correia" data-lattes-pt="Luiz Henrique Andrade Correia">Luiz Henrique Andrade Correia</span></td></tr><tr data-lattes-degree="bachelor" data-lattes-key="lucas novais da silva|mobimetrics analise automatizada de dados de mobilidade baseada em metricas espaciais temporais e sociais|2025|bachelor" data-lattes-type="bachelor:tcc"><td><span class="lattes-locale" data-lattes-en="Lucas Novais da Silva" data-lattes-pt="Lucas Novais da Silva">Lucas Novais da Silva</span></td><td><span class="lattes-locale" data-lattes-en="Universidade Federal de Ouro Preto" data-lattes-pt="Universidade Federal de Ouro Preto">Universidade Federal de Ouro Preto</span></td><td><span class="lattes-locale" data-lattes-en="2025" data-lattes-pt="2025">2025</span></td><td><span class="lattes-locale" data-lattes-en="Undergraduate thesis (TCC)" data-lattes-pt="TCC (Trabalho de Conclusão de Curso)">TCC (Trabalho de Conclusão de Curso)</span></td><td><span class="lattes-locale" data-lattes-en="MobiMetrics: Análise Automatizada de Dados de Mobilidade Baseada em Métricas Espaciais, Temporais e Sociais" data-lattes-pt="MobiMetrics: Análise Automatizada de Dados de Mobilidade Baseada em Métricas Espaciais, Temporais e Sociais">MobiMetrics: Análise Automatizada de Dados de Mobilidade Baseada em Métricas Espaciais, Temporais e Sociais</span></td><td><span class="lattes-locale" data-lattes-en="Bruno Pereira dos Santos" data-lattes-pt="Bruno Pereira dos Santos">Bruno Pereira dos Santos</span></td></tr><tr data-lattes-degree="phd" data-lattes-key="leonardo alvarenga lopes santos|n deployment a service oriented and intelligent infrastructure deployment strategy for vehicular networks in complex urban environments|2025|phd" data-lattes-type="phd"><td><span class="lattes-locale" data-lattes-en="Leonardo Alvarenga Lopes Santos" data-lattes-pt="Leonardo Alvarenga Lopes Santos">Leonardo Alvarenga Lopes Santos</span></td><td><span class="lattes-locale" data-lattes-en="Universidade Federal de Minas Gerais" data-lattes-pt="Universidade Federal de Minas Gerais">Universidade Federal de Minas Gerais</span></td><td><span class="lattes-locale" data-lattes-en="2025" data-lattes-pt="2025">2025</span></td><td><span class="lattes-locale" data-lattes-en="PhD" data-lattes-pt="Doutorado">Doutorado</span></td><td><span class="lattes-locale" data-lattes-en="N-Deployment: A Service-Oriented and Intelligent Infrastructure Deployment Strategy for Vehicular Networks in Complex Urban Environments" data-lattes-pt="N-Deployment: A Service-Oriented and Intelligent Infrastructure Deployment Strategy for Vehicular Networks in Complex Urban Environments">N-Deployment: A Service-Oriented and Intelligent Infrastructure Deployment Strategy for Vehicular Networks in Complex Urban Environments</span></td><td><span class="lattes-locale" data-lattes-en="Jose Marcos Silva Nogueira" data-lattes-pt="Jose Marcos Silva Nogueira">Jose Marcos Silva Nogueira</span></td></tr><tr data-lattes-degree="bachelor" data-lattes-key="joao victor santana coelho|avaliacao de desempenho de solucoes de redes definidas por software em cenarios moveis|2025|bachelor" data-lattes-type="bachelor:ic"><td><span class="lattes-locale" data-lattes-en="João Victor Santana Coelho" data-lattes-pt="João Victor Santana Coelho">João Victor Santana Coelho</span></td><td><span class="lattes-locale" data-lattes-en="Universidade Federal da Bahia" data-lattes-pt="Universidade Federal da Bahia">Universidade Federal da Bahia</span></td><td><span class="lattes-locale" data-lattes-en="2024 / 2025" data-lattes-pt="2024 / 2025">2024 / 2025</span></td><td><span class="lattes-locale" data-lattes-en="Undergraduate research (IC)" data-lattes-pt="IC (Iniciação Científica)">IC (Iniciação Científica)</span></td><td><span class="lattes-locale" data-lattes-en="Avaliação De Desempenho De Soluções De Redes Definidas Por Software Em Cenários Móveis" data-lattes-pt="Avaliação De Desempenho De Soluções De Redes Definidas Por Software Em Cenários Móveis">Avaliação De Desempenho De Soluções De Redes Definidas Por Software Em Cenários Móveis</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore; Bruno Pereira dos Santos" data-lattes-pt="Paulo Henrique Lopes Rettore; Bruno Pereira dos Santos">Paulo Henrique Lopes Rettore; Bruno Pereira dos Santos</span></td></tr><tr data-lattes-degree="masters" data-lattes-key="joao antonio resende paviani|sistema iot lorawan open source para monitoramento e gestao hidrica implementacao e validacao em campus universitario|2025|masters" data-lattes-type="masters"><td><span class="lattes-locale" data-lattes-en="João Antônio Resende Paviani" data-lattes-pt="João Antônio Resende Paviani">João Antônio Resende Paviani</span></td><td><span class="lattes-locale" data-lattes-en="Universidade Federal de Lavras" data-lattes-pt="Universidade Federal de Lavras">Universidade Federal de Lavras</span></td><td><span class="lattes-locale" data-lattes-en="2025" data-lattes-pt="2025">2025</span></td><td><span class="lattes-locale" data-lattes-en="Master's" data-lattes-pt="Mestrado">Mestrado</span></td><td><span class="lattes-locale" data-lattes-en="Sistema IoT LoRaWAN Open-Source para Monitoramento e Gestao Hidrica: Implementacao e Validacao em Campus Universitario" data-lattes-pt="Sistema IoT LoRaWAN Open-Source para Monitoramento e Gestao Hidrica: Implementacao e Validacao em Campus Universitario">Sistema IoT LoRaWAN Open-Source para Monitoramento e Gestao Hidrica: Implementacao e Validacao em Campus Universitario</span></td><td><span class="lattes-locale" data-lattes-en="Luiz Henrique Andrade Correia" data-lattes-pt="Luiz Henrique Andrade Correia">Luiz Henrique Andrade Correia</span></td></tr><tr data-lattes-degree="masters" data-lattes-key="vitor oriel de castro nunes borges|smelly kube a tool to detect security smells in kubernetes manifests|2024|masters" data-lattes-type="masters"><td><span class="lattes-locale" data-lattes-en="Vitor Oriel de Castro Nunes Borges" data-lattes-pt="Vitor Oriel de Castro Nunes Borges">Vitor Oriel de Castro Nunes Borges</span></td><td><span class="lattes-locale" data-lattes-en="Universidade Federal de Lavras" data-lattes-pt="Universidade Federal de Lavras">Universidade Federal de Lavras</span></td><td><span class="lattes-locale" data-lattes-en="2024" data-lattes-pt="2024">2024</span></td><td><span class="lattes-locale" data-lattes-en="Master's" data-lattes-pt="Mestrado">Mestrado</span></td><td><span class="lattes-locale" data-lattes-en="Smelly Kube: A tool to detect security smells in Kubernetes manifests" data-lattes-pt="Smelly Kube: A tool to detect security smells in Kubernetes manifests">Smelly Kube: A tool to detect security smells in Kubernetes manifests</span></td><td><span class="lattes-locale" data-lattes-en="Luiz Henrique Andrade Correia" data-lattes-pt="Luiz Henrique Andrade Correia">Luiz Henrique Andrade Correia</span></td></tr><tr data-lattes-degree="other" data-lattes-key="theo raimbault|reduce control overhead and increase network security an openflow lightweight protocol for tactical networks|2024|other" data-lattes-type="other"><td><span class="lattes-locale" data-lattes-en="Theo Raimbault" data-lattes-pt="Theo Raimbault">Theo Raimbault</span></td><td><span class="lattes-locale" data-lattes-en="University of Bonn, Institut für Informatik" data-lattes-pt="University of Bonn, Institut für Informatik">University of Bonn, Institut für Informatik</span></td><td><span class="lattes-locale" data-lattes-en="2024" data-lattes-pt="2024">2024</span></td><td><span class="lattes-locale" data-lattes-en="Other advising" data-lattes-pt="Orientação de outra natureza">Orientação de outra natureza</span></td><td><span class="lattes-locale" data-lattes-en="Reduce control overhead and increase network security - An OpenFlow lightweight protocol for tactical networks" data-lattes-pt="Reduce control overhead and increase network security - An OpenFlow lightweight protocol for tactical networks">Reduce control overhead and increase network security - An OpenFlow lightweight protocol for tactical networks</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore" data-lattes-pt="Paulo Henrique Lopes Rettore">Paulo Henrique Lopes Rettore</span></td></tr><tr data-lattes-degree="other" data-lattes-key="shruthi devaraj|adding new mobility models into the mininet wifi emulator|2024|other" data-lattes-type="other"><td><span class="lattes-locale" data-lattes-en="Shruthi Devaraj" data-lattes-pt="Shruthi Devaraj">Shruthi Devaraj</span></td><td><span class="lattes-locale" data-lattes-en="University of Bonn, Institut für Informatik" data-lattes-pt="University of Bonn, Institut für Informatik">University of Bonn, Institut für Informatik</span></td><td><span class="lattes-locale" data-lattes-en="2024" data-lattes-pt="2024">2024</span></td><td><span class="lattes-locale" data-lattes-en="Other advising" data-lattes-pt="Orientação de outra natureza">Orientação de outra natureza</span></td><td><span class="lattes-locale" data-lattes-en="Adding new mobility models into the Mininet-WiFi emulator" data-lattes-pt="Adding new mobility models into the Mininet-WiFi emulator">Adding new mobility models into the Mininet-WiFi emulator</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore" data-lattes-pt="Paulo Henrique Lopes Rettore">Paulo Henrique Lopes Rettore</span></td></tr><tr data-lattes-degree="other" data-lattes-key="sebastian burfeid|using generative ai tools to create network environments|2024|other" data-lattes-type="other"><td><span class="lattes-locale" data-lattes-en="Sebastian Burfeid" data-lattes-pt="Sebastian Burfeid">Sebastian Burfeid</span></td><td><span class="lattes-locale" data-lattes-en="University of Bonn, Institut für Informatik" data-lattes-pt="University of Bonn, Institut für Informatik">University of Bonn, Institut für Informatik</span></td><td><span class="lattes-locale" data-lattes-en="2024" data-lattes-pt="2024">2024</span></td><td><span class="lattes-locale" data-lattes-en="Other advising" data-lattes-pt="Orientação de outra natureza">Orientação de outra natureza</span></td><td><span class="lattes-locale" data-lattes-en="Using generative AI tools to create network environments" data-lattes-pt="Using generative AI tools to create network environments">Using generative AI tools to create network environments</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore" data-lattes-pt="Paulo Henrique Lopes Rettore">Paulo Henrique Lopes Rettore</span></td></tr><tr data-lattes-degree="masters" data-lattes-key="sean kloth|resilient sdn controller against cyber threats in tactical networks|2024|masters" data-lattes-type="masters"><td><span class="lattes-locale" data-lattes-en="Sean Kloth" data-lattes-pt="Sean Kloth">Sean Kloth</span></td><td><span class="lattes-locale" data-lattes-en="Fraunhofer Institute for Communication, Information Processing and Ergonomi" data-lattes-pt="Fraunhofer Institute for Communication, Information Processing and Ergonomi">Fraunhofer Institute for Communication, Information Processing and Ergonomi</span></td><td><span class="lattes-locale" data-lattes-en="2024" data-lattes-pt="2024">2024</span></td><td><span class="lattes-locale" data-lattes-en="Master's" data-lattes-pt="Mestrado">Mestrado</span></td><td><span class="lattes-locale" data-lattes-en="Resilient SDN Controller Against Cyber Threats in Tactical Networks" data-lattes-pt="Resilient SDN Controller Against Cyber Threats in Tactical Networks">Resilient SDN Controller Against Cyber Threats in Tactical Networks</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore" data-lattes-pt="Paulo Henrique Lopes Rettore">Paulo Henrique Lopes Rettore</span></td></tr><tr data-lattes-degree="other" data-lattes-key="marcio pinto de carvalho filho|monitoria mata38 projeto de circuitos logicos|2024|other" data-lattes-type="other"><td><span class="lattes-locale" data-lattes-en="MARCIO PINTO DE CARVALHO FILHO" data-lattes-pt="MARCIO PINTO DE CARVALHO FILHO">MARCIO PINTO DE CARVALHO FILHO</span></td><td><span class="lattes-locale" data-lattes-en="Universidade Federal da Bahia" data-lattes-pt="Universidade Federal da Bahia">Universidade Federal da Bahia</span></td><td><span class="lattes-locale" data-lattes-en="2024" data-lattes-pt="2024">2024</span></td><td><span class="lattes-locale" data-lattes-en="Other advising" data-lattes-pt="Orientação de outra natureza">Orientação de outra natureza</span></td><td><span class="lattes-locale" data-lattes-en="Monitoria: MATA38 - PROJETO DE CIRCUITOS LÓGICOS" data-lattes-pt="Monitoria: MATA38 - PROJETO DE CIRCUITOS LÓGICOS">Monitoria: MATA38 - PROJETO DE CIRCUITOS LÓGICOS</span></td><td><span class="lattes-locale" data-lattes-en="Bruno Pereira dos Santos" data-lattes-pt="Bruno Pereira dos Santos">Bruno Pereira dos Santos</span></td></tr><tr data-lattes-degree="other" data-lattes-key="leon luca lausberg|exploring mobile entities interactions to build resilient systems|2024|other" data-lattes-type="other"><td><span class="lattes-locale" data-lattes-en="Leon Luca Lausberg" data-lattes-pt="Leon Luca Lausberg">Leon Luca Lausberg</span></td><td><span class="lattes-locale" data-lattes-en="University of Bonn, Institut für Informatik" data-lattes-pt="University of Bonn, Institut für Informatik">University of Bonn, Institut für Informatik</span></td><td><span class="lattes-locale" data-lattes-en="2024" data-lattes-pt="2024">2024</span></td><td><span class="lattes-locale" data-lattes-en="Other advising" data-lattes-pt="Orientação de outra natureza">Orientação de outra natureza</span></td><td><span class="lattes-locale" data-lattes-en="Exploring Mobile Entities Interactions to Build Resilient Systems" data-lattes-pt="Exploring Mobile Entities Interactions to Build Resilient Systems">Exploring Mobile Entities Interactions to Build Resilient Systems</span></td><td><span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore" data-lattes-pt="Paulo Henrique Lopes Rettore">Paulo Henrique Lopes Rettore</span></td></tr><tr data-lattes-degree="masters" data-lattes-key="junia maisa de oliveira pereira|a framework for 5g network data analysis function with emphasis on anomaly detection|2024|masters" data-lattes-type="masters"><td><span class="lattes-locale" data-lattes-en="Júnia Maísa de Oliveira Pereira" data-lattes-pt="Júnia Maísa de Oliveira Pereira">Júnia Maísa de Oliveira Pereira</span></td><td><span class="lattes-locale" data-lattes-en="Universidade Federal de Minas Gerais" data-lattes-pt="Universidade Federal de Minas Gerais">Universidade Federal de Minas Gerais</span></td><td><span class="lattes-locale" data-lattes-en="2024" data-lattes-pt="2024">2024</span></td><td><span class="lattes-locale" data-lattes-en="Master's" data-lattes-pt="Mestrado">Mestrado</span></td><td><span class="lattes-locale" data-lattes-en="A Framework for 5G Network Data Analysis Function with Emphasis on Anomaly Detection" data-lattes-pt="A Framework for 5G Network Data Analysis Function with Emphasis on Anomaly Detection">A Framework for 5G Network Data Analysis Function with Emphasis on Anomaly Detection</span></td><td><span class="lattes-locale" data-lattes-en="Jose Marcos Silva Nogueira" data-lattes-pt="Jose Marcos Silva Nogueira">Jose Marcos Silva Nogueira</span></td></tr><tr data-lattes-degree="other" data-lattes-key="joao victor santana coelho|monitoria mata38 projeto de circuitos logicos|2024|other" data-lattes-type="other"><td><span class="lattes-locale" data-lattes-en="JOAO VICTOR SANTANA COELHO" data-lattes-pt="JOAO VICTOR SANTANA COELHO">JOAO VICTOR SANTANA COELHO</span></td><td><span class="lattes-locale" data-lattes-en="Universidade Federal da Bahia" data-lattes-pt="Universidade Federal da Bahia">Universidade Federal da Bahia</span></td><td><span class="lattes-locale" data-lattes-en="2024" data-lattes-pt="2024">2024</span></td><td><span class="lattes-locale" data-lattes-en="Other advising" data-lattes-pt="Orientação de outra natureza">Orientação de outra natureza</span></td><td><span class="lattes-locale" data-lattes-en="Monitoria: MATA38 - PROJETO DE CIRCUITOS LÓGICOS" data-lattes-pt="Monitoria: MATA38 - PROJETO DE CIRCUITOS LÓGICOS">Monitoria: MATA38 - PROJETO DE CIRCUITOS LÓGICOS</span></td><td><span class="lattes-locale" data-lattes-en="Bruno Pereira dos Santos" data-lattes-pt="Bruno Pereira dos Santos">Bruno Pereira dos Santos</span></td></tr><tr data-lattes-degree="bachelor" data-lattes-key="henrique curi de miranda|inclusoes de origem cruzada um estudo da vulnerabilidade cross site script inclusion cenarios e prevalencia nos navegadores|2024|bachelor" data-lattes-type="bachelor:tcc"><td><span class="lattes-locale" data-lattes-en="Henrique Curi de Miranda" data-lattes-pt="Henrique Curi de Miranda">Henrique Curi de Miranda</span></td><td><span class="lattes-locale" data-lattes-en="Universidade Federal de Lavras" data-lattes-pt="Universidade Federal de Lavras">Universidade Federal de Lavras</span></td><td><span class="lattes-locale" data-lattes-en="2024" data-lattes-pt="2024">2024</span></td><td><span class="lattes-locale" data-lattes-en="Undergraduate thesis (TCC)" data-lattes-pt="TCC (Trabalho de Conclusão de Curso)">TCC (Trabalho de Conclusão de Curso)</span></td><td><span class="lattes-locale" data-lattes-en="INCLUSÕES DE ORIGEM CRUZADA: UM ESTUDO DA VULNERABILIDADE CROSS-SITE SCRIPT INCLUSION, CENÁRIOS E PREVALÊNCIA NOS NAVEGADORES" data-lattes-pt="INCLUSÕES DE ORIGEM CRUZADA: UM ESTUDO DA VULNERABILIDADE CROSS-SITE SCRIPT INCLUSION, CENÁRIOS E PREVALÊNCIA NOS NAVEGADORES">INCLUSÕES DE ORIGEM CRUZADA: UM ESTUDO DA VULNERABILIDADE CROSS-SITE SCRIPT INCLUSION, CENÁRIOS E PREVALÊNCIA NOS NAVEGADORES</span></td><td><span class="lattes-locale" data-lattes-en="Luiz Henrique Andrade Correia" data-lattes-pt="Luiz Henrique Andrade Correia">Luiz Henrique Andrade Correia</span></td></tr><tr data-lattes-degree="masters" data-lattes-key="edgar dos santos oliveira|mineracao de dados de trajetoria avanco do conhecimento e contribuicoes para o desenvolvimento de bibliotecas e algoritmos|2024|masters" data-lattes-type="masters"><td><span class="lattes-locale" data-lattes-en="Edgar dos Santos Oliveira" data-lattes-pt="Edgar dos Santos Oliveira">Edgar dos Santos Oliveira</span></td><td><span class="lattes-locale" data-lattes-en="Instituto Federal do Ceará" data-lattes-pt="Instituto Federal do Ceará">Instituto Federal do Ceará</span></td><td><span class="lattes-locale" data-lattes-en="2024" data-lattes-pt="2024">2024</span></td><td><span class="lattes-locale" data-lattes-en="Master's" data-lattes-pt="Mestrado">Mestrado</span></td><td><span class="lattes-locale" data-lattes-en="Mineração de dados de trajetória: avanço do conhecimento e contribuições para o desenvolvimento de bibliotecas e algoritmos" data-lattes-pt="Mineração de dados de trajetória: avanço do conhecimento e contribuições para o desenvolvimento de bibliotecas e algoritmos">Mineração de dados de trajetória: avanço do conhecimento e contribuições para o desenvolvimento de bibliotecas e algoritmos</span></td><td><span class="lattes-locale" data-lattes-en="Clayson Sandro Francisco de Sousa Celes" data-lattes-pt="Clayson Sandro Francisco de Sousa Celes">Clayson Sandro Francisco de Sousa Celes</span></td></tr></tbody></table></div></div></div></div>
+<!-- Institutions -->
+<div class="team-category">
+<h3 class="team-category-title" data-i18n="team.institutions">Instituições Parceiras</h3>
+<div class="institutions-grid">
+<div class="institution">
+<p>UFLA</p>
+<small data-i18n="team.ufla">Universidade Federal de Lavras</small>
+</div>
+<div class="institution">
+<p>UFMG</p>
+<small data-i18n="team.ufmg">Universidade Federal de Minas Gerais</small>
+</div>
+<div class="institution">
+<p>UFBA</p>
+<small data-i18n="team.ufba">Universidade Federal da Bahia</small>
+</div>
+<div class="institution">
+<p>ITA</p>
+<small data-i18n="team.ita">Instituto Tecnológico de Aeronáutica</small>
+</div>
+<div class="institution">
+<p>USP</p>
+<small data-i18n="team.usp">Universidade de São Paulo</small>
+</div>
+<div class="institution">
+<p>Uni-Bonn</p>
+<small data-i18n="team.unibonn">Universidade de Bonn, Alemanha</small>
+</div>
+<div class="institution">
+<p>Fraunhofer</p>
+<small data-i18n="team.fraunhofer">Sociedade Fraunhofer, Alemanha</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section class="projects" id="projects">
+<div class="container">
+<h2 class="section-title" data-i18n="projects.title">Projetos Financiados</h2>
+<p class="section-subtitle" data-i18n="projects.subtitle">Pesquisa em execução com financiamento de agências nacionais e internacionais</p>
+<div class="projects-grid">
+<!-- SiR.AI -->
+<div class="project-card" data-lattes-generated="true" data-lattes-key="explorando a mobilidade em redes sem fio com mininet wifi e redes definidas por software desenvolvimento e avaliacao-2024"><div class="project-header sfi2 lattes-project-header"><h3 style="font-size: 1.2rem; line-height: 1.25;"><span class="lattes-locale" data-lattes-en="Explorando a Mobilidade em Redes…" data-lattes-pt="Explorando a Mobilidade em Redes…">Explorando a Mobilidade em Redes…</span></h3></div><div class="project-body"><p class="project-title"><span class="lattes-locale" data-lattes-en="Explorando a Mobilidade em Redes Sem Fio com Mininet-WiFi e Redes Definidas por Software: Desenvolvimento e Avaliação" data-lattes-pt="Explorando a Mobilidade em Redes Sem Fio com Mininet-WiFi e Redes Definidas por Software: Desenvolvimento e Avaliação">Explorando a Mobilidade em Redes Sem Fio com Mininet-WiFi e Redes Definidas por Software: Desenvolvimento e Avaliação</span></p><p class="project-agency lattes-project-meta-line lattes-project-generated" data-lattes-project-field="coordinator"><strong class="lattes-project-meta-label"><span class="lattes-locale" data-lattes-en="Coordinator(s):" data-lattes-pt="Coordenador(es):">Coordenador(es):</span></strong> <span class="lattes-locale" data-lattes-en="Bruno Pereira dos Santos" data-lattes-pt="Bruno Pereira dos Santos">Bruno Pereira dos Santos</span></p><p class="project-agency lattes-project-meta-line lattes-project-generated" data-lattes-project-field="executing_institution"><strong class="lattes-project-meta-label"><span class="lattes-locale" data-lattes-en="Executing institution(s):" data-lattes-pt="Instituição(ões) executora(s):">Instituição(ões) executora(s):</span></strong> <span class="lattes-locale" data-lattes-en="Not identified in official sources consulted" data-lattes-pt="Não identificada em fontes oficiais consultadas">Não identificada em fontes oficiais consultadas</span></p><p class="project-agency lattes-project-meta-line lattes-project-generated" data-lattes-project-field="funder"><strong class="lattes-project-meta-label"><span class="lattes-locale" data-lattes-en="Funding institution(s):" data-lattes-pt="Instituição(ões) financiadora(s):">Instituição(ões) financiadora(s):</span></strong> <span class="lattes-locale" data-lattes-en="Universidade Federal da Bahia" data-lattes-pt="Universidade Federal da Bahia">Universidade Federal da Bahia</span></p><p class="project-desc"><span class="lattes-locale" data-lattes-en="O projeto propõe o desenvolvimento de um framework modular em Python voltado à simulação de algoritmos de redes de computadores, com ênfase na flexibilidade, escalabilidade e integração com técnicas de inteligência artificial. A iniciativa surge da…" data-lattes-pt="O projeto propõe o desenvolvimento de um framework modular em Python voltado à simulação de algoritmos de redes de computadores, com ênfase na flexibilidade, escalabilidade e integração com técnicas de inteligência artificial. A iniciativa surge da…">O projeto propõe o desenvolvimento de um framework modular em Python voltado à simulação de algoritmos de redes de computadores, com ênfase na flexibilidade, escalabilidade e integração com técnicas de inteligência artificial. A iniciativa surge da…</span></p><p class="lattes-project-meta lattes-project-generated"><span class="lattes-locale" data-lattes-en="Project · 2024–2025" data-lattes-pt="Projeto · 2024–2025">Projeto · 2024–2025</span></p><a class="project-link lattes-project-site-link" data-lattes-project-site-link="true" href="#"><span class="lattes-locale" data-lattes-en="Learn more →" data-lattes-pt="Saiba mais →">Saiba mais →</span></a></div></div><div class="project-card" data-lattes-generated="true" data-lattes-key="estudos e projeto de arquitetura slice as a service para redes 5g-2025"><div class="project-header sfi2 lattes-project-header"><h3 style="font-size: 1.2rem; line-height: 1.25;"><span class="lattes-locale" data-lattes-en="Estudos e projeto de arquitetura…" data-lattes-pt="Estudos e projeto de arquitetura…">Estudos e projeto de arquitetura…</span></h3></div><div class="project-body"><p class="project-title"><span class="lattes-locale" data-lattes-en="Estudos e projeto de arquitetura Slice-as-a-Service para redes 5G" data-lattes-pt="Estudos e projeto de arquitetura Slice-as-a-Service para redes 5G">Estudos e projeto de arquitetura Slice-as-a-Service para redes 5G</span></p><p class="project-agency lattes-project-meta-line lattes-project-generated" data-lattes-project-field="coordinator"><strong class="lattes-project-meta-label"><span class="lattes-locale" data-lattes-en="Coordinator(s):" data-lattes-pt="Coordenador(es):">Coordenador(es):</span></strong> <span class="lattes-locale" data-lattes-en="Clayson Sandro Francisco de Sousa Celes (responsável indicado no Lattes); Magnos Martinello (pesquisador responsável no cadastro FAPESP)" data-lattes-pt="Clayson Sandro Francisco de Sousa Celes (responsável indicado no Lattes); Magnos Martinello (pesquisador responsável no cadastro FAPESP)">Clayson Sandro Francisco de Sousa Celes (responsável indicado no Lattes); Magnos Martinello (pesquisador responsável no cadastro FAPESP)</span></p><p class="project-agency lattes-project-meta-line lattes-project-generated" data-lattes-project-field="executing_institution"><strong class="lattes-project-meta-label"><span class="lattes-locale" data-lattes-en="Executing institution(s):" data-lattes-pt="Instituição(ões) executora(s):">Instituição(ões) executora(s):</span></strong> <span class="lattes-locale" data-lattes-en="Centro Tecnológico, Universidade Federal do Espírito Santo (UFES)" data-lattes-pt="Centro Tecnológico, Universidade Federal do Espírito Santo (UFES)">Centro Tecnológico, Universidade Federal do Espírito Santo (UFES)</span></p><p class="project-agency lattes-project-meta-line lattes-project-generated" data-lattes-project-field="funder"><strong class="lattes-project-meta-label"><span class="lattes-locale" data-lattes-en="Funding institution(s):" data-lattes-pt="Instituição(ões) financiadora(s):">Instituição(ões) financiadora(s):</span></strong> <span class="lattes-locale" data-lattes-en="Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)" data-lattes-pt="Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)">Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)</span></p><p class="project-desc"><span class="lattes-locale" data-lattes-en="O principal objetivo deste plano de trabalho é descrever as ações que deverão ser seguidas para o projeto de análise e proposta de arquitetura Slice-as-a-Service para redes 5G para atender as necessidades de pesquisa experimental em orquestração e…" data-lattes-pt="O principal objetivo deste plano de trabalho é descrever as ações que deverão ser seguidas para o projeto de análise e proposta de arquitetura Slice-as-a-Service para redes 5G para atender as necessidades de pesquisa experimental em orquestração e…">O principal objetivo deste plano de trabalho é descrever as ações que deverão ser seguidas para o projeto de análise e proposta de arquitetura Slice-as-a-Service para redes 5G para atender as necessidades de pesquisa experimental em orquestração e…</span></p><p class="lattes-project-meta lattes-project-generated"><span class="lattes-locale" data-lattes-en="Project · 2025–2025" data-lattes-pt="Projeto · 2025–2025">Projeto · 2025–2025</span></p><a class="project-link lattes-project-site-link" data-lattes-project-site-link="true" href="#"><span class="lattes-locale" data-lattes-en="Learn more →" data-lattes-pt="Saiba mais →">Saiba mais →</span></a></div></div><div class="project-card" data-lattes-generated="true" data-lattes-key="grupro programacao nivel avancado modulo a-2025"><div class="project-header sfi2 lattes-project-header"><h3 style="font-size: 1.2rem; line-height: 1.25;"><span class="lattes-locale" data-lattes-en="GruPro - Programação nível…" data-lattes-pt="GruPro - Programação nível…">GruPro - Programação nível…</span></h3></div><div class="project-body"><p class="project-title"><span class="lattes-locale" data-lattes-en="GruPro - Programação nível avançado - Módulo A" data-lattes-pt="GruPro - Programação nível avançado - Módulo A">GruPro - Programação nível avançado - Módulo A</span></p><p class="project-agency lattes-project-meta-line lattes-project-generated" data-lattes-project-field="coordinator"><strong class="lattes-project-meta-label"><span class="lattes-locale" data-lattes-en="Coordinator(s):" data-lattes-pt="Coordenador(es):">Coordenador(es):</span></strong> <span class="lattes-locale" data-lattes-en="Bruno Pereira dos Santos" data-lattes-pt="Bruno Pereira dos Santos">Bruno Pereira dos Santos</span></p><p class="project-agency lattes-project-meta-line lattes-project-generated" data-lattes-project-field="executing_institution"><strong class="lattes-project-meta-label"><span class="lattes-locale" data-lattes-en="Executing institution(s):" data-lattes-pt="Instituição(ões) executora(s):">Instituição(ões) executora(s):</span></strong> <span class="lattes-locale" data-lattes-en="Instituto de Computação, Universidade Federal da Bahia (UFBA)" data-lattes-pt="Instituto de Computação, Universidade Federal da Bahia (UFBA)">Instituto de Computação, Universidade Federal da Bahia (UFBA)</span></p><p class="project-agency lattes-project-meta-line lattes-project-generated" data-lattes-project-field="funder"><strong class="lattes-project-meta-label"><span class="lattes-locale" data-lattes-en="Funding institution(s):" data-lattes-pt="Instituição(ões) financiadora(s):">Instituição(ões) financiadora(s):</span></strong> <span class="lattes-locale" data-lattes-en="Universidade Federal da Bahia (UFBA), via PIBIEX/PROEXT" data-lattes-pt="Universidade Federal da Bahia (UFBA), via PIBIEX/PROEXT">Universidade Federal da Bahia (UFBA), via PIBIEX/PROEXT</span></p><p class="project-desc"><span class="lattes-locale" data-lattes-en="Este projeto visa oferecer cursos de programação para capacitar estudantes do ensino médio e universitário deSalvador e região na resolução de problemas de lógica e programação em nível avançado (Módulo A). Busca-seampliar as atividades de extensão do Grupo…" data-lattes-pt="Este projeto visa oferecer cursos de programação para capacitar estudantes do ensino médio e universitário deSalvador e região na resolução de problemas de lógica e programação em nível avançado (Módulo A). Busca-seampliar as atividades de extensão do Grupo…">Este projeto visa oferecer cursos de programação para capacitar estudantes do ensino médio e universitário deSalvador e região na resolução de problemas de lógica e programação em nível avançado (Módulo A). Busca-seampliar as atividades de extensão do Grupo…</span></p><p class="lattes-project-meta lattes-project-generated"><span class="lattes-locale" data-lattes-en="Project · 2025–2025" data-lattes-pt="Projeto · 2025–2025">Projeto · 2025–2025</span></p><a class="project-link lattes-project-site-link" data-lattes-project-site-link="true" href="#"><span class="lattes-locale" data-lattes-en="Learn more →" data-lattes-pt="Saiba mais →">Saiba mais →</span></a></div></div><div class="project-card">
+<div class="project-header sirai">
+<h3>SiR.AI</h3>
+</div>
+<div class="project-body">
+<p class="project-title" data-i18n="projects.sirai_title">Sistemas Resilientes para Ambientes Inteligentes</p>
+<p class="project-agency">CNPq - Programa Conhecimento Brasil</p>
+<p class="project-desc" data-i18n="projects.sirai_desc">Abordando a Qualidade dos Dados e a Consciência de Contexto para ambientes inteligentes (cidades, transportes, indústria 5.0, agricultura).</p>
+<a class="project-link" data-i18n="projects.learn_more" href="https://www.rettore.com.br/sirai-project/" target="_blank">Saiba Mais →</a>
+<p class="project-agency lattes-project-meta-line lattes-project-generated" data-lattes-project-field="coordinator"><strong class="lattes-project-meta-label"><span class="lattes-locale" data-lattes-en="Coordinator(s):" data-lattes-pt="Coordenador(es):">Coordenador(es):</span></strong> <span class="lattes-locale" data-lattes-en="Paulo Henrique Lopes Rettore" data-lattes-pt="Paulo Henrique Lopes Rettore">Paulo Henrique Lopes Rettore</span></p><p class="project-agency lattes-project-meta-line lattes-project-generated" data-lattes-project-field="executing_institution"><strong class="lattes-project-meta-label"><span class="lattes-locale" data-lattes-en="Executing institution(s):" data-lattes-pt="Instituição(ões) executora(s):">Instituição(ões) executora(s):</span></strong> <span class="lattes-locale" data-lattes-en="Not identified in official sources consulted" data-lattes-pt="Não identificada em fontes oficiais consultadas">Não identificada em fontes oficiais consultadas</span></p><p class="project-agency lattes-project-meta-line lattes-project-generated" data-lattes-project-field="funder"><strong class="lattes-project-meta-label"><span class="lattes-locale" data-lattes-en="Funding institution(s):" data-lattes-pt="Instituição(ões) financiadora(s):">Instituição(ões) financiadora(s):</span></strong> <span class="lattes-locale" data-lattes-en="CNPq/MCTI/FNDCT — Programa Conhecimento Brasil, Edital nº 21/2024" data-lattes-pt="CNPq/MCTI/FNDCT — Programa Conhecimento Brasil, Edital nº 21/2024">CNPq/MCTI/FNDCT — Programa Conhecimento Brasil, Edital nº 21/2024</span></p><p class="lattes-project-meta lattes-project-generated"><span class="lattes-locale" data-lattes-en="Project · 2024–Present" data-lattes-pt="Projeto · 2024–Atual">Projeto · 2024–Atual</span></p></div>
+</div>
+<!-- PORVIR-5G -->
+<div class="project-card">
+<div class="project-header porvir">
+<h3>PORVIR-5G</h3>
+</div>
+<div class="project-body">
+<p class="project-title" data-i18n="projects.porvir_title">Programmability, Orchestration, and Virtualization on 5G Networks</p>
+<p class="project-agency">FAPESP - Projeto Temático</p>
+<p class="project-desc" data-i18n="projects.porvir_desc">Desenvolvimento de tecnologias para programabilidade, orquestração e virtualização em redes 5G, com vigência até janeiro de 2027.</p>
+<a class="project-link" data-i18n="btn.learn" href="https://porvir-5g-project.github.io/" target="_blank">Saiba Mais</a>
+<p class="project-agency lattes-project-meta-line lattes-project-generated lattes-project-manual-meta-line" data-lattes-project-field="coordinator" data-lattes-project-manual-metadata="true"><strong class="lattes-project-meta-label"><span class="lattes-locale" data-lattes-en="Coordinator(s):" data-lattes-pt="Coordenador(es):">Coordenador(es):</span></strong> <span class="lattes-locale" data-lattes-en="José Marcos Silva Nogueira (pesquisador responsável — FAPESP)" data-lattes-pt="José Marcos Silva Nogueira (pesquisador responsável — FAPESP)">José Marcos Silva Nogueira (pesquisador responsável — FAPESP)</span></p><p class="project-agency lattes-project-meta-line lattes-project-generated lattes-project-manual-meta-line" data-lattes-project-field="executing_institution" data-lattes-project-manual-metadata="true"><strong class="lattes-project-meta-label"><span class="lattes-locale" data-lattes-en="Executing institution(s):" data-lattes-pt="Instituição(ões) executora(s):">Instituição(ões) executora(s):</span></strong> <span class="lattes-locale" data-lattes-en="Instituto de Ciências Exatas (ICEx), Universidade Federal de Minas Gerais (UFMG) — instituição sede FAPESP" data-lattes-pt="Instituto de Ciências Exatas (ICEx), Universidade Federal de Minas Gerais (UFMG) — instituição sede FAPESP">Instituto de Ciências Exatas (ICEx), Universidade Federal de Minas Gerais (UFMG) — instituição sede FAPESP</span></p><p class="project-agency lattes-project-meta-line lattes-project-generated lattes-project-manual-meta-line" data-lattes-project-field="funder" data-lattes-project-manual-metadata="true"><strong class="lattes-project-meta-label"><span class="lattes-locale" data-lattes-en="Funding institution(s):" data-lattes-pt="Instituição(ões) financiadora(s):">Instituição(ões) financiadora(s):</span></strong> <span class="lattes-locale" data-lattes-en="Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)" data-lattes-pt="Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)">Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)</span></p></div>
+</div>
+<!-- RICA -->
+<!-- Mobilidade Urbana -->
+<div class="project-card">
+<div class="project-header mobility">
+<h3 data-i18n="projects.mobility_short">Mobilidade</h3>
+</div>
+<div class="project-body">
+<p class="project-title" data-i18n="projects.mobility_title">Caracterização, Modelagem e Predição da Mobilidade Urbana</p>
+<p class="project-agency">CNPq - Edital Universal</p>
+<p class="project-desc" data-i18n="projects.mobility_desc">Utilizando dados espaço-temporais e semânticos para entender e prever movimentos humanos em contexto urbano.</p>
+<a class="project-link" data-i18n="projects.learn_more" href="#" target="_blank">Saiba Mais →</a>
+<p class="project-agency lattes-project-meta-line lattes-project-generated" data-lattes-project-field="coordinator"><strong class="lattes-project-meta-label"><span class="lattes-locale" data-lattes-en="Coordinator(s):" data-lattes-pt="Coordenador(es):">Coordenador(es):</span></strong> <span class="lattes-locale" data-lattes-en="Clayson Sandro Francisco de Sousa Celes" data-lattes-pt="Clayson Sandro Francisco de Sousa Celes">Clayson Sandro Francisco de Sousa Celes</span></p><p class="project-agency lattes-project-meta-line lattes-project-generated" data-lattes-project-field="executing_institution"><strong class="lattes-project-meta-label"><span class="lattes-locale" data-lattes-en="Executing institution(s):" data-lattes-pt="Instituição(ões) executora(s):">Instituição(ões) executora(s):</span></strong> <span class="lattes-locale" data-lattes-en="Not identified in official sources consulted" data-lattes-pt="Não identificada em fontes oficiais consultadas">Não identificada em fontes oficiais consultadas</span></p><p class="project-agency lattes-project-meta-line lattes-project-generated" data-lattes-project-field="funder"><strong class="lattes-project-meta-label"><span class="lattes-locale" data-lattes-en="Funding institution(s):" data-lattes-pt="Instituição(ões) financiadora(s):">Instituição(ões) financiadora(s):</span></strong> <span class="lattes-locale" data-lattes-en="Conselho Nacional de Desenvolvimento Científico e Tecnológico" data-lattes-pt="Conselho Nacional de Desenvolvimento Científico e Tecnológico">Conselho Nacional de Desenvolvimento Científico e Tecnológico</span></p><p class="lattes-project-meta lattes-project-generated"><span class="lattes-locale" data-lattes-en="Project · 2025–Present" data-lattes-pt="Projeto · 2025–Atual">Projeto · 2025–Atual</span></p></div>
+</div>
+<!-- SFI2 -->
+</div>
+<div class="projects-stats">
+<div class="stat">
+<div class="stat-value">6</div>
+<div class="stat-name" data-i18n="projects.total_projects">Projetos em Execução</div>
+</div>
+<div class="stat">
+<div class="stat-value">R$ 6M+</div>
+<div class="stat-name" data-i18n="projects.total_funding">Financiamento Total</div>
+</div>
+<div class="stat">
+<div class="stat-value">2</div>
+<div class="stat-name" data-i18n="projects.funding_agencies">Agências de Fomento</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Partners and Sponsors Section -->
+<section class="partners" id="partners" style="padding: 60px 0; background-color: white;">
+<div class="container">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px;">
+<!-- Collaborating Institutions -->
+<div class="institutions">
+<h3 data-i18n="partners.institutions" style="text-align: center; color: var(--primary-blue); margin-bottom: 30px; font-size: 1.5rem;">Instituições Colaboradoras</h3>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; align-items: center;">
+<img alt="UFLA" onmouseout="this.style.filter='grayscale(100%) opacity(70%)'" onmouseover="this.style.filter='none'" src="assets/images/ufla-logo.png" style="height: 70px; object-fit: contain; filter: grayscale(100%) opacity(70%); transition: all 0.3s ease;"/>
+<img alt="UFBA" onmouseout="this.style.filter='grayscale(100%) opacity(70%)'" onmouseover="this.style.filter='none'" src="assets/images/ufba-logo.png" style="height: 70px; object-fit: contain; filter: grayscale(100%) opacity(70%); transition: all 0.3s ease;"/>
+<img alt="UFMG" onmouseout="this.style.filter='grayscale(100%) opacity(70%)'" onmouseover="this.style.filter='none'" src="assets/images/ufmg-logo.png" style="height: 70px; object-fit: contain; filter: grayscale(100%) opacity(70%); transition: all 0.3s ease;"/>
+<img alt="ITA" onmouseout="this.style.filter='grayscale(100%) opacity(70%)'" onmouseover="this.style.filter='none'" src="assets/images/ita-logo.png" style="height: 70px; object-fit: contain; filter: grayscale(100%) opacity(70%); transition: all 0.3s ease;"/>
+<img alt="Fraunhofer FKIE" onmouseout="this.style.filter='grayscale(100%) opacity(70%)'" onmouseover="this.style.filter='none'" src="assets/images/fraunhoferfkie-logo.png" style="height: 70px; object-fit: contain; filter: grayscale(100%) opacity(70%); transition: all 0.3s ease;"/>
+<img alt="Uni-Bonn" onmouseout="this.style.filter='grayscale(100%) opacity(70%)'" onmouseover="this.style.filter='none'" src="assets/images/unibonn-logo.png" style="height: 70px; object-fit: contain; filter: grayscale(100%) opacity(70%); transition: all 0.3s ease;"/>
+</div>
+</div>
+<!-- Funding Agencies -->
+<div class="sponsors">
+<h3 data-i18n="partners.sponsors" style="text-align: center; color: var(--primary-blue); margin-bottom: 30px; font-size: 1.5rem;">Agências de Fomento</h3>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; align-items: center;">
+<img alt="CNPq" onmouseout="this.style.filter='grayscale(100%) opacity(70%)'" onmouseover="this.style.filter='none'" src="assets/images/cnpq-logo.png" style="height: 60px; object-fit: contain; filter: grayscale(100%) opacity(70%); transition: all 0.3s ease;"/>
+<img alt="FAPESP" onmouseout="this.style.filter='grayscale(100%) opacity(70%)'" onmouseover="this.style.filter='none'" src="assets/images/fapesp-logo.png" style="height: 60px; object-fit: contain; filter: grayscale(100%) opacity(70%); transition: all 0.3s ease;"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="contact" id="contact">
+<div class="container">
+<h2 class="section-title" data-i18n="contact.title">Entre em Contato</h2>
+<p class="section-subtitle" data-i18n="contact.subtitle">Tem um desafio tecnológico? Traga seu problema. Juntos, podemos transformá-lo em um projeto de pesquisa e inovação.</p>
+<div class="contact-content">
+<div class="contact-info" style="grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px;">
+<!-- Líder Principal -->
+<div class="contact-item" style="background: rgba(0, 61, 122, 0.05); padding: 20px; border-radius: 8px; border-left: 4px solid var(--primary-blue);">
+<h4 style="color: var(--primary-blue); margin-bottom: 15px;">Prof. Dr. Paulo Rettore</h4>
+<p style="font-size: 0.9rem; margin-bottom: 10px; color: var(--text-light);"><strong>Líder Principal</strong></p>
+<div style="margin-bottom: 10px;">
+<i class="fas fa-envelope" style="color: var(--primary-blue); margin-right: 8px;"></i>
+<a href="mailto:paulo.rettore@ufla.br" style="color: var(--primary-blue); text-decoration: none;">paulo.rettore@ufla.br</a>
+</div>
+<div style="margin-bottom: 10px;">
+<i class="fas fa-map-marker-alt" style="color: var(--primary-blue); margin-right: 8px;"></i>
+<span style="font-size: 0.9rem;">Departamento de Ciência da Computação<br/>Universidade Federal de Lavras (UFLA)<br/>Lavras, MG, Brasil</span>
+</div>
+<div>
+<i class="fas fa-globe" style="color: var(--primary-blue); margin-right: 8px;"></i>
+<a href="https://www.rettore.com.br" style="color: var(--primary-blue); text-decoration: none;" target="_blank">www.rettore.com.br</a>
+</div>
+</div>
+<!-- Vice-Líder -->
+<div class="contact-item" style="background: rgba(0, 168, 150, 0.05); padding: 20px; border-radius: 8px; border-left: 4px solid var(--secondary-teal);">
+<h4 style="color: var(--secondary-teal); margin-bottom: 15px;">Prof. Dr. Bruno Pereira dos Santos</h4>
+<p style="font-size: 0.9rem; margin-bottom: 10px; color: var(--text-light);"><strong>Vice-Líder</strong></p>
+<div style="margin-bottom: 10px;">
+<i class="fas fa-envelope" style="color: var(--secondary-teal); margin-right: 8px;"></i>
+<a href="mailto:bruno.ps@ufba.br" style="color: var(--secondary-teal); text-decoration: none;">bruno.ps@ufba.br</a>
+</div>
+<div style="margin-bottom: 10px;">
+<i class="fas fa-map-marker-alt" style="color: var(--secondary-teal); margin-right: 8px;"></i>
+<span style="font-size: 0.9rem;">Sala 209 - PAF2 - DCC<br/>Instituto de Computação - UFBA<br/>Salvador, BA, Brasil</span>
+</div>
+<div>
+<i class="fas fa-globe" style="color: var(--secondary-teal); margin-right: 8px;"></i>
+<a href="https://bps90.github.io" style="color: var(--secondary-teal); text-decoration: none;" target="_blank">bps90.github.io</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="footer">
+<div class="container">
+<div class="footer-content">
+<div class="footer-section">
+<h4>RISE Group</h4>
+<p data-i18n="footer.desc">Sistemas Inteligentes e Resilientes para Ambientes Inteligentes</p>
+</div>
+<div class="footer-section">
+<h4 data-i18n="footer.quick_links">Links Rápidos</h4>
+<ul>
+<li><a data-i18n="footer.about" href="#about">Sobre</a></li>
+<li><a data-i18n="footer.competencies" href="#competencies">Competências</a></li>
+<li><a data-i18n="footer.team" href="#team">Equipe</a></li>
+<li><a data-i18n="footer.projects" href="#projects">Projetos</a></li>
+</ul>
+</div>
+<div class="footer-section">
+<h4 data-i18n="footer.follow">Siga-nos</h4>
+<div class="social-links">
+<a class="social-link" href="#"><i class="fab fa-linkedin"></i></a>
+<a class="social-link" href="#"><i class="fab fa-github"></i></a>
+<a class="social-link" href="#"><i class="fab fa-twitter"></i></a>
+</div>
+</div>
+</div>
+<div class="footer-bottom">
+<p data-i18n="footer.copyright">© 2024 RISE Group. Todos os direitos reservados.</p>
+</div>
+</div>
+</footer>
+<script src="assets/js/script.js"></script>
+<script id="lattes-i18n-controller">
+(() => {
+  const isPt = (value) => String(value || '').toLowerCase().startsWith('pt');
+  const current = () => {
+    const stored = localStorage.getItem('siteLanguage') || localStorage.getItem('language');
+    return isPt(stored || document.body?.dataset.language || document.documentElement.lang) ? 'pt' : 'en';
+  };
+  const apply = (language) => {
+    const lang = isPt(language) ? 'pt' : 'en';
+    document.querySelectorAll('[data-lattes-en][data-lattes-pt]').forEach((node) => {
+      node.textContent = lang === 'pt' ? node.dataset.lattesPt : node.dataset.lattesEn;
+    });
+  };
+  window.addEventListener('languageChanged', (event) => apply(event.detail?.lang || current()));
+  // O site pessoal dispara languageChanged; o RISE Group atualiza somente html[lang].
+  new MutationObserver(() => apply(document.documentElement.lang || current()))
+    .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+  apply(current());
+})();
+</script></body>
 </html>

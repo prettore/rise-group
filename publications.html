@@ -1,12 +1,13 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Publicações - RISE Group</title>
-    <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Publicações - RISE Group</title>
+<link href="assets/css/style.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"/>
+<style>
         .publications-page { padding: 120px 0 60px; background-color: #f8f9fa; min-height: 100vh; }
         .pub-stats { display: flex; justify-content: center; gap: 30px; margin-bottom: 50px; flex-wrap: wrap; }
         .stat-box { background: white; padding: 25px 40px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); text-align: center; border-bottom: 4px solid var(--primary-blue); }
@@ -38,570 +39,539 @@
     </style>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <img src="assets/images/logo-rise.png" alt="RISE Group Logo" class="logo-img">
-                <span class="logo-text">RISE Group</span>
-            </div>
-            <div class="nav-toggle" id="navToggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-            <ul class="nav-menu" id="navMenu">
-                <li><a href="index.html#about" class="nav-link" data-i18n="nav.about">Sobre</a></li>
-                <li><a href="index.html#approach" class="nav-link" data-i18n="nav.approach">Abordagem</a></li>
-                <li><a href="index.html#competencies" class="nav-link" data-i18n="nav.competencies">Competências</a></li>
-                <li><a href="index.html#team" class="nav-link" data-i18n="nav.team">Equipe</a></li>
-                <li><a href="index.html#projects" class="nav-link" data-i18n="nav.projects">Projetos</a></li>
-                <li><a href="portfolio.html" class="nav-link" data-i18n="nav.portfolio">Portfólio</a></li>
-                <li><a href="publications.html" class="nav-link" data-i18n="nav.publications">Publicações</a></li>
-                <li><a href="index.html#contact" class="nav-link" data-i18n="nav.contact">Contato</a></li>
-                <li class="lang-toggle">
-                    <button id="langBtn" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.9rem; border: none; cursor: pointer;">EN/PT</button>
-                </li>
-            </ul>
-        </div>
-    </nav>
-
-    <section class="publications-page">
-        <div class="container">
-            <h1 class="section-title" data-i18n="pub.title">Produção Científica</h1>
-            <p class="section-subtitle" data-i18n="pub.subtitle">Conheça as publicações do RISE Group em conferências e periódicos de excelência internacional.</p>
-            
-            <div class="pub-stats">
-                <div class="stat-box">
-                    <div class="stat-number">44</div>
-                    <div class="stat-label" data-i18n="pub.total">Artigos no relatório</div>
-                </div>
-                <div class="stat-box">
-                    <div class="stat-number">39</div>
-                    <div class="stat-label" data-i18n="pub.conferences">Conferências e pôsteres</div>
-                </div>
-                <div class="stat-box">
-                    <div class="stat-number">5</div>
-                    <div class="stat-label" data-i18n="pub.journals">Em Periódicos</div>
-                </div>
-            </div>
-            
-            <div class="pub-table-container">
-                <table class="pub-table">
-                    <thead>
-                        <tr>
-                            <th width="5%">#</th>
-                            <th width="55%" data-i18n="pub.th_title">Título & Evento/Revista</th>
-                            <th width="15%" data-i18n="pub.th_type">Tipo</th>
-                            <th width="10%" data-i18n="pub.th_qualis">Qualis / Data</th>
-                            <th width="15%" data-i18n="pub.th_link">Link</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr class="publication-row status-aprovado" data-year="2026" data-month="10">
-                            <td>44</td>
-                            <td>
-                                <span class="pub-title">FCDA - A Federated Cyber Defense Agent Model to Safeguard Constrained Military IoT Networks</span>
-                                <span class="pub-venue">MILCOM <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A2</span><br><small class="pub-date">Outubro 2026</small></td>
-                            <td></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2026" data-month="10">
-                            <td>43</td>
-                            <td>
-                                <span class="pub-title">Intelligent Drone Positioning and Routing via Stochastic Optimization for Resilient Communications</span>
-                                <span class="pub-venue">MILCOM <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A2</span><br><small class="pub-date">Outubro 2026</small></td>
-                            <td></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2026" data-month="10">
-                            <td>42</td>
-                            <td>
-                                <span class="pub-title">Multi-Agent Reinforcement Learning for Resilient UAV Backhaul in Contested Environments</span>
-                                <span class="pub-venue">MILCOM <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A2</span><br><small class="pub-date">Outubro 2026</small></td>
-                            <td></td>
-                        </tr>
-                        <tr class="publication-row status-submetido" data-year="2026" data-month="10">
-                            <td>41</td>
-                            <td>
-                                <span class="pub-title">Em Direção a um Sistema de Irrigação Adaptativo Baseado em Aprendizado por Reforço</span>
-                                <span class="pub-venue">Webmidia - CTIC <span class="pub-editor">SBC</span></span>
-                                <span class="pub-status badge-submitted">Em submissão</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td>-<br><small class="pub-date">Outubro 2026</small></td>
-                            <td></td>
-                        </tr>
-                        <tr class="publication-row status-submetido" data-year="2026" data-month="10">
-                            <td>40</td>
-                            <td>
-                                <span class="pub-title">Em direção a um Sistema de Proteção da Identidade de Dispositivos IoT Baseado em Classificação de Tráfego e Geração de Ruído</span>
-                                <span class="pub-venue">Webmidia - CTIC <span class="pub-editor">SBC</span></span>
-                                <span class="pub-status badge-submitted">Em submissão</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td>-<br><small class="pub-date">Outubro 2026</small></td>
-                            <td></td>
-                        </tr>
-                        <tr class="publication-row status-submetido" data-year="2026" data-month="10">
-                            <td>39</td>
-                            <td>
-                                <span class="pub-title">Em Direção a uma Interface de Visualização e Aprendizado para o CybORG: um Ambiente para Agentes Cibernéticos Autônomos</span>
-                                <span class="pub-venue">Webmidia - CTIC <span class="pub-editor">SBC</span></span>
-                                <span class="pub-status badge-submitted">Em submissão</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td>-<br><small class="pub-date">Outubro 2026</small></td>
-                            <td></td>
-                        </tr>
-                        <tr class="publication-row status-submetido" data-year="2026" data-month="10">
-                            <td>38</td>
-                            <td>
-                                <span class="pub-title">MobTrack: Rastreamento e Análise Automatizada da Locomoção Animal</span>
-                                <span class="pub-venue">Webmidia - WFA <span class="pub-editor">SBC</span></span>
-                                <span class="pub-status badge-submitted">Em submissão</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td>-<br><small class="pub-date">Outubro 2026</small></td>
-                            <td></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2026" data-month="6">
-                            <td>37</td>
-                            <td>
-                                <span class="pub-title">Conflict Resolution in Train Timetabling Using Alternative Graphs and Deep Q-Networks</span>
-                                <span class="pub-venue">ISCC <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A2</span><br><small class="pub-date">Junho 2026</small></td>
-                            <td></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2026" data-month="6">
-                            <td>36</td>
-                            <td>
-                                <span class="pub-title">Scalability and Resilience Challenges in SDWN: Investigating OpenFlow in Dynamic Scenarios</span>
-                                <span class="pub-venue">ISCC <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A2</span><br><small class="pub-date">Junho 2026</small></td>
-                            <td></td>
-                        </tr>
-                        <tr class="publication-row status-submetido" data-year="2026" data-month="6">
-                            <td>35</td>
-                            <td>
-                                <span class="pub-title">Designing Reinforcement Learning-Based Scheduling Functions for 6TiSCH Networks: A Systematic Review and Novel Approach</span>
-                                <span class="pub-venue">AD HOC NETWORKS <span class="pub-editor">ACM</span></span>
-                                <span class="pub-status badge-submitted">Em submissão</span>
-                            </td>
-                            <td><span class="pub-badge badge-journal">Periodico</span></td>
-                            <td><span class="pub-badge badge-qualis">A1</span><br><small class="pub-date">Junho 2026</small></td>
-                            <td></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2026" data-month="6">
-                            <td>34</td>
-                            <td>
-                                <span class="pub-title">Characterizing Global Container Shipping: A Data-Driven Approach to Maritime Logistics</span>
-                                <span class="pub-venue">DCOSS-UrbComp <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A4</span><br><small class="pub-date">Junho 2026</small></td>
-                            <td></td>
-                        </tr>
-                        <tr class="publication-row status-submetido" data-year="2026" data-month="6">
-                            <td>33</td>
-                            <td>
-                                <span class="pub-title">FedREL: Federated Reliability Learning for Resilient Multimodal Beam Prediction in Mobile Networks</span>
-                                <span class="pub-venue">CCNC <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-submitted">Em submissão</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A2</span><br><small class="pub-date">Junho 2026</small></td>
-                            <td></td>
-                        </tr>
-                        <tr class="publication-row status-submetido" data-year="2026" data-month="6">
-                            <td>32</td>
-                            <td>
-                                <span class="pub-title">Multimodal Sensing for Quality-Aware Web Media Adaptation in Mobile Networks</span>
-                                <span class="pub-venue">CCNC <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-submitted">Em submissão</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A3</span><br><small class="pub-date">Junho 2026</small></td>
-                            <td></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2026" data-month="5">
-                            <td>31</td>
-                            <td>
-                                <span class="pub-title">SDN in Tactical Networks: Advances and Open Challenges in the Field</span>
-                                <span class="pub-venue">ComMag <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-journal">Periodico</span></td>
-                            <td><span class="pub-badge badge-qualis">A1</span><br><small class="pub-date">Maio 2026</small></td>
-                            <td><a href="https://doi.org/10.1109/MCOM.001.2500526" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2026" data-month="5">
-                            <td>30</td>
-                            <td>
-                                <span class="pub-title">Software-Defined Tactical Networks: Challenges and Solutions to Reduce Control Overhead</span>
-                                <span class="pub-venue">ICMCIS <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td>-<br><small class="pub-date">Maio 2026</small></td>
-                            <td></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2026" data-month="5">
-                            <td>29</td>
-                            <td>
-                                <span class="pub-title">Desafios de Escalabilidade e Resiliência em SDN sob Mobilidade: Uma Analise Exploratória do OpenFlow</span>
-                                <span class="pub-venue">SBRC <span class="pub-editor">SBC</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A4</span><br><small class="pub-date">Maio 2026</small></td>
-                            <td><a href="https://doi.org/10.5753/sbrc.2026.19350" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2026" data-month="5">
-                            <td>28</td>
-                            <td>
-                                <span class="pub-title">Analise do impacto da qualidade de rede na experiência do jogador em jogos de realidade virtual</span>
-                                <span class="pub-venue">SBRC <span class="pub-editor">SBC</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A4</span><br><small class="pub-date">Maio 2026</small></td>
-                            <td><a href="https://doi.org/10.5753/sbrc.2026.19797" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2026" data-month="5">
-                            <td>27</td>
-                            <td>
-                                <span class="pub-title">Em Direcao ao Realismo Espacial: Um Modelo de Mobilidade Humana Baseado em Small World In Motion e OpenStreetMap</span>
-                                <span class="pub-venue">SBRC <span class="pub-editor">SBC</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A4</span><br><small class="pub-date">Maio 2026</small></td>
-                            <td><a href="https://doi.org/10.5753/sbrc.2026.19829" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2026" data-month="5">
-                            <td>26</td>
-                            <td>
-                                <span class="pub-title">Análise do uso de Modelos de Linguagem de Grande Escala na Geração de Códigos para Simulação de Redes utilizando o Mininet WI-FI</span>
-                                <span class="pub-venue">SBRC <span class="pub-editor">SBC</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A4</span><br><small class="pub-date">Maio 2026</small></td>
-                            <td><a href="https://doi.org/10.5753/sbrc.2026.19370" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2026" data-month="5">
-                            <td>25</td>
-                            <td>
-                                <span class="pub-title">Do Dado à Ação: Modelando Pragmatismo no contexto da Internet das Coisas</span>
-                                <span class="pub-venue">SBRC-WTG <span class="pub-editor">SBC</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td>-<br><small class="pub-date">Maio 2026</small></td>
-                            <td></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2025" data-month="12">
-                            <td>24</td>
-                            <td>
-                                <span class="pub-title">Enabling the Design of Robust Network Applications by Creating Realistic Scenarios</span>
-                                <span class="pub-venue">SDS <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A4</span><br><small class="pub-date">Dezembro 2025</small></td>
-                            <td><a href="https://doi.org/10.1109/SDS68531.2025.11409755" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2025" data-month="12">
-                            <td>23</td>
-                            <td>
-                                <span class="pub-title">Towards Realistic Testing of Algorithms and Protocols in IoT Through a Novel Mobility Model</span>
-                                <span class="pub-venue">SDS <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A4</span><br><small class="pub-date">Dezembro 2025</small></td>
-                            <td><a href="https://doi.org/10.1109/SDS68531.2025.11409864" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2025" data-month="12">
-                            <td>22</td>
-                            <td>
-                                <span class="pub-title">SnapAI: a Simulator for Network Algorithms and Protocols with Artificial Intelligence integration</span>
-                                <span class="pub-venue">SDS <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A4</span><br><small class="pub-date">Dezembro 2025</small></td>
-                            <td><a href="https://doi.org/10.1109/SDS68531.2025.11409784" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2025" data-month="12">
-                            <td>21</td>
-                            <td>
-                                <span class="pub-title">MobMetrics: A Modular Architecture for Computing and Visualizing Mobility Metrics</span>
-                                <span class="pub-venue">SDS <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A4</span><br><small class="pub-date">Dezembro 2025</small></td>
-                            <td><a href="https://doi.org/10.1109/SDS68531.2025.11409873" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2025" data-month="11">
-                            <td>20</td>
-                            <td>
-                                <span class="pub-title">Análise do uso de Modelos de Linguagem de Grande Escala na Geração de Códigos para Automação Residencial</span>
-                                <span class="pub-venue">Web-Media <span class="pub-editor">SBC</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A4</span><br><small class="pub-date">Novembro 2025</small></td>
-                            <td><a href="https://doi.org/10.5753/webmedia.2025.15971" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2025" data-month="10">
-                            <td>19</td>
-                            <td>
-                                <span class="pub-title">Towards Resilient Cybersecurity in IoBT: Aligning Defense in Depth with CIA-CAP Constraints</span>
-                                <span class="pub-venue">MILCOM-WS03 <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td>-<br><small class="pub-date">Outubro 2025</small></td>
-                            <td><a href="https://doi.org/10.1109/MILCOM64451.2025.11310451" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2025" data-month="10">
-                            <td>18</td>
-                            <td>
-                                <span class="pub-title">GeNetE - Generative Network Environments: a Specialized Small Language Model</span>
-                                <span class="pub-venue">MILCOM <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A2</span><br><small class="pub-date">Outubro 2025</small></td>
-                            <td><a href="https://doi.org/10.1109/MILCOM64451.2025.11310543" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2025" data-month="10">
-                            <td>17</td>
-                            <td>
-                                <span class="pub-title">Towards a Realistic Tactical Mobility Model: Characterizing the Anglova Scenario</span>
-                                <span class="pub-venue">MILCOM <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A2</span><br><small class="pub-date">Outubro 2025</small></td>
-                            <td><a href="https://doi.org/10.1109/MILCOM64451.2025.11310732" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2025" data-month="10">
-                            <td>16</td>
-                            <td>
-                                <span class="pub-title">Predicting Vehicle Trajectories based on Latitude and Longitude Positioning Historical Data</span>
-                                <span class="pub-venue">NetMob</span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td>-<br><small class="pub-date">Outubro 2025</small></td>
-                            <td></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2025" data-month="7">
-                            <td>15</td>
-                            <td>
-                                <span class="pub-title">PORVIR-5G: Programmability, ORchestration, and VIRtualization of Next Generation Networks</span>
-                                <span class="pub-venue">https://link.springer.com/journal/12243 <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-journal">Periodico</span></td>
-                            <td><span class="pub-badge badge-qualis">A3</span><br><small class="pub-date">Julho 2025</small></td>
-                            <td><a href="https://doi.org/10.1007/s12243-025-01136-7" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2025" data-month="7">
-                            <td>14</td>
-                            <td>
-                                <span class="pub-title">Enabling Next-Generation Networks through Programmability, Orchestration, and Virtualization: A Brazilian 5G Initiative</span>
-                                <span class="pub-venue">CSCN <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A3</span><br><small class="pub-date">Julho 2025</small></td>
-                            <td><a href="https://doi.org/10.1109/CSCN67557.2025.11230686" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2025" data-month="5">
-                            <td>13</td>
-                            <td>
-                                <span class="pub-title">A Cyber Defense System for Software-Defined Tactical Networks</span>
-                                <span class="pub-venue">ICMCIS <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td>-<br><small class="pub-date">Maio 2025</small></td>
-                            <td></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2025" data-month="5">
-                            <td>12</td>
-                            <td>
-                                <span class="pub-title">Cyber Operations Gyms to Train Autonomous Cyber Defense Agents for NATO</span>
-                                <span class="pub-venue">ICMCIS <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td>-<br><small class="pub-date">Maio 2025</small></td>
-                            <td><a href="https://doi.org/10.1109/ICMCIS64378.2025.11047884" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2025" data-month="5">
-                            <td>11</td>
-                            <td>
-                                <span class="pub-title">Securing Software-Defined Tactical Networks: A Cyber Defense System</span>
-                                <span class="pub-venue">IFIP <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A3</span><br><small class="pub-date">Maio 2025</small></td>
-                            <td><a href="https://networking.ifip.org/2025/images/Net25_papers/1571125384.pdf" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2025" data-month="4">
-                            <td>10</td>
-                            <td>
-                                <span class="pub-title">Characterization and prediction of customer (dis)satisfaction of a mobile phone operator</span>
-                                <span class="pub-venue">AINA <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A3</span><br><small class="pub-date">Abril 2025</small></td>
-                            <td><a href="https://doi.org/10.1007/978-3-031-87763-6_22" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2024" data-month="12">
-                            <td>9</td>
-                            <td>
-                                <span class="pub-title">Towards a Real Vehicular Data Cloud</span>
-                                <span class="pub-venue">SDS <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A4</span><br><small class="pub-date">Dezembro 2024</small></td>
-                            <td><a href="https://doi.org/10.1109/SDS64317.2024.10883915" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2024" data-month="12">
-                            <td>8</td>
-                            <td>
-                                <span class="pub-title">Towards a Resilient Multi-Agent Controller: Securing and Mitigating Overhead in Tactical SDN</span>
-                                <span class="pub-venue">SDS <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A4</span><br><small class="pub-date">Dezembro 2024</small></td>
-                            <td><a href="https://doi.org/10.1109/SDS64317.2024.10883914" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2024" data-month="6">
-                            <td>7</td>
-                            <td>
-                                <span class="pub-title">Military IoT from Management to Perception: Challenges and Opportunities Across Layers</span>
-                                <span class="pub-venue">IoT Magazine (IoTM) <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-journal">Periodico</span></td>
-                            <td><span class="pub-badge badge-qualis">A4</span><br><small class="pub-date">Junho 2024</small></td>
-                            <td><a href="https://doi.org/10.1109/IOTM.001.2400141" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2024" data-month="4">
-                            <td>6</td>
-                            <td>
-                                <span class="pub-title">Adaptive QoS Mechanisms for Control and Data Planes of Software-Defined Tactical Networks</span>
-                                <span class="pub-venue">ICMCIS <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td>-<br><small class="pub-date">Abril 2024</small></td>
-                            <td><a href="https://doi.org/10.1109/ICMCIS61231.2024.10540703" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2024" data-month="4">
-                            <td>5</td>
-                            <td>
-                                <span class="pub-title">Towards a Cyber Defense System in Software-defined Tactical Networks</span>
-                                <span class="pub-venue">ICMCIS <span class="pub-editor">IEEE</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td>-<br><small class="pub-date">Abril 2024</small></td>
-                            <td><a href="https://doi.org/10.1109/ICMCIS61231.2024.10540952" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2024" data-month="4">
-                            <td>4</td>
-                            <td>
-                                <span class="pub-title">SOFTANET: Slices, QoS and Resilience in Federated Mission Networks with SDN</span>
-                                <span class="pub-venue">ICMCIS - NATO <span class="pub-editor">NATO</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Poster</span></td>
-                            <td>-<br><small class="pub-date">Abril 2024</small></td>
-                            <td><a href="https://www.sto.nato.int/publications/STO%20Meeting%20Proceedings/STO-MP-IST-205/MP-IST-205-36.pdf" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2024" data-month="4">
-                            <td>3</td>
-                            <td>
-                                <span class="pub-title">A Framework to Support Informed Decisions Based on Networked-C2 Agility: Working Process</span>
-                                <span class="pub-venue">ICMCIS - NATO <span class="pub-editor">NATO</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td>-<br><small class="pub-date">Abril 2024</small></td>
-                            <td></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2024" data-month="1">
-                            <td>2</td>
-                            <td>
-                                <span class="pub-title">A Privacy-Preserving Contact Tracing System based on a Publish-Subscribe Model</span>
-                                <span class="pub-venue">JISA <span class="pub-editor">SBC</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-journal">Periodico</span></td>
-                            <td><span class="pub-badge badge-qualis">A3</span><br><small class="pub-date">Janeiro 2024</small></td>
-                            <td><a href="https://doi.org/10.5753/jisa.2024.3781" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                        <tr class="publication-row status-aprovado" data-year="2024" data-month="0">
-                            <td>1</td>
-                            <td>
-                                <span class="pub-title">Uma abordagem Q-Learning para escalonamento dinâmico de comunicação do TSCH</span>
-                                <span class="pub-venue">SBRC <span class="pub-editor">SBC</span></span>
-                                <span class="pub-status badge-approved">Aprovado</span>
-                            </td>
-                            <td><span class="pub-badge badge-conf">Conferencia</span></td>
-                            <td><span class="pub-badge badge-qualis">A4</span><br><small class="pub-date">2024</small></td>
-                            <td><a href="https://doi.org/10.5753/sbrc.2024.1275" target="_blank" rel="noopener noreferrer" class="pub-link"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content" style="text-align: center;">
-                <div class="footer-logo" style="margin-bottom: 20px;">
-                    <span class="logo-text">RISE Group</span>
-                </div>
-                <p data-i18n="footer.desc">Sistemas Inteligentes e Resilientes para Ambientes Inteligentes.</p>
-                <p style="margin-top: 20px; font-size: 0.9rem; color: rgba(255,255,255,0.6);">&copy; 2024 RISE Group. Todos os direitos reservados.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="assets/js/script.js"></script>
-    <script src="assets/js/publications.js"></script>
-</body>
+<!-- Navigation -->
+<nav class="navbar">
+<div class="nav-container">
+<div class="nav-logo">
+<img alt="RISE Group Logo" class="logo-img" src="assets/images/logo-rise.png"/>
+<span class="logo-text">RISE Group</span>
+</div>
+<div class="nav-toggle" id="navToggle">
+<span></span>
+<span></span>
+<span></span>
+</div>
+<ul class="nav-menu" id="navMenu">
+<li><a class="nav-link" data-i18n="nav.about" href="index.html#about">Sobre</a></li>
+<li><a class="nav-link" data-i18n="nav.approach" href="index.html#approach">Abordagem</a></li>
+<li><a class="nav-link" data-i18n="nav.competencies" href="index.html#competencies">Competências</a></li>
+<li><a class="nav-link" data-i18n="nav.team" href="index.html#team">Equipe</a></li>
+<li><a class="nav-link" data-i18n="nav.projects" href="index.html#projects">Projetos</a></li>
+<li><a class="nav-link" data-i18n="nav.portfolio" href="portfolio.html">Portfólio</a></li>
+<li><a class="nav-link" data-i18n="nav.publications" href="publications.html">Publicações</a></li>
+<li><a class="nav-link" data-i18n="nav.contact" href="index.html#contact">Contato</a></li>
+<li class="lang-toggle">
+<button class="btn btn-primary" id="langBtn" style="padding: 8px 16px; font-size: 0.9rem; border: none; cursor: pointer;">EN/PT</button>
+</li>
+</ul>
+</div>
+</nav>
+<section class="publications-page">
+<div class="container">
+<h1 class="section-title" data-i18n="pub.title">Produção Científica</h1>
+<p class="section-subtitle" data-i18n="pub.subtitle">Conheça as publicações do RISE Group em conferências e periódicos de excelência internacional.</p>
+<div class="pub-stats">
+<div class="stat-box">
+<div class="stat-number">77</div>
+<div class="stat-label" data-i18n="pub.total">Artigos no relatório</div>
+</div>
+<div class="stat-box">
+<div class="stat-number">67</div>
+<div class="stat-label" data-i18n="pub.conferences">Conferências e pôsteres</div>
+</div>
+<div class="stat-box">
+<div class="stat-number">10</div>
+<div class="stat-label" data-i18n="pub.journals">Em Periódicos</div>
+</div>
+</div>
+<div class="pub-table-container">
+<table class="pub-table">
+<thead>
+<tr>
+<th width="5%">#</th>
+<th data-i18n="pub.th_title" width="55%">Título &amp; Evento/Revista</th>
+<th data-i18n="pub.th_type" width="15%">Tipo</th>
+<th data-i18n="pub.th_qualis" width="10%">Qualis / Data</th>
+<th data-i18n="pub.th_link" width="15%">Link</th>
+</tr>
+</thead>
+<tbody><tr class="publication-row status-aprovado" data-month="10" data-year="2026">
+<td>1</td>
+<td>
+<span class="pub-title">FCDA - A Federated Cyber Defense Agent Model to Safeguard Constrained Military IoT Networks</span>
+<span class="pub-venue">MILCOM <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A2</span><br/><small class="pub-date">Outubro 2026</small></td>
+<td></td>
+</tr><tr class="publication-row status-aprovado" data-month="10" data-year="2026">
+<td>2</td>
+<td>
+<span class="pub-title">Intelligent Drone Positioning and Routing via Stochastic Optimization for Resilient Communications</span>
+<span class="pub-venue">MILCOM <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A2</span><br/><small class="pub-date">Outubro 2026</small></td>
+<td></td>
+</tr><tr class="publication-row status-aprovado" data-month="10" data-year="2026">
+<td>3</td>
+<td>
+<span class="pub-title">Multi-Agent Reinforcement Learning for Resilient UAV Backhaul in Contested Environments</span>
+<span class="pub-venue">MILCOM <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A2</span><br/><small class="pub-date">Outubro 2026</small></td>
+<td></td>
+</tr><tr class="publication-row status-submetido" data-month="10" data-year="2026">
+<td>4</td>
+<td>
+<span class="pub-title">Em Direção a um Sistema de Irrigação Adaptativo Baseado em Aprendizado por Reforço</span>
+<span class="pub-venue">Webmidia - CTIC <span class="pub-editor">SBC</span></span>
+<span class="pub-status badge-submitted">Em submissão</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td>-<br/><small class="pub-date">Outubro 2026</small></td>
+<td></td>
+</tr><tr class="publication-row status-submetido" data-month="10" data-year="2026">
+<td>5</td>
+<td>
+<span class="pub-title">Em direção a um Sistema de Proteção da Identidade de Dispositivos IoT Baseado em Classificação de Tráfego e Geração de Ruído</span>
+<span class="pub-venue">Webmidia - CTIC <span class="pub-editor">SBC</span></span>
+<span class="pub-status badge-submitted">Em submissão</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td>-<br/><small class="pub-date">Outubro 2026</small></td>
+<td></td>
+</tr><tr class="publication-row status-submetido" data-month="10" data-year="2026">
+<td>6</td>
+<td>
+<span class="pub-title">Em Direção a uma Interface de Visualização e Aprendizado para o CybORG: um Ambiente para Agentes Cibernéticos Autônomos</span>
+<span class="pub-venue">Webmidia - CTIC <span class="pub-editor">SBC</span></span>
+<span class="pub-status badge-submitted">Em submissão</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td>-<br/><small class="pub-date">Outubro 2026</small></td>
+<td></td>
+</tr><tr class="publication-row status-submetido" data-month="10" data-year="2026">
+<td>7</td>
+<td>
+<span class="pub-title">MobTrack: Rastreamento e Análise Automatizada da Locomoção Animal</span>
+<span class="pub-venue">Webmidia - WFA <span class="pub-editor">SBC</span></span>
+<span class="pub-status badge-submitted">Em submissão</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td>-<br/><small class="pub-date">Outubro 2026</small></td>
+<td></td>
+</tr><tr class="publication-row status-aprovado" data-month="6" data-year="2026">
+<td>8</td>
+<td>
+<span class="pub-title">Conflict Resolution in Train Timetabling Using Alternative Graphs and Deep Q-Networks</span>
+<span class="pub-venue">ISCC <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A2</span><br/><small class="pub-date">Junho 2026</small></td>
+<td></td>
+</tr><tr class="publication-row status-aprovado" data-month="6" data-year="2026">
+<td>9</td>
+<td>
+<span class="pub-title">Scalability and Resilience Challenges in SDWN: Investigating OpenFlow in Dynamic Scenarios</span>
+<span class="pub-venue">ISCC <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A2</span><br/><small class="pub-date">Junho 2026</small></td>
+<td></td>
+</tr><tr class="publication-row status-submetido" data-month="6" data-year="2026">
+<td>10</td>
+<td>
+<span class="pub-title">Designing Reinforcement Learning-Based Scheduling Functions for 6TiSCH Networks: A Systematic Review and Novel Approach</span>
+<span class="pub-venue">AD HOC NETWORKS <span class="pub-editor">ACM</span></span>
+<span class="pub-status badge-submitted">Em submissão</span>
+</td>
+<td><span class="pub-badge badge-journal">Periodico</span></td>
+<td><span class="pub-badge badge-qualis">A1</span><br/><small class="pub-date">Junho 2026</small></td>
+<td></td>
+</tr><tr class="publication-row status-aprovado" data-month="6" data-year="2026">
+<td>11</td>
+<td>
+<span class="pub-title">Characterizing Global Container Shipping: A Data-Driven Approach to Maritime Logistics</span>
+<span class="pub-venue">DCOSS-UrbComp <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A4</span><br/><small class="pub-date">Junho 2026</small></td>
+<td></td>
+</tr><tr class="publication-row status-submetido" data-month="6" data-year="2026">
+<td>12</td>
+<td>
+<span class="pub-title">FedREL: Federated Reliability Learning for Resilient Multimodal Beam Prediction in Mobile Networks</span>
+<span class="pub-venue">CCNC <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-submitted">Em submissão</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A2</span><br/><small class="pub-date">Junho 2026</small></td>
+<td></td>
+</tr><tr class="publication-row status-submetido" data-month="6" data-year="2026">
+<td>13</td>
+<td>
+<span class="pub-title">Multimodal Sensing for Quality-Aware Web Media Adaptation in Mobile Networks</span>
+<span class="pub-venue">CCNC <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-submitted">Em submissão</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A3</span><br/><small class="pub-date">Junho 2026</small></td>
+<td></td>
+</tr><tr class="publication-row status-aprovado" data-month="5" data-year="2026">
+<td>14</td>
+<td>
+<span class="pub-title">SDN in Tactical Networks: Advances and Open Challenges in the Field</span>
+<span class="pub-venue">ComMag <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-journal">Periodico</span></td>
+<td><span class="pub-badge badge-qualis">A1</span><br/><small class="pub-date">Maio 2026</small></td>
+<td><a class="pub-link" href="https://doi.org/10.1109/MCOM.001.2500526" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="5" data-year="2026">
+<td>15</td>
+<td>
+<span class="pub-title">Software-Defined Tactical Networks: Challenges and Solutions to Reduce Control Overhead</span>
+<span class="pub-venue">ICMCIS <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td>-<br/><small class="pub-date">Maio 2026</small></td>
+<td></td>
+</tr><tr class="publication-row status-aprovado" data-month="5" data-year="2026">
+<td>16</td>
+<td>
+<span class="pub-title">Desafios de Escalabilidade e Resiliência em SDN sob Mobilidade: Uma Analise Exploratória do OpenFlow</span>
+<span class="pub-venue">SBRC <span class="pub-editor">SBC</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A4</span><br/><small class="pub-date">Maio 2026</small></td>
+<td><a class="pub-link" href="https://doi.org/10.5753/sbrc.2026.19350" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="5" data-year="2026">
+<td>17</td>
+<td>
+<span class="pub-title">Analise do impacto da qualidade de rede na experiência do jogador em jogos de realidade virtual</span>
+<span class="pub-venue">SBRC <span class="pub-editor">SBC</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A4</span><br/><small class="pub-date">Maio 2026</small></td>
+<td><a class="pub-link" href="https://doi.org/10.5753/sbrc.2026.19797" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="5" data-year="2026">
+<td>18</td>
+<td>
+<span class="pub-title">Em Direcao ao Realismo Espacial: Um Modelo de Mobilidade Humana Baseado em Small World In Motion e OpenStreetMap</span>
+<span class="pub-venue">SBRC <span class="pub-editor">SBC</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A4</span><br/><small class="pub-date">Maio 2026</small></td>
+<td><a class="pub-link" href="https://doi.org/10.5753/sbrc.2026.19829" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="5" data-year="2026">
+<td>19</td>
+<td>
+<span class="pub-title">Análise do uso de Modelos de Linguagem de Grande Escala na Geração de Códigos para Simulação de Redes utilizando o Mininet WI-FI</span>
+<span class="pub-venue">SBRC <span class="pub-editor">SBC</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A4</span><br/><small class="pub-date">Maio 2026</small></td>
+<td><a class="pub-link" href="https://doi.org/10.5753/sbrc.2026.19370" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="5" data-year="2026">
+<td>20</td>
+<td>
+<span class="pub-title">Do Dado à Ação: Modelando Pragmatismo no contexto da Internet das Coisas</span>
+<span class="pub-venue">SBRC-WTG <span class="pub-editor">SBC</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td>-<br/><small class="pub-date">Maio 2026</small></td>
+<td></td>
+</tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 1111 exsy 70275|" data-month="0" data-year="2026"><td>21</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Toward a Robotic Future: Generational Shifts in the Acceptance of Social Robots on Brazilian Coffee Farms" data-lattes-pt="Toward a Robotic Future: Generational Shifts in the Acceptance of Social Robots on Brazilian Coffee Farms">Toward a Robotic Future: Generational Shifts in the Acceptance of Social Robots on Brazilian Coffee Farms</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="Expert Systems" data-lattes-pt="Expert Systems">Expert Systems</span></span></td><td><span class="pub-badge badge-journal"><span class="lattes-locale" data-lattes-en="Journal" data-lattes-pt="Periódico">Periódico</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></small></td><td><a class="pub-link" href="https://doi.org/10.1111/exsy.70275" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="title|proposition of 6g ran kpi as a cognitive integrity metric for a protocol based ai lifecycle framework|2026" data-month="0" data-year="2026"><td>22</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Proposition of 6G RAN KPI as a Cognitive Integrity metric for a Protocol-Based AI Lifecycle Framework" data-lattes-pt="Proposition of 6G RAN KPI as a Cognitive Integrity metric for a Protocol-Based AI Lifecycle Framework">Proposition of 6G RAN KPI as a Cognitive Integrity metric for a Protocol-Based AI Lifecycle Framework</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="IEEE/IFIP Network Operations and Management Symposium 2026" data-lattes-pt="IEEE/IFIP Network Operations and Management Symposium 2026">IEEE/IFIP Network Operations and Management Symposium 2026</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></small></td><td></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 14209 sbrt 2026 1571299138|" data-month="0" data-year="2026"><td>23</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Predição de Sinal 4G e 5G Aplicada à Viabilidade de FWA Rural: Avaliação Comparativa dos Modelos COST-231 Hata e 3GPP TR 38.901 com uso do Software Mapa das Torres" data-lattes-pt="Predição de Sinal 4G e 5G Aplicada à Viabilidade de FWA Rural: Avaliação Comparativa dos Modelos COST-231 Hata e 3GPP TR 38.901 com uso do Software Mapa das Torres">Predição de Sinal 4G e 5G Aplicada à Viabilidade de FWA Rural: Avaliação Comparativa dos Modelos COST-231 Hata e 3GPP TR 38.901 com uso do Software Mapa das Torres</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="XLIV Simpósio Brasileiro de Telecomunicações e Processamento de Sinais" data-lattes-pt="XLIV Simpósio Brasileiro de Telecomunicações e Processamento de Sinais">XLIV Simpósio Brasileiro de Telecomunicações e Processamento de Sinais</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></small></td><td><a class="pub-link" href="https://doi.org/10.14209/sbrt.2026.1571299138" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 5753 sbrc 2026 19352|" data-month="0" data-year="2026"><td>24</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Orquestração de dispositivos IoT em cenários complexos com interação humana baseada em LLMs" data-lattes-pt="Orquestração de dispositivos IoT em cenários complexos com interação humana baseada em LLMs">Orquestração de dispositivos IoT em cenários complexos com interação humana baseada em LLMs</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos" data-lattes-pt="Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos">Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></small></td><td><a class="pub-link" href="https://doi.org/10.5753/sbrc.2026.19352" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="title|n deployment a service oriented infrastructure planning strategy for vehicular network management|2026" data-month="0" data-year="2026"><td>25</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="N-Deployment: A Service-Oriented Infrastructure Planning Strategy for Vehicular Network Management'" data-lattes-pt="N-Deployment: A Service-Oriented Infrastructure Planning Strategy for Vehicular Network Management'">N-Deployment: A Service-Oriented Infrastructure Planning Strategy for Vehicular Network Management'</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="IEEE/IFIP Network Operations and Management Symposium 2026" data-lattes-pt="IEEE/IFIP Network Operations and Management Symposium 2026">IEEE/IFIP Network Operations and Management Symposium 2026</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></small></td><td></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 1109 access 2026 3744781|" data-month="0" data-year="2026"><td>26</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Identifying Security Smells in Kubernetes manifests" data-lattes-pt="Identifying Security Smells in Kubernetes manifests">Identifying Security Smells in Kubernetes manifests</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="Ieee Access" data-lattes-pt="Ieee Access">Ieee Access</span></span></td><td><span class="pub-badge badge-journal"><span class="lattes-locale" data-lattes-en="Journal" data-lattes-pt="Periódico">Periódico</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></small></td><td><a class="pub-link" href="https://doi.org/10.1109/ACCESS.2026.3744781" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="title|halo uma abordagem quantica para privacidade diferencial com robustez geometrica e alta utilidade|2026" data-month="0" data-year="2026"><td>27</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="HALO: Uma Abordagem Quântica para Privacidade Diferencial com Robustez Geométrica e Alta Utilidade" data-lattes-pt="HALO: Uma Abordagem Quântica para Privacidade Diferencial com Robustez Geométrica e Alta Utilidade">HALO: Uma Abordagem Quântica para Privacidade Diferencial com Robustez Geométrica e Alta Utilidade</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos /" data-lattes-pt="Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos /">Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos /</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></small></td><td></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 1007 s43926 026 00289 8|" data-month="0" data-year="2026"><td>28</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Enhancing IoT data reliability with blockchain and federated learning in edge environments" data-lattes-pt="Enhancing IoT data reliability with blockchain and federated learning in edge environments">Enhancing IoT data reliability with blockchain and federated learning in edge environments</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="Discover Internet of Things" data-lattes-pt="Discover Internet of Things">Discover Internet of Things</span></span></td><td><span class="pub-badge badge-journal"><span class="lattes-locale" data-lattes-en="Journal" data-lattes-pt="Periódico">Periódico</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></small></td><td><a class="pub-link" href="https://doi.org/10.1007/s43926-026-00289-8" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 1109 tvt 2026 3728182|" data-month="0" data-year="2026"><td>29</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Data-Driven Design of Bus-VANETs: Mobility Generation and Data Dissemination" data-lattes-pt="Data-Driven Design of Bus-VANETs: Mobility Generation and Data Dissemination">Data-Driven Design of Bus-VANETs: Mobility Generation and Data Dissemination</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="Ieee Transactions On Vehicular Technology" data-lattes-pt="Ieee Transactions On Vehicular Technology">Ieee Transactions On Vehicular Technology</span></span></td><td><span class="pub-badge badge-journal"><span class="lattes-locale" data-lattes-en="Journal" data-lattes-pt="Periódico">Periódico</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></small></td><td><a class="pub-link" href="https://doi.org/10.1109/TVT.2026.3728182" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 5753 sbsi 2026 248739|" data-month="0" data-year="2026"><td>30</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="CSIS Ecosystem: Impacts of Pragmatic Detection on a Campus Surveillance Case Study" data-lattes-pt="CSIS Ecosystem: Impacts of Pragmatic Detection on a Campus Surveillance Case Study">CSIS Ecosystem: Impacts of Pragmatic Detection on a Campus Surveillance Case Study</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="Simpósio Brasileiro de Sistemas de Informação" data-lattes-pt="Simpósio Brasileiro de Sistemas de Informação">Simpósio Brasileiro de Sistemas de Informação</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></small></td><td><a class="pub-link" href="https://doi.org/10.5753/sbsi.2026.248739" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 1109 dcoss iot69657 2026 00181|" data-month="0" data-year="2026"><td>31</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Characterizing the Supply Chain for South America: A Data-Driven Approach to Maritime Logistics" data-lattes-pt="Characterizing the Supply Chain for South America: A Data-Driven Approach to Maritime Logistics">Characterizing the Supply Chain for South America: A Data-Driven Approach to Maritime Logistics</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="2026 22nd International Conference on Distributed Computing in Smart Systems and the Internet of Things (DCOSSIoT)" data-lattes-pt="2026 22nd International Conference on Distributed Computing in Smart Systems and the Internet of Things (DCOSSIoT)">2026 22nd International Conference on Distributed Computing in Smart Systems and the Internet of Things (DCOSSIoT)</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></small></td><td><a class="pub-link" href="https://doi.org/10.1109/DCOSS-IoT69657.2026.00181" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 1109 icc59461 2026 11587133|" data-month="0" data-year="2026"><td>32</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Causal Inference for Quantifying Noisy Neighbor Effects in Multi-Tenant Cloud Environments" data-lattes-pt="Causal Inference for Quantifying Noisy Neighbor Effects in Multi-Tenant Cloud Environments">Causal Inference for Quantifying Noisy Neighbor Effects in Multi-Tenant Cloud Environments</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="ICC 2026 IEEE International Conference on Communications" data-lattes-pt="ICC 2026 IEEE International Conference on Communications">ICC 2026 IEEE International Conference on Communications</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></small></td><td><a class="pub-link" href="https://doi.org/10.1109/icc59461.2026.11587133" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 1109 icsa66085 2026 00036|" data-month="0" data-year="2026"><td>33</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="ARGUS: A Context-Aware Software Architecture for Smart Environments" data-lattes-pt="ARGUS: A Context-Aware Software Architecture for Smart Environments">ARGUS: A Context-Aware Software Architecture for Smart Environments</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="2026 IEEE 23rd International Conference on Software Architecture (ICSA)" data-lattes-pt="2026 IEEE 23rd International Conference on Software Architecture (ICSA)">2026 IEEE 23rd International Conference on Software Architecture (ICSA)</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></small></td><td><a class="pub-link" href="https://doi.org/10.1109/icsa66085.2026.00036" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="title|accessibility by design relato de experiencia de uma proposta tecnica para insercao da acessibilidade no sidagro|2026" data-month="0" data-year="2026"><td>34</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Accessibility by Design: Relato de Experiência de uma Proposta Técnica para Inserção da Acessibilidade no SIDAGRO" data-lattes-pt="Accessibility by Design: Relato de Experiência de uma Proposta Técnica para Inserção da Acessibilidade no SIDAGRO">Accessibility by Design: Relato de Experiência de uma Proposta Técnica para Inserção da Acessibilidade no SIDAGRO</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="XXIV Simpósio Brasileiro sobre Fatores Humanos em Sistemas Computacionais" data-lattes-pt="XXIV Simpósio Brasileiro sobre Fatores Humanos em Sistemas Computacionais">XXIV Simpósio Brasileiro sobre Fatores Humanos em Sistemas Computacionais</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2026" data-lattes-pt="2026">2026</span></small></td><td></td></tr><tr class="publication-row status-aprovado" data-month="12" data-year="2025">
+<td>35</td>
+<td>
+<span class="pub-title">Enabling the Design of Robust Network Applications by Creating Realistic Scenarios</span>
+<span class="pub-venue">SDS <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A4</span><br/><small class="pub-date">Dezembro 2025</small></td>
+<td><a class="pub-link" href="https://doi.org/10.1109/SDS68531.2025.11409755" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="12" data-year="2025">
+<td>36</td>
+<td>
+<span class="pub-title">Towards Realistic Testing of Algorithms and Protocols in IoT Through a Novel Mobility Model</span>
+<span class="pub-venue">SDS <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A4</span><br/><small class="pub-date">Dezembro 2025</small></td>
+<td><a class="pub-link" href="https://doi.org/10.1109/SDS68531.2025.11409864" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="12" data-year="2025">
+<td>37</td>
+<td>
+<span class="pub-title">SnapAI: a Simulator for Network Algorithms and Protocols with Artificial Intelligence integration</span>
+<span class="pub-venue">SDS <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A4</span><br/><small class="pub-date">Dezembro 2025</small></td>
+<td><a class="pub-link" href="https://doi.org/10.1109/SDS68531.2025.11409784" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="12" data-year="2025">
+<td>38</td>
+<td>
+<span class="pub-title">MobMetrics: A Modular Architecture for Computing and Visualizing Mobility Metrics</span>
+<span class="pub-venue">SDS <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A4</span><br/><small class="pub-date">Dezembro 2025</small></td>
+<td><a class="pub-link" href="https://doi.org/10.1109/SDS68531.2025.11409873" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="11" data-year="2025">
+<td>39</td>
+<td>
+<span class="pub-title">Análise do uso de Modelos de Linguagem de Grande Escala na Geração de Códigos para Automação Residencial</span>
+<span class="pub-venue">Web-Media <span class="pub-editor">SBC</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A4</span><br/><small class="pub-date">Novembro 2025</small></td>
+<td><a class="pub-link" href="https://doi.org/10.5753/webmedia.2025.15971" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="10" data-year="2025">
+<td>40</td>
+<td>
+<span class="pub-title">Towards Resilient Cybersecurity in IoBT: Aligning Defense in Depth with CIA-CAP Constraints</span>
+<span class="pub-venue">MILCOM-WS03 <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td>-<br/><small class="pub-date">Outubro 2025</small></td>
+<td><a class="pub-link" href="https://doi.org/10.1109/MILCOM64451.2025.11310451" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="10" data-year="2025">
+<td>41</td>
+<td>
+<span class="pub-title">GeNetE - Generative Network Environments: a Specialized Small Language Model</span>
+<span class="pub-venue">MILCOM <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A2</span><br/><small class="pub-date">Outubro 2025</small></td>
+<td><a class="pub-link" href="https://doi.org/10.1109/MILCOM64451.2025.11310543" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="10" data-year="2025">
+<td>42</td>
+<td>
+<span class="pub-title">Towards a Realistic Tactical Mobility Model: Characterizing the Anglova Scenario</span>
+<span class="pub-venue">MILCOM <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A2</span><br/><small class="pub-date">Outubro 2025</small></td>
+<td><a class="pub-link" href="https://doi.org/10.1109/MILCOM64451.2025.11310732" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="10" data-year="2025">
+<td>43</td>
+<td>
+<span class="pub-title">Predicting Vehicle Trajectories based on Latitude and Longitude Positioning Historical Data</span>
+<span class="pub-venue">NetMob</span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td>-<br/><small class="pub-date">Outubro 2025</small></td>
+<td></td>
+</tr><tr class="publication-row status-aprovado" data-month="7" data-year="2025">
+<td>44</td>
+<td>
+<span class="pub-title">PORVIR-5G: Programmability, ORchestration, and VIRtualization of Next Generation Networks</span>
+<span class="pub-venue">https://link.springer.com/journal/12243 <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-journal">Periodico</span></td>
+<td><span class="pub-badge badge-qualis">A3</span><br/><small class="pub-date">Julho 2025</small></td>
+<td><a class="pub-link" href="https://doi.org/10.1007/s12243-025-01136-7" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="7" data-year="2025">
+<td>45</td>
+<td>
+<span class="pub-title">Enabling Next-Generation Networks through Programmability, Orchestration, and Virtualization: A Brazilian 5G Initiative</span>
+<span class="pub-venue">CSCN <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A3</span><br/><small class="pub-date">Julho 2025</small></td>
+<td><a class="pub-link" href="https://doi.org/10.1109/CSCN67557.2025.11230686" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="5" data-year="2025">
+<td>46</td>
+<td>
+<span class="pub-title">A Cyber Defense System for Software-Defined Tactical Networks</span>
+<span class="pub-venue">ICMCIS <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td>-<br/><small class="pub-date">Maio 2025</small></td>
+<td></td>
+</tr><tr class="publication-row status-aprovado" data-month="5" data-year="2025">
+<td>47</td>
+<td>
+<span class="pub-title">Cyber Operations Gyms to Train Autonomous Cyber Defense Agents for NATO</span>
+<span class="pub-venue">ICMCIS <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td>-<br/><small class="pub-date">Maio 2025</small></td>
+<td><a class="pub-link" href="https://doi.org/10.1109/ICMCIS64378.2025.11047884" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="5" data-year="2025">
+<td>48</td>
+<td>
+<span class="pub-title">Securing Software-Defined Tactical Networks: A Cyber Defense System</span>
+<span class="pub-venue">IFIP <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A3</span><br/><small class="pub-date">Maio 2025</small></td>
+<td><a class="pub-link" href="https://networking.ifip.org/2025/images/Net25_papers/1571125384.pdf" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="4" data-year="2025">
+<td>49</td>
+<td>
+<span class="pub-title">Characterization and prediction of customer (dis)satisfaction of a mobile phone operator</span>
+<span class="pub-venue">AINA <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A3</span><br/><small class="pub-date">Abril 2025</small></td>
+<td><a class="pub-link" href="https://doi.org/10.1007/978-3-031-87763-6_22" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 5753 sbrc 2025 5817|" data-month="0" data-year="2025"><td>50</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Tolerância a Falhas com Aprendizado por Reforço para Tomada de Decisão em Cenários Distribuídos" data-lattes-pt="Tolerância a Falhas com Aprendizado por Reforço para Tomada de Decisão em Cenários Distribuídos">Tolerância a Falhas com Aprendizado por Reforço para Tomada de Decisão em Cenários Distribuídos</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos" data-lattes-pt="Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos">Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2025" data-lattes-pt="2025">2025</span></small></td><td><a class="pub-link" href="https://doi.org/10.5753/sbrc.2025.5817" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 1109 vtc2025 fall65116 2025 11310096|" data-month="0" data-year="2025"><td>51</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Primary Deployment for Guaranteeing the Prompt Connection of Vehicles to the Communication Infrastructure within a Specified Time Limit" data-lattes-pt="Primary Deployment for Guaranteeing the Prompt Connection of Vehicles to the Communication Infrastructure within a Specified Time Limit">Primary Deployment for Guaranteeing the Prompt Connection of Vehicles to the Communication Infrastructure within a Specified Time Limit</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="2025 IEEE 102nd Vehicular Technology Conference (VTC2025Fall)" data-lattes-pt="2025 IEEE 102nd Vehicular Technology Conference (VTC2025Fall)">2025 IEEE 102nd Vehicular Technology Conference (VTC2025Fall)</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2025" data-lattes-pt="2025">2025</span></small></td><td><a class="pub-link" href="https://doi.org/10.1109/VTC2025-Fall65116.2025.11310096" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 1109 icar65334 2025 11338750|" data-month="0" data-year="2025"><td>52</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Outdoor Drone Navigation: Evaluating Communication Limits of an Offboard Controller" data-lattes-pt="Outdoor Drone Navigation: Evaluating Communication Limits of an Offboard Controller">Outdoor Drone Navigation: Evaluating Communication Limits of an Offboard Controller</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="2025 IEEE International Conference on Advanced Robotics (ICAR)" data-lattes-pt="2025 IEEE International Conference on Advanced Robotics (ICAR)">2025 IEEE International Conference on Advanced Robotics (ICAR)</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2025" data-lattes-pt="2025">2025</span></small></td><td><a class="pub-link" href="https://doi.org/10.1109/icar65334.2025.11338750" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 1109 vtc2025 fall65116 2025 11310554|" data-month="0" data-year="2025"><td>53</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="N Deployment as a Sequential and Service Oriented Strategy for V2I Infrastructure Planning" data-lattes-pt="N Deployment as a Sequential and Service Oriented Strategy for V2I Infrastructure Planning">N Deployment as a Sequential and Service Oriented Strategy for V2I Infrastructure Planning</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="2025 IEEE 102nd Vehicular Technology Conference (VTC2025Fall)" data-lattes-pt="2025 IEEE 102nd Vehicular Technology Conference (VTC2025Fall)">2025 IEEE 102nd Vehicular Technology Conference (VTC2025Fall)</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2025" data-lattes-pt="2025">2025</span></small></td><td><a class="pub-link" href="https://doi.org/10.1109/VTC2025-Fall65116.2025.11310554" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="title|moveminer a scalable and modular library for mining trajectory data|2025" data-month="0" data-year="2025"><td>54</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="MoveMiner: A Scalable and Modular Library for Mining Trajectory Data" data-lattes-pt="MoveMiner: A Scalable and Modular Library for Mining Trajectory Data">MoveMiner: A Scalable and Modular Library for Mining Trajectory Data</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="XXV Brazilian Symposium on Geoinformatics - GEOINFO 2025" data-lattes-pt="XXV Brazilian Symposium on Geoinformatics - GEOINFO 2025">XXV Brazilian Symposium on Geoinformatics - GEOINFO 2025</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2025" data-lattes-pt="2025">2025</span></small></td><td></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 1109 netsoft64993 2025 11080540|" data-month="0" data-year="2025"><td>55</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Explainable Performance Analysis of Open-Source 5G Core Network Implementations Via Observability" data-lattes-pt="Explainable Performance Analysis of Open-Source 5G Core Network Implementations Via Observability">Explainable Performance Analysis of Open-Source 5G Core Network Implementations Via Observability</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="2025 IEEE 11th International Conference on Network Softwarization (NetSoft)" data-lattes-pt="2025 IEEE 11th International Conference on Network Softwarization (NetSoft)">2025 IEEE 11th International Conference on Network Softwarization (NetSoft)</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2025" data-lattes-pt="2025">2025</span></small></td><td><a class="pub-link" href="https://doi.org/10.1109/netsoft64993.2025.11080540" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 1109 compsac65507 2025 00097|" data-month="0" data-year="2025"><td>56</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Evaluating YOLOv8 for On-Device Person Detection: Performance and Efficiency on Android Smartphones" data-lattes-pt="Evaluating YOLOv8 for On-Device Person Detection: Performance and Efficiency on Android Smartphones">Evaluating YOLOv8 for On-Device Person Detection: Performance and Efficiency on Android Smartphones</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="2025 IEEE 49th Annual Computers, Software, and Applications Conference (COMPSAC)" data-lattes-pt="2025 IEEE 49th Annual Computers, Software, and Applications Conference (COMPSAC)">2025 IEEE 49th Annual Computers, Software, and Applications Conference (COMPSAC)</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2025" data-lattes-pt="2025">2025</span></small></td><td><a class="pub-link" href="https://doi.org/10.1109/compsac65507.2025.00097" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 5220 0013201900003944|" data-month="0" data-year="2025"><td>57</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Bridging the Cost Gap: A Comprehensive Analysis of CAPEX and OPEX for Smart Home Transition from a Provider's Perspective" data-lattes-pt="Bridging the Cost Gap: A Comprehensive Analysis of CAPEX and OPEX for Smart Home Transition from a Provider's Perspective">Bridging the Cost Gap: A Comprehensive Analysis of CAPEX and OPEX for Smart Home Transition from a Provider's Perspective</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="10th International Conference on Internet of Things, Big Data and Security" data-lattes-pt="10th International Conference on Internet of Things, Big Data and Security">10th International Conference on Internet of Things, Big Data and Security</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2025" data-lattes-pt="2025">2025</span></small></td><td><a class="pub-link" href="https://doi.org/10.5220/0013201900003944" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 5753 semish 2025 9055|" data-month="0" data-year="2025"><td>58</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Análise de vulnerabilidades de sistemas computacionais governamentais baseada em diretrizes OWASP" data-lattes-pt="Análise de vulnerabilidades de sistemas computacionais governamentais baseada em diretrizes OWASP">Análise de vulnerabilidades de sistemas computacionais governamentais baseada em diretrizes OWASP</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="Seminário Integrado de Software e Hardware" data-lattes-pt="Seminário Integrado de Software e Hardware">Seminário Integrado de Software e Hardware</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2025" data-lattes-pt="2025">2025</span></small></td><td><a class="pub-link" href="https://doi.org/10.5753/semish.2025.9055" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 23919 cnsm67658 2025 11297508|" data-month="0" data-year="2025"><td>59</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="A Protocol-Based Framework for AIaaS Lifecycle Management in 6G via NWDAF" data-lattes-pt="A Protocol-Based Framework for AIaaS Lifecycle Management in 6G via NWDAF">A Protocol-Based Framework for AIaaS Lifecycle Management in 6G via NWDAF</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="21st International Conference on Network and Service Management (CNSM)" data-lattes-pt="21st International Conference on Network and Service Management (CNSM)">21st International Conference on Network and Service Management (CNSM)</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2025" data-lattes-pt="2025">2025</span></small></td><td><a class="pub-link" href="https://doi.org/10.23919/CNSM67658.2025.11297508" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 1109 giis64151 2025 10921756|" data-month="0" data-year="2025"><td>60</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="A Comparative Analysis of Feature Selection and Machine Learning Algorithms for Enhanced Anomaly Detection in 5G Core Networks" data-lattes-pt="A Comparative Analysis of Feature Selection and Machine Learning Algorithms for Enhanced Anomaly Detection in 5G Core Networks">A Comparative Analysis of Feature Selection and Machine Learning Algorithms for Enhanced Anomaly Detection in 5G Core Networks</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="2025 Global Information Infrastructure and Networking Symposium (GIIS)" data-lattes-pt="2025 Global Information Infrastructure and Networking Symposium (GIIS)">2025 Global Information Infrastructure and Networking Symposium (GIIS)</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2025" data-lattes-pt="2025">2025</span></small></td><td><a class="pub-link" href="https://doi.org/10.1109/giis64151.2025.10921756" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado" data-month="12" data-year="2024">
+<td>61</td>
+<td>
+<span class="pub-title">Towards a Real Vehicular Data Cloud</span>
+<span class="pub-venue">SDS <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A4</span><br/><small class="pub-date">Dezembro 2024</small></td>
+<td><a class="pub-link" href="https://doi.org/10.1109/SDS64317.2024.10883915" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="12" data-year="2024">
+<td>62</td>
+<td>
+<span class="pub-title">Towards a Resilient Multi-Agent Controller: Securing and Mitigating Overhead in Tactical SDN</span>
+<span class="pub-venue">SDS <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A4</span><br/><small class="pub-date">Dezembro 2024</small></td>
+<td><a class="pub-link" href="https://doi.org/10.1109/SDS64317.2024.10883914" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="6" data-year="2024">
+<td>63</td>
+<td>
+<span class="pub-title">Military IoT from Management to Perception: Challenges and Opportunities Across Layers</span>
+<span class="pub-venue">IoT Magazine (IoTM) <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-journal">Periodico</span></td>
+<td><span class="pub-badge badge-qualis">A4</span><br/><small class="pub-date">Junho 2024</small></td>
+<td><a class="pub-link" href="https://doi.org/10.1109/IOTM.001.2400141" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="4" data-year="2024">
+<td>64</td>
+<td>
+<span class="pub-title">Adaptive QoS Mechanisms for Control and Data Planes of Software-Defined Tactical Networks</span>
+<span class="pub-venue">ICMCIS <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td>-<br/><small class="pub-date">Abril 2024</small></td>
+<td><a class="pub-link" href="https://doi.org/10.1109/ICMCIS61231.2024.10540703" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="4" data-year="2024">
+<td>65</td>
+<td>
+<span class="pub-title">Towards a Cyber Defense System in Software-defined Tactical Networks</span>
+<span class="pub-venue">ICMCIS <span class="pub-editor">IEEE</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td>-<br/><small class="pub-date">Abril 2024</small></td>
+<td><a class="pub-link" href="https://doi.org/10.1109/ICMCIS61231.2024.10540952" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="4" data-year="2024">
+<td>66</td>
+<td>
+<span class="pub-title">SOFTANET: Slices, QoS and Resilience in Federated Mission Networks with SDN</span>
+<span class="pub-venue">ICMCIS - NATO <span class="pub-editor">NATO</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Poster</span></td>
+<td>-<br/><small class="pub-date">Abril 2024</small></td>
+<td><a class="pub-link" href="https://www.sto.nato.int/publications/STO%20Meeting%20Proceedings/STO-MP-IST-205/MP-IST-205-36.pdf" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="4" data-year="2024">
+<td>67</td>
+<td>
+<span class="pub-title">A Framework to Support Informed Decisions Based on Networked-C2 Agility: Working Process</span>
+<span class="pub-venue">ICMCIS - NATO <span class="pub-editor">NATO</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td>-<br/><small class="pub-date">Abril 2024</small></td>
+<td></td>
+</tr><tr class="publication-row status-aprovado" data-month="1" data-year="2024">
+<td>68</td>
+<td>
+<span class="pub-title">A Privacy-Preserving Contact Tracing System based on a Publish-Subscribe Model</span>
+<span class="pub-venue">JISA <span class="pub-editor">SBC</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-journal">Periodico</span></td>
+<td><span class="pub-badge badge-qualis">A3</span><br/><small class="pub-date">Janeiro 2024</small></td>
+<td><a class="pub-link" href="https://doi.org/10.5753/jisa.2024.3781" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado" data-month="0" data-year="2024">
+<td>69</td>
+<td>
+<span class="pub-title">Uma abordagem Q-Learning para escalonamento dinâmico de comunicação do TSCH</span>
+<span class="pub-venue">SBRC <span class="pub-editor">SBC</span></span>
+<span class="pub-status badge-approved">Aprovado</span>
+</td>
+<td><span class="pub-badge badge-conf">Conferencia</span></td>
+<td><span class="pub-badge badge-qualis">A4</span><br/><small class="pub-date">2024</small></td>
+<td><a class="pub-link" href="https://doi.org/10.5753/sbrc.2024.1275" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Acessar</a></td>
+</tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 5753 w6g 2024 3326|" data-month="0" data-year="2024"><td>70</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Um framework NWDAF para algoritmos de análise de dados de rede 5G e além" data-lattes-pt="Um framework NWDAF para algoritmos de análise de dados de rede 5G e além">Um framework NWDAF para algoritmos de análise de dados de rede 5G e além</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="Workshop de Redes 6G" data-lattes-pt="Workshop de Redes 6G">Workshop de Redes 6G</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2024" data-lattes-pt="2024">2024</span></small></td><td><a class="pub-link" href="https://doi.org/10.5753/w6g.2024.3326" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 1109 latincom62985 2024 10770655|" data-month="0" data-year="2024"><td>71</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Proactive and multi-layer rate adjustment of routing control messages for drone ad hoc networks" data-lattes-pt="Proactive and multi-layer rate adjustment of routing control messages for drone ad hoc networks">Proactive and multi-layer rate adjustment of routing control messages for drone ad hoc networks</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="2024 IEEE LatinAmerican Conference on Communications (LATINCOM)" data-lattes-pt="2024 IEEE LatinAmerican Conference on Communications (LATINCOM)">2024 IEEE LatinAmerican Conference on Communications (LATINCOM)</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2024" data-lattes-pt="2024">2024</span></small></td><td><a class="pub-link" href="https://doi.org/10.1109/latincom62985.2024.10770655" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 1109 tnsm 2024 3400019|" data-month="0" data-year="2024"><td>72</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Network Slicing Support by Fronthaul Interface in Disaggregated Radio Access Networks: A Survey" data-lattes-pt="Network Slicing Support by Fronthaul Interface in Disaggregated Radio Access Networks: A Survey">Network Slicing Support by Fronthaul Interface in Disaggregated Radio Access Networks: A Survey</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="Ieee Transactions On Network and Service Management" data-lattes-pt="Ieee Transactions On Network and Service Management">Ieee Transactions On Network and Service Management</span></span></td><td><span class="pub-badge badge-journal"><span class="lattes-locale" data-lattes-en="Journal" data-lattes-pt="Periódico">Periódico</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2024" data-lattes-pt="2024">2024</span></small></td><td><a class="pub-link" href="https://doi.org/10.1109/TNSM.2024.3400019" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 5753 sbrc 2024 1310|" data-month="0" data-year="2024"><td>73</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Deposição Primária: Garantindo a Primeira Conexão de Veículos à Infraestrutura Fixa em um Tempo Determinado" data-lattes-pt="Deposição Primária: Garantindo a Primeira Conexão de Veículos à Infraestrutura Fixa em um Tempo Determinado">Deposição Primária: Garantindo a Primeira Conexão de Veículos à Infraestrutura Fixa em um Tempo Determinado</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="SBRC/SBC Simpósio Brasileiro de Redes de Computadores" data-lattes-pt="SBRC/SBC Simpósio Brasileiro de Redes de Computadores">SBRC/SBC Simpósio Brasileiro de Redes de Computadores</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2024" data-lattes-pt="2024">2024</span></small></td><td><a class="pub-link" href="https://doi.org/10.5753/sbrc.2024.1310" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 5753 sbseg 2024 240767|" data-month="0" data-year="2024"><td>74</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Cross-Site Script Inclusion: um estudo das estratégias de mitigação e atual prevalência da vulnerabilidade em navegadores" data-lattes-pt="Cross-Site Script Inclusion: um estudo das estratégias de mitigação e atual prevalência da vulnerabilidade em navegadores">Cross-Site Script Inclusion: um estudo das estratégias de mitigação e atual prevalência da vulnerabilidade em navegadores</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="Simpósio Brasileiro de Segurança da Informação e de Sistemas Computacionais" data-lattes-pt="Simpósio Brasileiro de Segurança da Informação e de Sistemas Computacionais">Simpósio Brasileiro de Segurança da Informação e de Sistemas Computacionais</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2024" data-lattes-pt="2024">2024</span></small></td><td><a class="pub-link" href="https://doi.org/10.5753/sbseg.2024.240767" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 5753 stil 2024 245423|" data-month="0" data-year="2024"><td>75</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Classificação de Notícias em Português Utilizando Modelos Baseados em Transferência de Aprendizagem e Transformers" data-lattes-pt="Classificação de Notícias em Português Utilizando Modelos Baseados em Transferência de Aprendizagem e Transformers">Classificação de Notícias em Português Utilizando Modelos Baseados em Transferência de Aprendizagem e Transformers</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="Simpósio Brasileiro de Tecnologia da Informação e da Linguagem Humana" data-lattes-pt="Simpósio Brasileiro de Tecnologia da Informação e da Linguagem Humana">Simpósio Brasileiro de Tecnologia da Informação e da Linguagem Humana</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2024" data-lattes-pt="2024">2024</span></small></td><td><a class="pub-link" href="https://doi.org/10.5753/stil.2024.245423" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 1109 cloudnet62863 2024 10815754|" data-month="0" data-year="2024"><td>76</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="Anomaly Detection Employing a 5G Core Data Analytics Framework" data-lattes-pt="Anomaly Detection Employing a 5G Core Data Analytics Framework">Anomaly Detection Employing a 5G Core Data Analytics Framework</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="2024 IEEE 13th International Conference on Cloud Networking (CloudNet)" data-lattes-pt="2024 IEEE 13th International Conference on Cloud Networking (CloudNet)">2024 IEEE 13th International Conference on Cloud Networking (CloudNet)</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2024" data-lattes-pt="2024">2024</span></small></td><td><a class="pub-link" href="https://doi.org/10.1109/cloudnet62863.2024.10815754" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr><tr class="publication-row status-aprovado lattes-publication" data-lattes-generated="true" data-lattes-key="doi|10 1109 cloudnet62863 2024 10815843|" data-month="0" data-year="2024"><td>77</td><td><span class="pub-title"><span class="lattes-locale" data-lattes-en="2CON-DEPLOY: A Fixed Infrastructure Deployment Strategy to Enable DTN in Vehicular Networks" data-lattes-pt="2CON-DEPLOY: A Fixed Infrastructure Deployment Strategy to Enable DTN in Vehicular Networks">2CON-DEPLOY: A Fixed Infrastructure Deployment Strategy to Enable DTN in Vehicular Networks</span></span><span class="pub-venue"><span class="lattes-locale" data-lattes-en="2024 IEEE 13th International Conference on Cloud Networking (CloudNet)" data-lattes-pt="2024 IEEE 13th International Conference on Cloud Networking (CloudNet)">2024 IEEE 13th International Conference on Cloud Networking (CloudNet)</span></span></td><td><span class="pub-badge badge-conf"><span class="lattes-locale" data-lattes-en="Conference" data-lattes-pt="Conferência">Conferência</span></span></td><td><span class="pub-badge">—</span><br/><small class="pub-date"><span class="lattes-locale" data-lattes-en="2024" data-lattes-pt="2024">2024</span></small></td><td><a class="pub-link" href="https://doi.org/10.1109/CloudNet62863.2024.10815843" rel="noopener noreferrer" target="_blank"><span class="lattes-locale" data-lattes-en="DOI" data-lattes-pt="DOI">DOI</span></a></td></tr></tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="footer">
+<div class="container">
+<div class="footer-content" style="text-align: center;">
+<div class="footer-logo" style="margin-bottom: 20px;">
+<span class="logo-text">RISE Group</span>
+</div>
+<p data-i18n="footer.desc">Sistemas Inteligentes e Resilientes para Ambientes Inteligentes.</p>
+<p style="margin-top: 20px; font-size: 0.9rem; color: rgba(255,255,255,0.6);">© 2024 RISE Group. Todos os direitos reservados.</p>
+</div>
+</div>
+</footer>
+<script src="assets/js/script.js"></script>
+<script src="assets/js/publications.js"></script>
+<script id="lattes-i18n-controller">
+(() => {
+  const isPt = (value) => String(value || '').toLowerCase().startsWith('pt');
+  const current = () => {
+    const stored = localStorage.getItem('siteLanguage') || localStorage.getItem('language');
+    return isPt(stored || document.body?.dataset.language || document.documentElement.lang) ? 'pt' : 'en';
+  };
+  const apply = (language) => {
+    const lang = isPt(language) ? 'pt' : 'en';
+    document.querySelectorAll('[data-lattes-en][data-lattes-pt]').forEach((node) => {
+      node.textContent = lang === 'pt' ? node.dataset.lattesPt : node.dataset.lattesEn;
+    });
+  };
+  window.addEventListener('languageChanged', (event) => apply(event.detail?.lang || current()));
+  // O site pessoal dispara languageChanged; o RISE Group atualiza somente html[lang].
+  new MutationObserver(() => apply(document.documentElement.lang || current()))
+    .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+  apply(current());
+})();
+</script></body>
 </html>
